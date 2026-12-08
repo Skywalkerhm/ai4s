@@ -38,6 +38,11 @@
   </header>
 
   <main id="main">
+    <div class="public-view-notice" role="note" aria-label="网页公开展示说明">
+      <span>PUBLIC VIEW</span>
+      <p><strong>对外只展示能力、案例与证据，不披露内部实现。</strong></p>
+    </div>
+
     <section class="hero" id="top">
       <div class="hero-grid">
         <div class="hero-copy reveal">
@@ -47,17 +52,29 @@
             面向多组学、靶点与分子发现项目，交付可判断的靶点方向、可检查的结构条件，
             以及可合成、可测试的小分子和多肽候选。每项交付都标明证据等级与验证边界。
           </p>
-          <p class="privacy-note-hero">
-            对外只展示能力、案例与证据，不披露内部实现
-          </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#system">查看能力与交付 <span>↘</span></a>
             <a class="button button-ghost" href="#demo">回放下游案例</a>
           </div>
-          <div class="hero-proof" aria-label="公开证据摘要">
-            <div><strong>8</strong><span>可交付能力域</span></div>
-            <div><strong>0.9898</strong><span>PDAC 验证集 AUC</span></div>
-            <div><strong>13 → 3</strong><span>候选进入实验面板</span></div>
+          <div class="hero-proof" aria-label="能力与证据摘要">
+            <article>
+              <span class="proof-kicker">能力覆盖</span>
+              <strong>8 类</strong>
+              <h3>可交付项目能力</h3>
+              <p>覆盖靶点判断、结构分析、小分子、多肽与实验建议。</p>
+            </article>
+            <article>
+              <span class="proof-kicker">模型区分能力</span>
+              <strong>0.9898</strong>
+              <h3>胰腺癌验证集 AUC</h3>
+              <p>越接近 1，区分能力越强；仍需跨人群和来源校正。</p>
+            </article>
+            <article>
+              <span class="proof-kicker">公开多肽案例</span>
+              <strong>13 → 3</strong>
+              <h3>进入实验建议</h3>
+              <p>从 13 条候选中保留 3 条，其余 10 条未通过证据要求。</p>
+            </article>
           </div>
         </div>
 
