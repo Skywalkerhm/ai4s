@@ -702,6 +702,90 @@ html {
   position: relative;
 }
 
+.homepage-v2 .contact-block {
+  display: grid;
+  grid-template-columns: minmax(0, .72fr) minmax(420px, 1.28fr);
+  gap: clamp(28px, 5vw, 64px);
+  margin-top: clamp(38px, 5vw, 58px);
+  padding-top: clamp(28px, 4vw, 42px);
+  border-top: 1px solid var(--line);
+}
+
+.homepage-v2 .contact-copy > span {
+  color: var(--cyan);
+  font-family: var(--mono);
+  font-size: .66rem;
+  letter-spacing: .08em;
+}
+
+.homepage-v2 .contact-copy h3 {
+  max-width: 15ch;
+  margin: .8rem 0 .7rem;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 2.5vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.18;
+}
+
+.homepage-v2 .contact-copy p {
+  max-width: 42ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.68;
+}
+
+.homepage-v2 .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.homepage-v2 .contact-card {
+  min-width: 0;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(7,16,24,.45);
+}
+
+.homepage-v2 .contact-card > span,
+.homepage-v2 .contact-card strong,
+.homepage-v2 .contact-card small {
+  display: block;
+}
+
+.homepage-v2 .contact-card > span {
+  color: var(--muted);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+
+.homepage-v2 .contact-card strong {
+  margin-top: .55rem;
+  font-family: var(--mono);
+  font-size: .79rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.homepage-v2 .contact-card small {
+  margin-top: .38rem;
+  color: var(--muted-2);
+  font-family: var(--mono);
+  font-size: .72rem;
+}
+
+.homepage-v2 .contact-card a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.homepage-v2 .contact-card a:hover,
+.homepage-v2 .contact-card a:focus-visible {
+  color: var(--lime);
+}
+
 @media (max-width: 1080px) {
   .homepage-v2 .capability {
     min-height: 300px;
@@ -769,6 +853,10 @@ html {
   .homepage-v2 .extended-grid {
     grid-template-columns: 1fr;
   }
+
+  .homepage-v2 .contact-block {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 650px) {
@@ -802,6 +890,10 @@ html {
   .homepage-v2 .pipeline-map {
     grid-template-columns: 1fr;
     padding: 1.35rem;
+  }
+
+  .homepage-v2 .contact-grid {
+    grid-template-columns: 1fr;
   }
 
   .homepage-v2 .hero h1 {

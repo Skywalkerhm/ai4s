@@ -8,6 +8,7 @@
   <title>PDAC 真实案例 — AIScience</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case-pdac.css">
 </head>
 <body class="pdac-page">
   <header class="site-header">
@@ -28,7 +29,7 @@
     <section class="pdac-hero">
       <div>
         <p class="eyebrow"><span></span> Real upstream case / PDAC</p>
-        <h1>胰腺癌多组学，<br><em>从关联到可验证候选。</em></h1>
+        <h1><span>胰腺癌多组学，</span><em>从关联到可验证候选。</em></h1>
         <p class="hero-lede">
           这不是示意图。案例展示 PDAC 多组学、Centric Tree 枢纽解释和 25 CpG 组合诊断结果；
           同时保留来源混杂、队列崩塌、伪影和因果不确定等反证。
@@ -112,40 +113,40 @@
       </div>
 
       <figure class="real-tree-figure">
-        <a href="assets/evidence/pdac-centric-tree-top5.png" target="_blank" rel="noopener">
-          <img src="assets/evidence/pdac-centric-tree-top5.png" alt="PDAC 案例的 Top-5 枢纽与证据路径">
+        <a href="assets/evidence/pdac-centric-tree-top5-v2.png" target="_blank" rel="noopener">
+          <img src="assets/evidence/pdac-centric-tree-top5-v2.png" alt="PDAC 案例的五个模型敏感枢纽、生物学语境与跨组学证据路径">
         </a>
-        <figcaption>PDAC / mechanism map / top hubs and evidence paths</figcaption>
+        <figcaption>PDAC / hub evidence map / 关联候选与跨组学证据，不代表已证因果</figcaption>
       </figure>
 
       <div class="hub-cards">
         <article>
           <span>21.4%</span>
-          <h3>SFTPA2</h3>
+          <h3><span class="gene-symbol">SFTPA2</span><small>表面活性蛋白 A2</small></h3>
           <p>RNA 高敏感 hub，可能涉及异位表达或特定间质/细胞亚群。</p>
           <small>hypothesis · not causal proof</small>
         </article>
         <article>
           <span>13.9%</span>
-          <h3>B2M</h3>
+          <h3><span class="gene-symbol">B2M</span><small>β2-微球蛋白</small></h3>
           <p>MHC-I 与免疫逃逸相关，可能反映肿瘤及免疫微环境的混合信号。</p>
           <small>immune-associated hub</small>
         </article>
         <article>
           <span>11.9%</span>
-          <h3>CHIT1</h3>
+          <h3><span class="gene-symbol">CHIT1</span><small>几丁质酶 1</small></h3>
           <p>巨噬细胞和炎症相关信号；在 bulk 数据中需警惕细胞组成混杂。</p>
           <small>microenvironment hub</small>
         </article>
         <article>
           <span>11.5%</span>
-          <h3>IGHG3</h3>
+          <h3><span class="gene-symbol">IGHG3</span><small>IgG3 重链恒定区</small></h3>
           <p>B 细胞/浆细胞相关，高关联可能反映浸润比例而非肿瘤细胞自主机制。</p>
           <small>composition-sensitive hub</small>
         </article>
         <article>
           <span>4.6%</span>
-          <h3>F8A3</h3>
+          <h3><span class="gene-symbol">F8A3</span><small>凝血因子 VIII 相关基因</small></h3>
           <p>血管/间质相关 RNA 信号，需结合空间与细胞类型数据复核。</p>
           <small>context-dependent</small>
         </article>

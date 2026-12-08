@@ -1,0 +1,251 @@
+.objection-page .objection-hero {
+  padding-top: clamp(80px, 9vw, 118px);
+  padding-bottom: clamp(58px, 7vw, 82px);
+}
+
+.objection-page .objection-hero h1 {
+  max-width: 920px;
+  font-size: clamp(3rem, 5.2vw, 5.35rem);
+  line-height: 1.02;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.objection-page .objection-hero h1 em {
+  display: block;
+}
+
+.objection-page .objection-hero > p:not(.eyebrow) {
+  max-width: 790px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.objection-page .objection-question-strip {
+  margin-top: clamp(32px, 4.5vw, 56px);
+}
+
+.objection-page .objection-question-strip span {
+  padding: 1rem 1.1rem;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.objection-page .objection-head {
+  grid-template-columns: 120px minmax(0, 1fr) minmax(300px, .72fr);
+  gap: clamp(28px, 4.5vw, 58px);
+  align-items: start;
+  margin-bottom: clamp(40px, 6vw, 64px);
+}
+
+.objection-page .objection-head h2 {
+  max-width: 18ch;
+  font-size: clamp(2.3rem, 3.8vw, 3.7rem);
+  line-height: 1.12;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+
+.objection-page .objection-head > p {
+  max-width: 56ch;
+  font-size: .96rem;
+  line-height: 1.72;
+}
+
+.objection-page .objection-thesis div {
+  min-height: 0;
+  padding: 1.35rem;
+}
+
+.objection-page .objection-thesis p,
+.objection-page .credential-gap p {
+  margin-top: 1.15rem;
+  font-size: .92rem;
+  line-height: 1.7;
+}
+
+.objection-page .credibility-grid article {
+  padding: 1.25rem;
+}
+
+.objection-page .credibility-grid strong {
+  font-size: 2.45rem;
+}
+
+.objection-page .credibility-grid p {
+  font-size: .84rem;
+  line-height: 1.65;
+}
+
+.objection-page .proof-principle blockquote {
+  max-width: 900px;
+  font-size: clamp(2rem, 3.2vw, 3.3rem);
+  line-height: 1.12;
+}
+
+.objection-page .evidence-pipeline article {
+  padding: 1.1rem;
+}
+
+.objection-page .evidence-pipeline h3 {
+  margin-top: 1rem;
+  font-size: .9rem;
+}
+
+.objection-page .evidence-pipeline p {
+  font-size: .76rem;
+  line-height: 1.55;
+}
+
+.objection-page .ai-counterexamples article {
+  min-height: 0;
+  padding: 1.35rem;
+}
+
+.objection-page .ai-counterexamples h3 {
+  margin-top: 1.4rem;
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+
+.objection-page .ai-counterexamples p {
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+.objection-page .proof-conclusion h3 {
+  font-size: clamp(1.7rem, 2.9vw, 2.7rem);
+  line-height: 1.18;
+}
+
+.objection-page .chain-explain article {
+  min-height: 0;
+  padding: 1.3rem;
+}
+
+.objection-page .chain-explain h3 {
+  margin-top: 1.4rem;
+  font-size: 1.42rem;
+  line-height: 1.2;
+}
+
+.objection-page .chain-explain p {
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+.objection-page .relation-row {
+  font-size: .82rem;
+  line-height: 1.6;
+}
+
+.objection-page .loopback-grid article {
+  min-height: 0;
+  padding: 1.15rem;
+}
+
+.objection-page .loopback-grid h3 {
+  margin-top: 1.1rem;
+  font-size: .88rem;
+  line-height: 1.4;
+}
+
+.objection-page .loopback-grid p {
+  font-size: .78rem;
+  line-height: 1.6;
+}
+
+.objection-page .thirty-seconds .section-heading {
+  margin-bottom: clamp(32px, 4.5vw, 52px);
+}
+
+.objection-page .thirty-seconds .section-heading h2 {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 4.5vw, 4.25rem);
+  line-height: 1.06;
+  letter-spacing: -.035em;
+}
+
+.objection-page .answer-grid article {
+  min-height: 240px;
+  padding: 1.35rem;
+}
+
+.objection-page .answer-grid p {
+  margin-top: 1.5rem;
+  font-size: .94rem;
+  line-height: 1.72;
+}
+
+@media (max-width: 900px) {
+  .objection-page .objection-head {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .objection-page .objection-head h2 {
+    max-width: none;
+  }
+
+  .objection-page .objection-head > p {
+    max-width: 70ch;
+  }
+
+  .objection-page .core-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .objection-page .credibility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .objection-page .evidence-pipeline,
+  .objection-page .chain-explain,
+  .objection-page .loopback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .objection-page .evidence-pipeline > i,
+  .objection-page .chain-explain > i {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .objection-page .objection-hero {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .objection-page .objection-hero h1 {
+    font-size: clamp(2.3rem, 10vw, 3.2rem);
+  }
+
+  .objection-page .objection-question-strip,
+  .objection-page .objection-thesis,
+  .objection-page .credibility-grid,
+  .objection-page .ai-counterexamples,
+  .objection-page .answer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .objection-page .core-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .objection-page .credential-gap {
+    grid-template-columns: 1fr;
+  }
+
+  .objection-page .relation-table {
+    overflow-x: auto;
+  }
+
+  .objection-page .relation-row {
+    min-width: 620px;
+  }
+
+  .objection-page .chain-bottom-line {
+    grid-template-columns: 1fr;
+  }
+}

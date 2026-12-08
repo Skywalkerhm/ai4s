@@ -1,0 +1,251 @@
+.pdac-page .pdac-hero {
+  min-height: auto;
+  padding-top: clamp(66px, 7vw, 96px);
+  padding-bottom: clamp(58px, 7vw, 86px);
+  grid-template-columns: minmax(0, 1.2fr) minmax(360px, .8fr);
+  gap: clamp(42px, 6vw, 82px);
+}
+
+.pdac-page .pdac-hero h1 {
+  max-width: 760px;
+  font-size: clamp(3rem, 4.8vw, 5.1rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.pdac-page .pdac-hero h1 span,
+.pdac-page .pdac-hero h1 em {
+  display: block;
+}
+
+.pdac-page .hero-lede {
+  max-width: 680px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.pdac-page .case-badges span {
+  padding: .42rem .62rem;
+  font-size: .6rem;
+}
+
+.pdac-page .pdac-hero-score {
+  width: 100%;
+  max-width: 460px;
+  justify-self: end;
+  padding: clamp(28px, 3.4vw, 42px);
+  border-radius: 14px;
+}
+
+.pdac-page .pdac-hero-score > strong {
+  font-size: clamp(4rem, 6vw, 5.7rem);
+  line-height: .9;
+}
+
+.pdac-page .section-heading h2 {
+  max-width: 22ch;
+  font-size: clamp(2.2rem, 3.6vw, 3.55rem);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.pdac-page .section-intro {
+  max-width: 60ch;
+  font-size: 1rem;
+  line-height: 1.72;
+}
+
+.pdac-page .pdac-metrics article {
+  padding: 1.15rem;
+}
+
+.pdac-page .pdac-metrics span,
+.pdac-page .pdac-metrics small {
+  font-size: .68rem;
+  line-height: 1.5;
+}
+
+.pdac-page .pdac-metrics strong {
+  font-size: 1.55rem;
+}
+
+.pdac-page .pdac-split span,
+.pdac-page .pdac-split small,
+.pdac-page .pdac-split p {
+  font-size: .78rem;
+  line-height: 1.55;
+}
+
+.pdac-page .pdac-split strong {
+  margin: .55rem 0 .35rem;
+  font-size: 1.3rem;
+}
+
+.pdac-page .panel-row {
+  font-size: .8rem;
+}
+
+.pdac-page .real-tree-figure {
+  padding: .75rem;
+  border-color: rgba(109,219,245,.24);
+  border-radius: 14px;
+  background: #071018;
+  overflow: hidden;
+}
+
+.pdac-page .real-tree-figure img {
+  max-height: none;
+  border-radius: 8px;
+}
+
+.pdac-page .real-tree-figure figcaption {
+  padding: .85rem .25rem .15rem;
+  color: var(--muted);
+  font-size: .66rem;
+}
+
+.pdac-page .hub-cards {
+  gap: 12px;
+  border: 0;
+  background: transparent;
+}
+
+.pdac-page .hub-cards article {
+  min-height: 250px;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel-solid);
+}
+
+.pdac-page .hub-cards > article > span {
+  font-size: .72rem;
+}
+
+.pdac-page .hub-cards h3 {
+  margin: 1.25rem 0 .75rem;
+  line-height: 1.15;
+}
+
+.pdac-page .gene-symbol {
+  display: block;
+  font-family: var(--mono);
+  font-size: 1.25rem;
+}
+
+.pdac-page .hub-cards h3 small {
+  display: block;
+  margin: .4rem 0 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: .72rem;
+  line-height: 1.5;
+}
+
+.pdac-page .hub-cards p {
+  font-size: .88rem;
+  line-height: 1.65;
+}
+
+.pdac-page .hub-cards > article > small {
+  font-size: .61rem;
+}
+
+.pdac-page .reverse-trace {
+  border-radius: 14px;
+}
+
+.pdac-page .reverse-trace p {
+  font-size: .93rem;
+  line-height: 1.7;
+}
+
+.pdac-page .reverse-trace table {
+  font-size: .76rem;
+}
+
+.pdac-page .reverse-trace th {
+  font-size: .65rem;
+}
+
+.pdac-page .causal-readout figure {
+  min-width: 0;
+}
+
+.pdac-page .causal-readout figcaption {
+  line-height: 1.5;
+}
+
+.pdac-page .audit-grid h3 {
+  line-height: 1.35;
+}
+
+.pdac-page .audit-grid p {
+  font-size: .88rem;
+  line-height: 1.68;
+}
+
+.pdac-page .pdac-verdict-grid li {
+  font-size: .9rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .pdac-page .pdac-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .pdac-page .pdac-hero-score {
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .pdac-page .hub-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .pdac-page .pdac-hero {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .pdac-page .pdac-hero h1 {
+    font-size: clamp(2.25rem, 10vw, 3.2rem);
+  }
+
+  .pdac-page .section-heading h2 {
+    font-size: clamp(1.95rem, 9vw, 2.7rem);
+  }
+
+  .pdac-page .pdac-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .pdac-page .pdac-split {
+    grid-template-columns: 1fr;
+  }
+
+  .pdac-page .pdac-split-final {
+    grid-column: 1;
+  }
+
+  .pdac-page .hub-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .pdac-page .reverse-trace {
+    overflow: hidden;
+  }
+
+  .pdac-page .reverse-trace table {
+    min-width: 620px;
+  }
+
+  .pdac-page .reverse-trace {
+    overflow-x: auto;
+  }
+}
