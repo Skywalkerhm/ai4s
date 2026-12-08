@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071018">
+  <meta name="description" content="胰腺癌多组学、Centric Tree 与 25 CpG 诊断 panel 的公开证据案例。">
+  <title>PDAC 真实案例 — AIScience</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pdac-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AIScience 首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>AIScience <small>/ 4B</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="index.html#system">全链路</a>
+      <a href="capabilities.html">能力解析</a>
+      <a href="index.html#evidence">证据</a>
+      <a href="why-aiscience.html">为什么可信</a>
+      <a class="nav-cta" href="docs/capability-atlas.html">能力图谱</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pdac-hero">
+      <div>
+        <p class="eyebrow"><span></span> Real upstream case / PDAC</p>
+        <h1>胰腺癌多组学，<br><em>从关联到可验证候选。</em></h1>
+        <p class="hero-lede">
+          这不是示意图。案例展示 PDAC 多组学、Centric Tree 枢纽解释和 25 CpG 组合诊断结果；
+          同时保留来源混杂、队列崩塌、伪影和因果不确定等反证。
+        </p>
+        <div class="case-badges">
+          <span>PUBLIC / AGGREGATE METRICS</span>
+          <span>COMPUTATIONAL EVIDENCE</span>
+          <span>NO WET-LAB CLAIM</span>
+        </div>
+      </div>
+      <div class="pdac-hero-score">
+        <span>25 CpG combination panel</span>
+        <strong>0.9898</strong>
+        <small>validation AUC · n = 688</small>
+        <div><i style="width:98.98%"></i></div>
+      </div>
+    </section>
+
+    <section class="section pdac-overview">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><span>01</span> Diagnostic panel</p>
+          <h2>组合信号优于单点故事。</h2>
+        </div>
+        <p class="section-intro">
+          本案例用于从多组学信号形成可复现的组合判断和适用域边界；
+          验证集只评估。25 个 CpG 作为一个组合输入，不是把 25 个单点 marker 简单相加。
+        </p>
+      </div>
+
+      <div class="pdac-metrics">
+        <article><span>AUC</span><strong>0.9898</strong><small>validation holdout</small></article>
+        <article><span>Sensitivity</span><strong>94.12%</strong><small>80 / 85 PDAC positive</small></article>
+        <article><span>Specificity</span><strong>98.67%</strong><small>595 / 603 negative</small></article>
+        <article><span>False positives</span><strong>8</strong><small>12-CpG predecessor had 20</small></article>
+      </div>
+
+      <div class="pdac-split">
+        <div>
+          <span>TRAIN</span>
+          <strong>2,040</strong>
+          <p>254 PDAC positive · 1,786 negative</p>
+        </div>
+        <i>→</i>
+        <div>
+          <span>VALIDATION</span>
+          <strong>688</strong>
+          <p>85 PDAC positive · 603 negative</p>
+        </div>
+        <i>→</i>
+        <div class="pdac-split-final">
+          <span>EXPERIMENT-DESIGN SIGNAL</span>
+          <strong>25 CpG</strong>
+          <p>Candidate panel for further cfDNA validation</p>
+        </div>
+      </div>
+
+      <div class="pdac-panel-table">
+        <div class="panel-row panel-row-head">
+          <span>Panel</span><span>AUC</span><span>Accuracy</span><span>Sensitivity</span><span>Specificity</span><span>FP</span>
+        </div>
+        <div class="panel-row">
+          <strong>12 CpG</strong><span>0.9876</span><span>0.9622</span><span>0.9294</span><span>0.9668</span><span>20</span>
+        </div>
+        <div class="panel-row panel-row-best">
+          <strong>25 CpG</strong><span>0.9898</span><span>0.9811</span><span>0.9412</span><span>0.9867</span><span>8</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pdac-tree-section">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><span>02</span> Centric Tree</p>
+          <h2>真实枢纽与证据路径。</h2>
+        </div>
+        <p class="section-intro">
+          图像展示 PDAC 案例中的代表性关联 hub 与证据路径；
+          它提供关联与假设，不自带最终因果结论。
+        </p>
+      </div>
+
+      <figure class="real-tree-figure">
+        <a href="assets/evidence/pdac-centric-tree-top5.png" target="_blank" rel="noopener">
+          <img src="assets/evidence/pdac-centric-tree-top5.png" alt="PDAC 案例的 Top-5 枢纽与证据路径">
+        </a>
+        <figcaption>PDAC / mechanism map / top hubs and evidence paths</figcaption>
+      </figure>
+
+      <div class="hub-cards">
+        <article>
+          <span>21.4%</span>
+          <h3>SFTPA2</h3>
+          <p>RNA 高敏感 hub，可能涉及异位表达或特定间质/细胞亚群。</p>
+          <small>hypothesis · not causal proof</small>
+        </article>
+        <article>
+          <span>13.9%</span>
+          <h3>B2M</h3>
+          <p>MHC-I 与免疫逃逸相关，可能反映肿瘤及免疫微环境的混合信号。</p>
+          <small>immune-associated hub</small>
+        </article>
+        <article>
+          <span>11.9%</span>
+          <h3>CHIT1</h3>
+          <p>巨噬细胞和炎症相关信号；在 bulk 数据中需警惕细胞组成混杂。</p>
+          <small>microenvironment hub</small>
+        </article>
+        <article>
+          <span>11.5%</span>
+          <h3>IGHG3</h3>
+          <p>B 细胞/浆细胞相关，高关联可能反映浸润比例而非肿瘤细胞自主机制。</p>
+          <small>composition-sensitive hub</small>
+        </article>
+        <article>
+          <span>4.6%</span>
+          <h3>F8A3</h3>
+          <p>血管/间质相关 RNA 信号，需结合空间与细胞类型数据复核。</p>
+          <small>context-dependent</small>
+        </article>
+      </div>
+
+      <div class="reverse-trace">
+        <div>
+          <p class="case-kicker">RNA → DNA REVERSE TRACING</p>
+          <h3>把 hub 再追回到可验证的分子证据。</h3>
+          <p>对 TCGA-PAAD 中同时具备 RNA 与 450K 的样本做相关分析，并用 BH-FDR 和去除前几个甲基化主成分后的偏相关做敏感性检查。</p>
+        </div>
+        <table>
+          <thead><tr><th>Hub</th><th>Top CpG</th><th>Pearson r</th><th>FDR</th><th>Partial r</th></tr></thead>
+          <tbody>
+            <tr><td>B2M</td><td><code>cg25064910</code></td><td>0.679</td><td>9.37e-11</td><td>0.497</td></tr>
+            <tr><td>CHIT1</td><td><code>cg19380303</code></td><td>−0.560</td><td>7.90e-15</td><td>−0.495</td></tr>
+            <tr><td>IGHG3</td><td><code>cg08217545</code></td><td>0.705</td><td>5.50e-26</td><td>0.347</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section pdac-causality">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><span>03</span> Causal plausibility</p>
+          <h2>疾病阶段能支持因果，<br>也可能否证一个直觉。</h2>
+        </div>
+        <p class="section-intro">
+          PSMD1 是 DNA/RNA 同时出现的主导 hub，但在这个 readout 中，Stage I–IV 表达没有显著梯度；
+          生存关联存在，也不能单独证明它驱动疾病进展。
+        </p>
+      </div>
+
+      <div class="causal-readout">
+        <figure>
+          <img src="assets/evidence/pdac-psmd1-stage.png" alt="PSMD1 在胰腺癌 Stage I 到 IV 中的表达分布">
+          <figcaption>Disease-stage readout · Kruskal–Wallis p = 0.8044</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/evidence/pdac-psmd1-survival.png" alt="PSMD1 高表达与低表达组在 TCGA-PAAD 中的生存曲线">
+          <figcaption>Outcome association · log-rank p = 0.0477</figcaption>
+        </figure>
+        <div class="causal-verdict">
+          <span>VERDICT</span>
+          <h3>关联成立，阶段因果支持不足。</h3>
+          <p>
+            PSMD1 仍可作为值得进一步研究的关联 hub，但当前阶段图不支持“随疾病阶段单调驱动”的简单叙事。
+            如果后续纵向数据或扰动实验显示 PSMD1 改变早于表型、且干预能改变下游功能，因果等级才应上调。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pdac-audit">
+      <div class="section-heading">
+        <div>
+          <p class="section-label"><span>04</span> Stress tests</p>
+          <h2>高分没有通过审计，<br>就不是能力证据。</h2>
+        </div>
+      </div>
+
+      <div class="audit-grid">
+        <article class="audit-warning">
+          <span>SOURCE-ONLY BASELINE</span>
+          <strong>AUC 1.000</strong>
+          <h3>只看数据来源就能满分。</h3>
+          <p>配套 RNA 拆分中，正例全部来自 TCGA，负例主要来自 GTEx/其他来源。来源标签单独即可区分，说明表观高 AUC 存在严重队列混杂。</p>
+        </article>
+        <article>
+          <span>LABEL PERMUTATION</span>
+          <strong>p = 0.0896</strong>
+          <h3>随机标签不能完全复现。</h3>
+          <p>在严格隔离验证信息的复核中，观察 AUC 0.762，200 次置换均值 0.497，双侧经验 p=0.0896。它证明标签可学习，但不解决来源混杂。</p>
+        </article>
+        <article>
+          <span>LEAVE-ONE-COHORT-OUT</span>
+          <strong>AUC 0–0.313</strong>
+          <h3>去掉整个队列后会崩塌。</h3>
+          <p>肺、正常、乳腺、胃癌队列逐一留出时，模型在多个折里灵敏度降到 0。这是“队列检测器”风险，不是部署级泛化。</p>
+        </article>
+        <article class="audit-warning">
+          <span>TTTY15 ARTIFACT</span>
+          <strong>AUC 0.563</strong>
+          <h3>强 hub 不等于真生物标志物。</h3>
+          <p>TTTY15 在胰腺癌训练样本中非零比例为 0，在肺癌队列约为 0.5，属于来源/平台伪影证据；因此必须从 hub 选择和解释中隔离。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section pdac-verdict-section">
+      <div>
+        <p class="section-label"><span>05</span> What is proven</p>
+        <h2>这个案例能证明什么。</h2>
+      </div>
+      <div class="pdac-verdict-grid">
+        <article>
+          <span>可以支持</span>
+          <ul>
+            <li>25 CpG 组合在指定的混合验证集上达到 AUC 0.9898、敏感性 0.941、特异性 0.987。</li>
+            <li>与 12 CpG 版本相比，误报从 20 降到 8。</li>
+            <li>能力图谱能找到可追溯的关联 hub，并连接到分子层面的验证证据。</li>
+            <li>系统能主动发现来源混杂、队列崩塌、TTTY15 伪影和阶段因果支持不足。</li>
+          </ul>
+        </article>
+        <article>
+          <span>不能支持</span>
+          <ul>
+            <li>已完成临床诊断或前瞻性 cfDNA 验证。</li>
+            <li>可区分 PDAC 与所有良性胰腺疾病；邻近正常参照只有 n=11。</li>
+            <li>Centric Tree hub 已经是最终因果靶点。</li>
+            <li>PSMD1 的表达变化驱动了疾病阶段进展。</li>
+            <li>一个高 AUC 可以替代 cohorts、干预和湿实验。</li>
+          </ul>
+        </article>
+      </div>
+      <div class="decomp-actions">
+        <a class="button button-primary" href="capabilities.html">查看能力拆解 <span>↗</span></a>
+        <a class="button button-ghost" href="index.html">返回能力主页</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071018">
+  <meta name="description" content="AIScience 对外能力图谱：说明可交付能力、真实案例、成熟度与适用边界，不披露内部实现。">
+  <title>能力图谱 — AIScience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../capability-atlas.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="atlas-header">
+    <a class="atlas-brand" href="../index.html" aria-label="返回 AIScience 能力主页">
+      <span class="atlas-brand-mark" aria-hidden="true">A</span>
+      <span>AIScience <small>/ CAPABILITY ATLAS</small></span>
+    </a>
+    <nav class="atlas-nav" aria-label="图谱导航">
+      <a href="#capabilities">能力矩阵</a>
+      <a href="#cases">真实案例</a>
+      <a href="#scope">公开边界</a>
+      <a class="nav-cta" href="../index.html">能力主页</a>
+    </nav>
+  </header>
+
+  <main class="atlas-main" id="main">
+    <section class="atlas-hero">
+      <div>
+        <p class="eyebrow">Public capability atlas / 2026</p>
+        <h1>知道我们能<br><em>交付什么。</em></h1>
+        <p class="hero-lede">
+          从多组学靶点判断，到蛋白质工程、构象与口袋分析、小分子和镜像多肽设计，
+          最终形成带证据、对照和停止条件的实验候选包。
+        </p>
+        <p class="privacy-note">只展示能力、案例与证据，不披露实现方法</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#capabilities">查看八项可交付能力</a>
+          <a class="secondary-action" href="#cases">查看真实项目结果</a>
+        </div>
+        <div class="hero-proof" aria-label="能力图谱摘要">
+          <div><strong>8</strong><span>能力域</span></div>
+          <div><strong>4</strong><span>疾病与分子案例族</span></div>
+          <div><strong>COMPUTE</strong><span>当前证据以计算验证为主</span></div>
+        </div>
+      </div>
+
+      <figure class="atlas-figure">
+        <img
+          id="conformationMotion"
+          src="../assets/evidence/psmd11-conformation-morph.gif"
+          alt="PSMD11 主构象与代表性状态之间的动态形变，碳灰白、氮蓝、氧红、硫黄"
+          width="990"
+          height="726"
+          data-animated="../assets/evidence/psmd11-conformation-morph.gif"
+          data-static="../assets/evidence/psmd11-conformation-morph.png"
+        >
+        <button
+          class="motion-toggle"
+          id="motionToggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="暂停动态构象"
+        >暂停动图</button>
+        <figcaption class="figure-caption">
+          <strong>PSMD11 / 构象状态比较</strong>
+          <span>展示性插值 · 非物理轨迹</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="atlas-section" id="capabilities">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">01 / What we deliver</p>
+          <h2>不是模型清单，<br>而是七类交付。</h2>
+        </div>
+        <p>
+          选择你关心的任务，直接查看对应输入、交付物、真实案例和不能越过的结论边界。
+          本页不说明任何实现组件、算法、参数或内部流程。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按任务筛选能力">
+        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-button" type="button" data-filter="discovery" aria-pressed="false">靶点发现</button>
+        <button class="filter-button" type="button" data-filter="engineering" aria-pressed="false">蛋白工程</button>
+        <button class="filter-button" type="button" data-filter="structure" aria-pressed="false">结构与口袋</button>
+        <button class="filter-button" type="button" data-filter="design" aria-pressed="false">分子设计</button>
+        <button class="filter-button" type="button" data-filter="assessment" aria-pressed="false">性质评估</button>
+        <button class="filter-button" type="button" data-filter="validation" aria-pressed="false">验证放行</button>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">显示全部 8 项能力</p>
+
+      <div class="capability-grid" id="capabilityGrid">
+        <article class="capability-card" data-categories="discovery">
+          <div class="card-topline"><span>01 / TARGET DISCOVERY</span><span>4 CASES</span></div>
+          <h3>从多组学找到值得追的问题</h3>
+          <p>把 DNA、RNA、甲基化、蛋白与临床信息收敛为带方向和可信度的靶点假设。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>候选靶点与相关分子实体</li>
+              <li>稳定性、混杂、伪影与适用域</li>
+              <li>因果可信度和下一轮验证建议</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PDAC</span><span class="case-tag">乳腺癌</span></div>
+          <p class="card-boundary">边界：关联不等于已证因果，hub 也不自动等于可干预靶点。</p>
+        </article>
+
+        <article class="capability-card" data-categories="discovery structure">
+          <div class="card-topline"><span>02 / TARGET DOSSIER</span><span>READY TO DESIGN</span></div>
+          <h3>从基因或序列形成可设计靶点档案</h3>
+          <p>把基因、转录本、蛋白序列、结构模型、基础注释和可设计性信息整理成统一入口。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>靶点、转录本与蛋白序列档案</li>
+              <li>结构模型和基础注释</li>
+              <li>结构质量、设计条件与缺口清单</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PSMD11</span><span class="case-tag">PSMD1</span><span class="case-tag">SRPK1</span><span class="case-tag">SRRM4</span></div>
+          <p class="card-boundary">边界：结构模型可支持后续设计，但不等同于实验解析结构。</p>
+        </article>
+
+        <article class="capability-card" data-categories="engineering">
+          <div class="card-topline"><span>03 / PROTEIN ENGINEERING</span><span>MULTI-SITE</span></div>
+          <h3>从序列与变体数据优化蛋白功能</h3>
+          <p>寻找更值得测试的单点或多点突变组合，并给出结构、功能和口袋层面的候选依据。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>优先变体序列与排名</li>
+              <li>突变体结构模型</li>
+              <li>功能预测、口袋结果与实验建议</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PSMD11</span><span class="case-tag">PSMD1</span><span class="case-tag">SRPK1</span><span class="case-tag">SRRM4</span></div>
+          <p class="card-boundary">边界：预测变体仍需表达、功能或结合实验确认。</p>
+        </article>
+
+        <article class="capability-card" data-categories="structure">
+          <div class="card-topline"><span>04 / CONFORMATION</span><span>MULTI-STATE</span></div>
+          <h3>从静态结构推进到蛋白状态</h3>
+          <p>识别代表性构象、状态频率和结构差异，判断口袋是否会随蛋白状态出现或消失。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>代表性构象集合与状态摘要</li>
+              <li>不同状态下的口袋变化</li>
+              <li>结构可及性与设计条件</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PSMD11</span><span class="case-tag">PSMD1</span></div>
+          <p class="card-boundary">边界：计算状态频率不是真实热力学概率。</p>
+        </article>
+
+        <article class="capability-card" data-categories="design">
+          <div class="card-topline"><span>05 / SMALL MOLECULES</span><span>1.5K LIBRARY</span></div>
+          <h3>从口袋走到可筛选的小分子候选</h3>
+          <p>形成具有结合姿态、亲和力、化学有效性和可制造性信息的化合物候选集。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>候选结构与结合姿态</li>
+              <li>亲和力、稳定性和风险排序</li>
+              <li>供应商、实验方法和对照建议</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PSMD1</span><span class="case-tag">PSMD11</span><span class="case-tag">SRPK1</span></div>
+          <p class="card-boundary">边界：候选生成和计算排序不等于活性、药效或成药。</p>
+        </article>
+
+        <article class="capability-card" data-categories="assessment">
+          <div class="card-topline"><span>06 / AFFINITY + ADMET</span><span>MODEL READY</span></div>
+          <h3>在合成前判断结合与可开发性风险</h3>
+          <p>对候选进行亲和力预测、ADMET 性质预测、成药性评估和优先级排序。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>预测结合强度与候选排名</li>
+              <li>吸收、分布、代谢、排泄和毒性风险</li>
+              <li>药性规则、综合评分与实验优先级</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">PSMD11</span><span class="case-tag">SRPK1</span></div>
+          <p class="card-boundary">边界：亲和力和 ADMET 都是模型预测，最终仍需 SPR、ITC、细胞或功能实验。</p>
+        </article>
+
+        <article class="capability-card" data-categories="design engineering">
+          <div class="card-topline"><span>07 / PEPTIDES</span><span>L / D</span></div>
+          <h3>从界面条件设计多肽与镜像多肽</h3>
+          <p>覆盖短肽、长肽、L/D 手性、界面 hotspot、方向姿态、多构象和实验对照。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>多肽候选与结构验证</li>
+              <li>手性、往返一致性和碰撞报告</li>
+              <li>候选、对照与可直接进入实验的面板</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">2PDZ</span><span class="case-tag">4ZEQ</span><span class="case-tag">1ZY3 · REJECTED</span></div>
+          <p class="card-boundary">边界：结构置信度与界面保留不等于真实亲和力或功能。</p>
+        </article>
+
+        <article class="capability-card" data-categories="validation">
+          <div class="card-topline"><span>08 / EVIDENCE + PANEL</span><span>FAIL CLOSED</span></div>
+          <h3>决定哪些候选值得进入实验</h3>
+          <p>把结构、性质、对照、未知项和停止条件组织成可执行实验包，而不是只交一张排行榜。</p>
+          <div class="deliver-block">
+            <span>你会拿到</span>
+            <ul>
+              <li>候选级证据账本与失败原因</li>
+              <li>候选和对照的实验面板</li>
+              <li>下一实验、验收标准和后续验证路径</li>
+            </ul>
+          </div>
+          <div class="case-tags"><span class="case-tag">13 → 3</span><span class="case-tag">20 CONTROLS</span><span class="case-tag">NO WET-LAB CLAIM</span></div>
+          <p class="card-boundary">边界：进入实验面板代表值得测试，不代表已经有效。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="atlas-section" id="cases">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">02 / Evidence in context</p>
+          <h2>不是演示数据，<br>而是真实问题留下的结果。</h2>
+        </div>
+        <p>
+          我们区分真实数据、计算验证和湿实验结论。以下案例用于说明能力边界，
+          不将计算候选包装成药物成功。
+        </p>
+      </div>
+
+      <div class="case-grid">
+        <article class="project-case">
+          <header><span>PANCREATIC CANCER</span><span>REAL MULTI-OMICS</span></header>
+          <h3>PDAC：找到靶点，也保留反证</h3>
+          <p>同时展示诊断组合、关联 hub、来源混杂、阶段梯度与伪影审计。</p>
+          <div class="project-metrics">
+            <div><strong>0.9898</strong><span>验证集 AUC</span></div>
+            <div><strong>1.000</strong><span>来源标签对照</span></div>
+            <div><strong>p=.804</strong><span>PSMD1 阶段梯度</span></div>
+          </div>
+          <p>结果支持继续研究 PSMD1，但并不支持简单的阶段驱动因果叙事。</p>
+        </article>
+
+        <article class="project-case">
+          <header><span>PROTEIN ENGINEERING</span><span>MULTI-TARGET</span></header>
+          <h3>PSMD11：从基因到候选</h3>
+          <p>交付靶点档案、蛋白结构、代表性状态、口袋比较，以及结合与 ADMET 评估结果。</p>
+          <div class="project-metrics">
+            <div><strong>100</strong><span>已评估构象</span></div>
+            <div><strong>-7.250</strong><span>预测结合分数</span></div>
+            <div><strong>0.799</strong><span>成药性评分</span></div>
+          </div>
+          <p>候选尚未完成功能、毒性或体内验证，因此只作为实验优先级输出。</p>
+        </article>
+
+        <article class="project-case">
+          <header><span>MIRROR PEPTIDES</span><span>L / D</span></header>
+          <h3>4ZEQ / 2PDZ / 1ZY3</h3>
+          <p>同时保留通过、校准不足和拒绝案例，不把所有高置信结构都视为成功。</p>
+          <div class="project-metrics">
+            <div><strong>0.919</strong><span>4ZEQ ipTM</span></div>
+            <div><strong>2 / 2</strong><span>2PDZ 结构门槛</span></div>
+            <div><strong>13 → 3</strong><span>候选进入实验面板</span></div>
+          </div>
+          <p>1ZY3 因相对参考面板不足被保留不确定性，没有越过正式放行门槛。</p>
+        </article>
+
+        <article class="project-case">
+          <header><span>MOLECULAR SELECTION</span><span>PREDICTION EVIDENCE</span></header>
+          <h3>亲和力与 ADMET 共同筛选</h3>
+          <p>交付结合、稳定性及吸收、分布、代谢、排泄和毒性风险摘要，帮助减少无信息实验。</p>
+          <div class="project-metrics">
+            <div><strong>25</strong><span>虚拟优先级候选</span></div>
+            <div><strong>7</strong><span>正交复核候选</span></div>
+            <div><strong>3 + 20</strong><span>候选与对照</span></div>
+          </div>
+          <p>预测结果用于候选优先级，湿实验用于确认；两类证据不会混写。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="atlas-section" id="scope">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">03 / Public boundary</p>
+          <h2>公开能力，<br>不公开配方。</h2>
+        </div>
+        <p>
+          公开层用于判断我们能不能解决你的问题；私有层保留实现资产。
+          这比展示技术名词更能评估交付质量。
+        </p>
+      </div>
+
+      <div class="scope-grid">
+        <article class="scope-panel public">
+          <h3>公开可见</h3>
+          <ul>
+            <li>可交付能力与典型输入输出</li>
+            <li>真实案例、聚合指标与失败结果</li>
+            <li>成熟度、适用域和停止条件</li>
+            <li>合作前可评估的能力边界</li>
+          </ul>
+        </article>
+        <article class="scope-panel private">
+          <h3>保留私有</h3>
+          <ul>
+            <li>内部方法与配置</li>
+            <li>运行记录、版本与内部审计</li>
+            <li>代码、部署与访问凭据</li>
+            <li>客户数据、实验记录和未脱敏产物</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <footer class="atlas-footer">
+      <span>PUBLIC CAPABILITY ONLY · IMPLEMENTATION PRIVATE</span>
+      <a href="../index.html">返回 AIScience 能力主页 →</a>
+    </footer>
+  </main>
+
+  <script>
+    const filterButtons = document.querySelectorAll(".filter-button");
+    const cards = Array.from(document.querySelectorAll(".capability-card"));
+    const filterStatus = document.querySelector("#filterStatus");
+
+    function applyFilter(filter) {
+      let visible = 0;
+      cards.forEach((card) => {
+        const categories = (card.dataset.categories || "").split(/\s+/);
+        const show = filter === "all" || categories.includes(filter);
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      filterButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
+      });
+      filterStatus.textContent =
+        filter === "all" ? `显示全部 ${visible} 项能力` : `当前显示 ${visible} 项能力`;
+    }
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => applyFilter(button.dataset.filter));
+    });
+
+    const motionToggle = document.querySelector("#motionToggle");
+    const conformationMotion = document.querySelector("#conformationMotion");
+    motionToggle.addEventListener("click", () => {
+      const paused = motionToggle.getAttribute("aria-pressed") === "true";
+      const nextPaused = !paused;
+      motionToggle.setAttribute("aria-pressed", String(nextPaused));
+      motionToggle.setAttribute("aria-label", nextPaused ? "播放动态构象" : "暂停动态构象");
+      motionToggle.textContent = nextPaused ? "播放动图" : "暂停动图";
+      conformationMotion.src = nextPaused
+        ? conformationMotion.dataset.static
+        : conformationMotion.dataset.animated;
+    });
+  </script>
+</body>
+</html>
