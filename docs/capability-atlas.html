@@ -23,7 +23,7 @@
     <nav class="atlas-nav" aria-label="图谱导航">
       <a href="#capabilities">能力矩阵</a>
       <a href="#cases">真实案例</a>
-      <a href="#scope">公开边界</a>
+      <a href="#scope">证据说明</a>
       <a class="nav-cta" href="../index.html">能力主页</a>
     </nav>
   </header>
@@ -77,7 +77,7 @@
       <div class="section-heading">
         <div>
           <p class="section-kicker">01 / What we deliver</p>
-          <h2>不是模型清单，<br>而是七类交付。</h2>
+          <h2>不是工具清单，<br>而是七类交付。</h2>
         </div>
         <p>
           选择你关心的任务，直接查看对应输入、交付物、真实案例和不能越过的结论边界。
@@ -205,7 +205,12 @@
               <li>候选、对照与可直接进入实验的面板</li>
             </ul>
           </div>
-          <div class="case-tags"><span class="case-tag">2PDZ</span><span class="case-tag">4ZEQ</span><span class="case-tag">1ZY3 · REJECTED</span></div>
+          <div class="case-tags">
+            <span class="case-tag">1YCR</span>
+            <span class="case-tag">3LNZ</span>
+            <span class="case-tag">8ZYP · REJECTED</span>
+            <span class="case-tag">1TTV · REJECTED</span>
+          </div>
           <p class="card-boundary">边界：结构置信度与界面保留不等于真实亲和力或功能。</p>
         </article>
 
@@ -265,15 +270,19 @@
         </article>
 
         <article class="project-case">
-          <header><span>MIRROR PEPTIDES</span><span>L / D</span></header>
-          <h3>4ZEQ / 2PDZ / 1ZY3</h3>
-          <p>同时保留通过、校准不足和拒绝案例，不把所有高置信结构都视为成功。</p>
+          <header><span>PEPTIDE RELEASE</span><span>4 PUBLIC PDB</span></header>
+          <h3>多肽候选的放行与拒绝</h3>
+          <p>
+            1YCR（MDM2–p53）与 3LNZ（MDM2–PMI）通过结构复核；
+            8ZYP（hERG）与 1TTV（MDM2）被明确拒绝。
+          </p>
           <div class="project-metrics">
-            <div><strong>0.919</strong><span>4ZEQ ipTM</span></div>
-            <div><strong>2 / 2</strong><span>2PDZ 结构门槛</span></div>
-            <div><strong>13 → 3</strong><span>候选进入实验面板</span></div>
+            <div><strong>4</strong><span>公开 PDB 案例</span></div>
+            <div><strong>2 / 2</strong><span>通过 / 拒绝</span></div>
+            <div><strong>1.000</strong><span>通过案例热点保留</span></div>
           </div>
-          <p>1ZY3 因相对参考面板不足被保留不确定性，没有越过正式放行门槛。</p>
+          <p>8ZYP 因 pLDDT 0.460 不足被拒绝；1TTV 因 ipTM 0.313 不足被拒绝。</p>
+          <a class="case-link" href="../index.html#demo">查看四案例分步回放 →</a>
         </article>
 
         <article class="project-case">
@@ -293,18 +302,18 @@
     <section class="atlas-section" id="scope">
       <div class="section-heading">
         <div>
-          <p class="section-kicker">03 / Public boundary</p>
-          <h2>公开能力，<br>不公开配方。</h2>
+          <p class="section-kicker">03 / Evidence guide</p>
+          <h2>先看结果，<br>再看证据。</h2>
         </div>
         <p>
-          公开层用于判断我们能不能解决你的问题；私有层保留实现资产。
-          这比展示技术名词更能评估交付质量。
+          同一页里同时保留通过结果、拒绝原因和适用边界，帮助读者判断每项能力
+          已经走到哪一步，以及下一步还需要什么证据。
         </p>
       </div>
 
       <div class="scope-grid">
-        <article class="scope-panel public">
-          <h3>公开可见</h3>
+        <article class="scope-panel evidence">
+          <h3>当前可以确认</h3>
           <ul>
             <li>可交付能力与典型输入输出</li>
             <li>真实案例、聚合指标与失败结果</li>
@@ -312,20 +321,20 @@
             <li>合作前可评估的能力边界</li>
           </ul>
         </article>
-        <article class="scope-panel private">
-          <h3>保留私有</h3>
+        <article class="scope-panel limits">
+          <h3>仍需继续验证</h3>
           <ul>
-            <li>内部方法与配置</li>
-            <li>运行记录、版本与内部审计</li>
-            <li>代码、部署与访问凭据</li>
-            <li>客户数据、实验记录和未脱敏产物</li>
+            <li>计算结构不等于真实结合亲和力</li>
+            <li>公开结构案例不等于新靶点泛化</li>
+            <li>当前公开案例尚未完成湿实验闭环</li>
+            <li>跨学科能力仍需各领域独立验收</li>
           </ul>
         </article>
       </div>
     </section>
 
     <footer class="atlas-footer">
-      <span>PUBLIC CAPABILITY ONLY · IMPLEMENTATION PRIVATE</span>
+      <span>CAPABILITY · EVIDENCE · NEXT STEP</span>
       <a href="../index.html">返回 AIScience 能力主页 →</a>
     </footer>
   </main>
