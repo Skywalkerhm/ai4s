@@ -8,7 +8,7 @@ window.AISCIENCE_DEMO_DATA = {
     {
       "id": "1ycr",
       "pdb": "1YCR",
-      "label": "MDM2–p53 · 13 aa",
+      "label": "MXX2–pXX · 13 aa",
       "length": 13,
       "evidence": "L2 / L3",
       "code": "MP-1YCR-01",
@@ -33,11 +33,11 @@ window.AISCIENCE_DEMO_DATA = {
           "value": "227"
         }
       ],
-      "note": "候选在 MDM2–p53 公开复合物界面中通过当前计算复核。该案例只支持结构相容性，不代表 p53 通路活性、真实结合强度或治疗作用。",
+      "note": "候选在 MXX2–pXX 公开复合物界面中通过当前计算复核。该案例只支持结构相容性，不代表 pXX 通路活性、真实结合强度或治疗作用。",
       "stages": [
         {
           "name": "结构输入",
-          "detail": "1YCR 提供 MDM2 与 p53 肽的公开复合物结构",
+          "detail": "1YCR 提供 MXX2 与 pXX 肽的公开复合物结构",
           "result": "PASS"
         },
         {
@@ -67,7 +67,7 @@ window.AISCIENCE_DEMO_DATA = {
         },
         {
           "name": "实验建议",
-          "detail": "建议结合实验确认 MDM2 结合；功能通路由下游实验决定",
+          "detail": "建议结合实验确认 MXX2 结合；功能通路由下游实验决定",
           "result": "TRACEABLE"
         }
       ]
@@ -75,7 +75,7 @@ window.AISCIENCE_DEMO_DATA = {
     {
       "id": "3lnz",
       "pdb": "3LNZ",
-      "label": "MDM2–PMI · 12 aa",
+      "label": "MXX2–PMI · 12 aa",
       "length": 12,
       "evidence": "L2 / L3",
       "code": "MP-3LNZ-01",
@@ -100,11 +100,11 @@ window.AISCIENCE_DEMO_DATA = {
           "value": "231"
         }
       ],
-      "note": "该候选在公开 MDM2–PMI 复合物界面中通过当前计算复核。早期热点保留不足的结构已不再用于放行，历史负结果仍保留为证据。",
+      "note": "该候选在公开 MXX2–PMI 复合物界面中通过当前计算复核。早期热点保留不足的结构已不再用于放行，历史负结果仍保留为证据。",
       "stages": [
         {
           "name": "结构输入",
-          "detail": "3LNZ 提供 MDM2 与 12 残基 PMI 肽的公开结构",
+          "detail": "3LNZ 提供 MXX2 与 12 残基 PMI 肽的公开结构",
           "result": "PASS"
         },
         {
@@ -134,7 +134,7 @@ window.AISCIENCE_DEMO_DATA = {
         },
         {
           "name": "实验建议",
-          "detail": "建议进入 MDM2 结合验证；不能据此宣称通路功能",
+          "detail": "建议进入 MXX2 结合验证；不能据此宣称通路功能",
           "result": "TRACEABLE"
         }
       ]
@@ -209,7 +209,7 @@ window.AISCIENCE_DEMO_DATA = {
     {
       "id": "1ttv",
       "pdb": "1TTV",
-      "label": "MDM2 · 10 aa",
+      "label": "MXX2 · 10 aa",
       "length": 10,
       "evidence": "L1 / LIMITED",
       "code": "MP-1TTV-01",
@@ -238,7 +238,7 @@ window.AISCIENCE_DEMO_DATA = {
       "stages": [
         {
           "name": "结构输入",
-          "detail": "1TTV 提供 MDM2 受体结构，但公开配体是小分子",
+          "detail": "1TTV 提供 MXX2 受体结构，但公开配体是小分子",
           "result": "PASS"
         },
         {
@@ -248,7 +248,7 @@ window.AISCIENCE_DEMO_DATA = {
         },
         {
           "name": "界面证据",
-          "detail": "缺少 MDM2–p53 肽参考界面，结合姿态只能形成有限证据",
+          "detail": "缺少 MXX2–pXX 肽参考界面，结合姿态只能形成有限证据",
           "result": "LIMITED"
         },
         {
@@ -268,7 +268,7 @@ window.AISCIENCE_DEMO_DATA = {
         },
         {
           "name": "实验建议",
-          "detail": "拒绝放行；应换用真实 MDM2–p53 界面重新形成候选",
+          "detail": "拒绝放行；应换用真实 MXX2–pXX 界面重新形成候选",
           "result": "TRACEABLE"
         }
       ]

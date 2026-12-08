@@ -107,7 +107,7 @@
           <h2>真实枢纽与证据路径。</h2>
         </div>
         <p class="section-intro">
-          图像展示 PDAC 案例中的代表性关联 hub 与证据路径；
+          基因符号按公开展示规则进行局部遮蔽。图像展示 PDAC 案例中的代表性关联 hub 与证据路径；
           它提供关联与假设，不自带最终因果结论。
         </p>
       </div>
@@ -122,31 +122,31 @@
       <div class="hub-cards">
         <article>
           <span>21.4%</span>
-          <h3><span class="gene-symbol">SFTPA2</span><small>表面活性蛋白 A2</small></h3>
+          <h3><span class="gene-symbol">SFXXA2</span><small>表面活性蛋白 A2</small></h3>
           <p>RNA 高敏感 hub，可能涉及异位表达或特定间质/细胞亚群。</p>
           <small>hypothesis · not causal proof</small>
         </article>
         <article>
           <span>13.9%</span>
-          <h3><span class="gene-symbol">B2M</span><small>β2-微球蛋白</small></h3>
+          <h3><span class="gene-symbol">BXXM</span><small>β2-微球蛋白</small></h3>
           <p>MHC-I 与免疫逃逸相关，可能反映肿瘤及免疫微环境的混合信号。</p>
           <small>immune-associated hub</small>
         </article>
         <article>
           <span>11.9%</span>
-          <h3><span class="gene-symbol">CHIT1</span><small>几丁质酶 1</small></h3>
+          <h3><span class="gene-symbol">CXXT1</span><small>几丁质酶 1</small></h3>
           <p>巨噬细胞和炎症相关信号；在 bulk 数据中需警惕细胞组成混杂。</p>
           <small>microenvironment hub</small>
         </article>
         <article>
           <span>11.5%</span>
-          <h3><span class="gene-symbol">IGHG3</span><small>IgG3 重链恒定区</small></h3>
+          <h3><span class="gene-symbol">IXXG3</span><small>IgG3 重链恒定区</small></h3>
           <p>B 细胞/浆细胞相关，高关联可能反映浸润比例而非肿瘤细胞自主机制。</p>
           <small>composition-sensitive hub</small>
         </article>
         <article>
           <span>4.6%</span>
-          <h3><span class="gene-symbol">F8A3</span><small>凝血因子 VIII 相关基因</small></h3>
+          <h3><span class="gene-symbol">FXXA3</span><small>凝血因子 VIII 相关基因</small></h3>
           <p>血管/间质相关 RNA 信号，需结合空间与细胞类型数据复核。</p>
           <small>context-dependent</small>
         </article>
@@ -161,9 +161,9 @@
         <table>
           <thead><tr><th>Hub</th><th>Top CpG</th><th>Pearson r</th><th>FDR</th><th>Partial r</th></tr></thead>
           <tbody>
-            <tr><td>B2M</td><td><code>cg25064910</code></td><td>0.679</td><td>9.37e-11</td><td>0.497</td></tr>
-            <tr><td>CHIT1</td><td><code>cg19380303</code></td><td>−0.560</td><td>7.90e-15</td><td>−0.495</td></tr>
-            <tr><td>IGHG3</td><td><code>cg08217545</code></td><td>0.705</td><td>5.50e-26</td><td>0.347</td></tr>
+            <tr><td>BXXM</td><td><code>cg25064910</code></td><td>0.679</td><td>9.37e-11</td><td>0.497</td></tr>
+            <tr><td>CXXT1</td><td><code>cg19380303</code></td><td>−0.560</td><td>7.90e-15</td><td>−0.495</td></tr>
+            <tr><td>IXXG3</td><td><code>cg08217545</code></td><td>0.705</td><td>5.50e-26</td><td>0.347</td></tr>
           </tbody>
         </table>
       </div>
@@ -176,26 +176,26 @@
           <h2>疾病阶段能支持因果，<br>也可能否证一个直觉。</h2>
         </div>
         <p class="section-intro">
-          PSMD1 是 DNA/RNA 同时出现的主导 hub，但在这个 readout 中，Stage I–IV 表达没有显著梯度；
+          PXXD1 是 DNA/RNA 同时出现的主导 hub，但在这个 readout 中，Stage I–IV 表达没有显著梯度；
           生存关联存在，也不能单独证明它驱动疾病进展。
         </p>
       </div>
 
       <div class="causal-readout">
         <figure>
-          <img src="assets/evidence/pdac-psmd1-stage.png" alt="PSMD1 在胰腺癌 Stage I 到 IV 中的表达分布">
+          <img src="assets/evidence/pdac-stage-readout.png" alt="PXXD1 在胰腺癌 Stage I 到 IV 中的表达分布">
           <figcaption>Disease-stage readout · Kruskal–Wallis p = 0.8044</figcaption>
         </figure>
         <figure>
-          <img src="assets/evidence/pdac-psmd1-survival.png" alt="PSMD1 高表达与低表达组在 TCGA-PAAD 中的生存曲线">
+          <img src="assets/evidence/pdac-survival-readout.png" alt="PXXD1 高表达与低表达组在 TCGA-PAAD 中的生存曲线">
           <figcaption>Outcome association · log-rank p = 0.0477</figcaption>
         </figure>
         <div class="causal-verdict">
           <span>VERDICT</span>
           <h3>关联成立，阶段因果支持不足。</h3>
           <p>
-            PSMD1 仍可作为值得进一步研究的关联 hub，但当前阶段图不支持“随疾病阶段单调驱动”的简单叙事。
-            如果后续纵向数据或扰动实验显示 PSMD1 改变早于表型、且干预能改变下游功能，因果等级才应上调。
+            PXXD1 仍可作为值得进一步研究的关联 hub，但当前阶段图不支持“随疾病阶段单调驱动”的简单叙事。
+            如果后续纵向数据或扰动实验显示 PXXD1 改变早于表型、且干预能改变下游功能，因果等级才应上调。
           </p>
         </div>
       </div>
@@ -229,10 +229,10 @@
           <p>肺、正常、乳腺、胃癌队列逐一留出时，模型在多个折里灵敏度降到 0。这是“队列检测器”风险，不是部署级泛化。</p>
         </article>
         <article class="audit-warning">
-          <span>TTTY15 ARTIFACT</span>
+          <span>TXXY15 ARTIFACT</span>
           <strong>AUC 0.563</strong>
           <h3>强 hub 不等于真生物标志物。</h3>
-          <p>TTTY15 在胰腺癌训练样本中非零比例为 0，在肺癌队列约为 0.5，属于来源/平台伪影证据；因此必须从 hub 选择和解释中隔离。</p>
+          <p>TXXY15 在胰腺癌训练样本中非零比例为 0，在肺癌队列约为 0.5，属于来源/平台伪影证据；因此必须从 hub 选择和解释中隔离。</p>
         </article>
       </div>
     </section>
@@ -249,7 +249,7 @@
             <li>25 CpG 组合在指定的混合验证集上达到 AUC 0.9898、敏感性 0.941、特异性 0.987。</li>
             <li>与 12 CpG 版本相比，误报从 20 降到 8。</li>
             <li>能力图谱能找到可追溯的关联 hub，并连接到分子层面的验证证据。</li>
-            <li>系统能主动发现来源混杂、队列崩塌、TTTY15 伪影和阶段因果支持不足。</li>
+            <li>系统能主动发现来源混杂、队列崩塌、TXXY15 伪影和阶段因果支持不足。</li>
           </ul>
         </article>
         <article>
@@ -258,7 +258,7 @@
             <li>已完成临床诊断或前瞻性 cfDNA 验证。</li>
             <li>可区分 PDAC 与所有良性胰腺疾病；邻近正常参照只有 n=11。</li>
             <li>Centric Tree hub 已经是最终因果靶点。</li>
-            <li>PSMD1 的表达变化驱动了疾病阶段进展。</li>
+            <li>PXXD1 的表达变化驱动了疾病阶段进展。</li>
             <li>一个高 AUC 可以替代 cohorts、干预和湿实验。</li>
           </ul>
         </article>
