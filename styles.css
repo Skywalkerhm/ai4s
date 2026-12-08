@@ -185,6 +185,15 @@ button {
   border-radius: 999px;
 }
 
+.site-nav .language-switch {
+  padding: 0 .55rem;
+  color: var(--cyan);
+  border: 1px solid rgba(109, 219, 245, .25);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: .66rem;
+}
+
 .hero {
   position: relative;
   max-width: var(--max);

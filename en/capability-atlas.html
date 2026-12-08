@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AIScience capability atlas: deliverables, real cases, maturity, and evidence boundaries.">
+  <title>Capability Atlas — AIScience</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../capability-atlas.css">
+  <link rel="stylesheet" href="../locale-en.css">
+</head>
+<body class="lang-en">
+  <header class="atlas-header">
+    <a class="atlas-brand" href="index.html"><span class="atlas-brand-mark" aria-hidden="true">A</span><span>AIScience <small>/ CAPABILITY ATLAS</small></span></a>
+    <nav class="atlas-nav"><a href="#capabilities">Capability matrix</a><a href="#cases">Real cases</a><a href="#scope">Evidence guide</a><a class="language-switch" href="../docs/capability-atlas.html" hreflang="zh-CN">中文</a><a class="nav-cta" href="index.html">Home</a></nav>
+  </header>
+  <main class="atlas-main">
+    <section class="atlas-hero">
+      <div>
+        <p class="eyebrow">Public capability atlas / 2026</p>
+        <h1>Know what we<br><em>can deliver.</em></h1>
+        <p class="hero-lede">From multi-omics target assessment and protein engineering to structural analysis, small molecules, and peptide design, we produce reviewable candidate packages with evidence and stopping conditions.</p>
+        <p class="privacy-note">Capabilities, cases, and evidence only · implementation is not disclosed</p>
+        <div class="hero-actions"><a class="primary-action" href="#capabilities">View eight deliverables</a><a class="secondary-action" href="#cases">View real cases</a></div>
+        <div class="hero-proof"><div><strong>8</strong><span>capability areas</span></div><div><strong>4</strong><span>case families</span></div><div><strong>COMPUTE</strong><span>current evidence is computational</span></div></div>
+      </div>
+      <figure class="atlas-figure">
+        <img id="conformationMotion" src="../assets/evidence/conformation-states-morph.gif" alt="Two representative PXXD11 states, colored by element" width="990" height="726" data-animated="../assets/evidence/conformation-states-morph.gif" data-static="../assets/evidence/conformation-states-morph.png">
+        <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false">Pause</button>
+        <figcaption class="figure-caption"><strong>PXXD11 / state comparison</strong><span>Illustrative interpolation · not a physical trajectory</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="atlas-section" id="capabilities">
+      <div class="section-heading"><div><p class="section-kicker">01 / What we deliver</p><h2>Not a tool list.<br>Eight deliverables.</h2></div><p>Select a task to inspect the input, output, real case, and claim boundary.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter capabilities">
+        <button class="filter-button" data-filter="all" aria-pressed="true">All</button><button class="filter-button" data-filter="discovery" aria-pressed="false">Discovery</button><button class="filter-button" data-filter="engineering" aria-pressed="false">Protein engineering</button><button class="filter-button" data-filter="structure" aria-pressed="false">Structure</button><button class="filter-button" data-filter="design" aria-pressed="false">Design</button><button class="filter-button" data-filter="assessment" aria-pressed="false">Assessment</button><button class="filter-button" data-filter="validation" aria-pressed="false">Validation</button>
+      </div>
+      <p class="filter-status" id="filterStatus">Showing all 8 capabilities</p>
+      <div class="capability-grid" id="capabilityGrid">
+        <article class="capability-card" data-categories="discovery"><div class="card-topline"><span>01 / TARGET DISCOVERY</span><span>4 CASES</span></div><h3>Find problems worth pursuing</h3><p>Turn DNA, RNA, methylation, protein, and clinical information into target hypotheses with direction and confidence.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Candidate targets and molecular entities</li><li>Stability, confounding, artifacts, and applicability</li><li>Evidence level and validation advice</li></ul></div><div class="case-tags"><span class="case-tag">PDAC</span><span class="case-tag">Breast cancer</span></div><p class="card-boundary">Association is not proven causality; a hub is not automatically a tractable target.</p></article>
+        <article class="capability-card" data-categories="discovery structure"><div class="card-topline"><span>02 / TARGET DOSSIER</span><span>DESIGN READY</span></div><h3>Build a design-ready target dossier</h3><p>Unify gene, transcript, protein sequence, structure, annotation, and designability information.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Target and sequence dossier</li><li>Structural model and annotations</li><li>Quality gaps and design conditions</li></ul></div><div class="case-tags"><span class="case-tag">PXXD11</span><span class="case-tag">PXXD1</span><span class="case-tag">SXXK1</span><span class="case-tag">SXXM4</span></div><p class="card-boundary">A structural model is not an experimentally solved structure.</p></article>
+        <article class="capability-card" data-categories="engineering"><div class="card-topline"><span>03 / PROTEIN ENGINEERING</span><span>MULTI-SITE</span></div><h3>Optimize protein function</h3><p>Prioritize single- and multi-site variants with structural, functional, and pocket-level evidence.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Prioritized variant sequences</li><li>Variant structural models</li><li>Functional prediction and experiment advice</li></ul></div><p class="card-boundary">Predicted variants still require expression and functional assays.</p></article>
+        <article class="capability-card" data-categories="structure"><div class="card-topline"><span>04 / CONFORMATION</span><span>MULTI-STATE</span></div><h3>Move from static structure to protein states</h3><p>Compare representative states, state frequencies, structural differences, and pocket accessibility.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Representative state set</li><li>Pocket changes across states</li><li>Accessibility and design conditions</li></ul></div><p class="card-boundary">Computed state frequency is not a thermodynamic probability.</p></article>
+        <article class="capability-card" data-categories="design"><div class="card-topline"><span>05 / SMALL MOLECULES</span><span>1.5K LIBRARY</span></div><h3>Produce a reviewable compound set</h3><p>Deliver structures, poses, affinity and safety-related predictions, and experimental priorities.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Candidate structures and poses</li><li>Affinity, stability, and risk ranking</li><li>Supplier and assay recommendations</li></ul></div><p class="card-boundary">Computational ranking is not activity, efficacy, or drug-likeness in a patient.</p></article>
+        <article class="capability-card" data-categories="assessment"><div class="card-topline"><span>06 / AFFINITY + ADMET</span><span>PREDICTION EVIDENCE</span></div><h3>Assess binding and developability risk</h3><p>Provide predicted binding strength, ADMET properties, risk summaries, and candidate priority.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Predicted binding and candidate ranking</li><li>Absorption, distribution, metabolism, excretion, and toxicity risks</li><li>Experimental priority</li></ul></div><p class="card-boundary">Predictions require SPR, ITC, cellular, or functional validation.</p></article>
+        <article class="capability-card" data-categories="design engineering"><div class="card-topline"><span>07 / PEPTIDES</span><span>L / D</span></div><h3>Design peptides and mirror peptides</h3><p>Cover short and long peptides, chirality, interfaces, hotspots, multi-state structure, and controls.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Peptide candidates and structural validation</li><li>Chirality, round-trip, and collision reports</li><li>Candidates, controls, and an experiment panel</li></ul></div><div class="case-tags"><span class="case-tag">1YCR</span><span class="case-tag">3LNZ</span><span class="case-tag">8ZYP · REJECTED</span><span class="case-tag">1TTV · REJECTED</span></div><p class="card-boundary">Structure confidence is not measured affinity or function.</p></article>
+        <article class="capability-card" data-categories="validation"><div class="card-topline"><span>08 / EVIDENCE + PANEL</span><span>FAIL CLOSED</span></div><h3>Decide what should enter experiments</h3><p>Organize candidates, controls, evidence, unknowns, and stopping criteria into an executable package.</p><div class="deliver-block"><span>YOU RECEIVE</span><ul><li>Candidate-level evidence record</li><li>Candidate and control panel</li><li>Next assay, acceptance criteria, and validation path</li></ul></div><p class="card-boundary">Entering an experiment panel means “worth testing,” not “already effective.”</p></article>
+      </div>
+    </section>
+
+    <section class="atlas-section" id="cases">
+      <div class="section-heading"><div><p class="section-kicker">02 / Evidence in context</p><h2>Results from real questions, with boundaries.</h2></div><p>We separate real data, computational validation, and wet-lab evidence.</p></div>
+      <div class="case-grid">
+        <article class="project-case"><header><span>PANCREATIC CANCER</span><span>REAL MULTI-OMICS</span></header><h3>PDAC: target evidence with counter-evidence</h3><p>The case includes a diagnostic panel, hub evidence, source confounding, stage analysis, and artifact checks.</p><div class="project-metrics"><div><strong>0.9898</strong><span>validation AUC</span></div><div><strong>1.000</strong><span>source-label baseline</span></div><div><strong>p=.804</strong><span>PXXD1 stage gradient</span></div></div><p>PXXD1 remains outcome-associated but does not support a simple stage-driver story.</p></article>
+        <article class="project-case"><header><span>PROTEIN ENGINEERING</span><span>MULTI-TARGET</span></header><h3>PXXD11: from gene to candidate</h3><p>Deliver target dossiers, structures, representative states, pocket comparisons, binding assessment, and ADMET evaluation.</p><div class="project-metrics"><div><strong>100</strong><span>states evaluated</span></div><div><strong>-7.250</strong><span>predicted binding score</span></div><div><strong>0.799</strong><span>drug-likeness score</span></div></div><p>The candidate has not completed functional, toxicity, or in-vivo validation.</p></article>
+        <article class="project-case"><header><span>PEPTIDE RELEASE</span><span>4 PUBLIC PDB</span></header><h3>Advancing or rejecting peptide candidates</h3><p>1YCR and 3LNZ passed structural review; 8ZYP and 1TTV were rejected.</p><div class="project-metrics"><div><strong>4</strong><span>public PDB cases</span></div><div><strong>2 / 2</strong><span>passed / rejected</span></div><div><strong>1.000</strong><span>hotspot retention in passed cases</span></div></div><p>8ZYP failed on pLDDT 0.460; 1TTV failed on ipTM 0.313.</p><a class="case-link" href="index.html#demo">Replay all four cases →</a></article>
+        <article class="project-case"><header><span>MOLECULAR SELECTION</span><span>PREDICTION EVIDENCE</span></header><h3>Affinity and ADMET prioritization</h3><p>Deliver binding, stability, ADMET, and developability summaries before costly experiments.</p><div class="project-metrics"><div><strong>25</strong><span>prioritized compounds</span></div><div><strong>7</strong><span>orthogonal reviews</span></div><div><strong>3 + 20</strong><span>candidates + controls</span></div></div><p>Prediction prioritizes; wet-lab evidence confirms.</p></article>
+      </div>
+    </section>
+
+    <section class="atlas-section" id="scope">
+      <div class="section-heading"><div><p class="section-kicker">03 / Evidence guide</p><h2>Read the result first.<br>Then read the evidence.</h2></div><p>Passed outcomes, rejection reasons, and applicable limits appear together so each claim can be placed at the right evidence level.</p></div>
+      <div class="scope-grid">
+        <article class="scope-panel evidence"><h3>Currently supported</h3><ul><li>Deliverables and typical inputs/outputs</li><li>Real cases, aggregate metrics, and rejected results</li><li>Maturity, applicability, and stopping conditions</li><li>Reviewable capability boundaries</li></ul></article>
+        <article class="scope-panel limits"><h3>Still requires validation</h3><ul><li>Predicted structure is not measured affinity</li><li>Known-interface redesign is not novel-target generalization</li><li>Public computational cases do not yet close a wet-lab loop</li><li>Cross-domain abilities require domain-specific validation</li></ul></article>
+      </div>
+    </section>
+    <footer class="atlas-footer"><span>CAPABILITY · EVIDENCE · NEXT STEP</span><a href="index.html">Back to AIScience →</a></footer>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll(".filter-button");
+    const cards = Array.from(document.querySelectorAll(".capability-card"));
+    const status = document.querySelector("#filterStatus");
+    buttons.forEach((button) => button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+      let shown = 0;
+      cards.forEach((card) => {
+        const show = filter === "all" || card.dataset.categories.includes(filter);
+        card.hidden = !show;
+        if (show) shown += 1;
+      });
+      status.textContent = `Showing ${shown} ${shown === 1 ? "capability" : "capabilities"}`;
+    }));
+    const toggle = document.querySelector("#motionToggle");
+    const image = document.querySelector("#conformationMotion");
+    toggle.addEventListener("click", () => {
+      const paused = toggle.getAttribute("aria-pressed") === "true";
+      const next = !paused;
+      toggle.setAttribute("aria-pressed", String(next));
+      toggle.textContent = next ? "Play" : "Pause";
+      image.src = next ? image.dataset.static : image.dataset.animated;
+    });
+  </script>
+</body>
+</html>

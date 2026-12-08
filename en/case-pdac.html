@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071018">
+  <meta name="description" content="Public PDAC evidence case: multi-omics panel, masked hubs, stage evidence, and stress tests.">
+  <title>PDAC Evidence Case — AIScience</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../case-pdac.css">
+  <link rel="stylesheet" href="../locale-en.css">
+</head>
+<body class="pdac-page lang-en">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>AIScience <small>/ 4B</small></span></a>
+    <nav class="site-nav"><a href="index.html#deliverables">Capabilities</a><a href="capabilities.html">Analysis</a><a href="index.html#evidence">Evidence</a><a href="why-aiscience.html">Why trust us</a><a class="language-switch" href="../case-pdac.html" hreflang="zh-CN">中文</a><a class="nav-cta" href="capability-atlas.html">Capability atlas</a></nav>
+  </header>
+  <main>
+    <section class="pdac-hero">
+      <div>
+        <p class="eyebrow"><span></span> Real upstream case / PDAC</p>
+        <h1><span>Pancreatic cancer multi-omics,</span><em>from association to reviewable evidence.</em></h1>
+        <p class="hero-lede">This is not a mock-up. The case presents a 25-CpG panel, masked hub evidence, source confounding, cohort stress tests, artifacts, and causal uncertainty together.</p>
+        <div class="case-badges"><span>PUBLIC AGGREGATE METRICS</span><span>COMPUTATIONAL EVIDENCE</span><span>NO WET-LAB CLAIM</span></div>
+      </div>
+      <div class="pdac-hero-score"><span>25-CpG combination panel</span><strong>0.9898</strong><small>validation AUC · n = 688</small><div><i style="width:98.98%"></i></div></div>
+    </section>
+
+    <section class="section pdac-overview">
+      <div class="section-heading"><div><p class="section-label"><span>01</span> Diagnostic panel</p><h2>A combination can outperform a single-marker story.</h2></div><p class="section-intro">The validation set is used for evaluation only. The 25 CpGs form one combined input rather than a simple sum of 25 independent markers.</p></div>
+      <div class="pdac-metrics"><article><span>AUC</span><strong>0.9898</strong><small>validation holdout</small></article><article><span>Sensitivity</span><strong>94.12%</strong><small>80 / 85 PDAC positive</small></article><article><span>Specificity</span><strong>98.67%</strong><small>595 / 603 negative</small></article><article><span>False positives</span><strong>8</strong><small>12-CpG predecessor had 20</small></article></div>
+      <div class="pdac-panel-table">
+        <div class="panel-row panel-row-head"><span>Panel</span><span>AUC</span><span>Accuracy</span><span>Sensitivity</span><span>Specificity</span><span>FP</span></div>
+        <div class="panel-row"><strong>12 CpG</strong><span>0.9876</span><span>0.9622</span><span>0.9294</span><span>0.9668</span><span>20</span></div>
+        <div class="panel-row panel-row-best"><strong>25 CpG</strong><span>0.9898</span><span>0.9811</span><span>0.9412</span><span>0.9867</span><span>8</span></div>
+      </div>
+    </section>
+
+    <section class="section pdac-tree-section">
+      <div class="section-heading"><div><p class="section-label"><span>02</span> Centric Tree</p><h2>Real hubs and evidence paths.</h2></div><p class="section-intro">Gene symbols are partially masked for public display. The figure shows association candidates, biological context, and cross-omics checks; it does not establish causality.</p></div>
+      <figure class="real-tree-figure"><a href="../assets/evidence/pdac-centric-tree-top5-v2.png" target="_blank" rel="noopener"><img src="../assets/evidence/pdac-centric-tree-top5-v2.png" alt="Five model-sensitive PDAC hubs, biological context, and cross-omics evidence paths"></a><figcaption>PDAC / hub evidence map / association candidates and cross-omics checks, not proven causality</figcaption></figure>
+      <div class="hub-cards">
+        <article><span>21.4%</span><h3><span class="gene-symbol">SFXXA2</span><small>Surfactant protein A2</small></h3><p>RNA-sensitive signal that may involve ectopic expression or a specific stromal/cell subpopulation.</p><small>hypothesis · not causal proof</small></article>
+        <article><span>13.9%</span><h3><span class="gene-symbol">BXXM</span><small>Beta-2-microglobulin</small></h3><p>MHC-I and immune-escape context; bulk signal may mix tumor and immune-cell contributions.</p><small>immune-associated hub</small></article>
+        <article><span>11.9%</span><h3><span class="gene-symbol">CXXT1</span><small>Chitotriosidase 1</small></h3><p>Macrophage and inflammation-related signal; cell-composition confounding must be considered.</p><small>microenvironment hub</small></article>
+        <article><span>11.5%</span><h3><span class="gene-symbol">IXXG3</span><small>IgG3 heavy-chain constant region</small></h3><p>B-cell and plasma-cell signal that may reflect infiltration rather than tumor-cell-autonomous biology.</p><small>composition-sensitive hub</small></article>
+        <article><span>4.6%</span><h3><span class="gene-symbol">FXXA3</span><small>Coagulation factor VIII-associated gene</small></h3><p>Vascular and stromal RNA signal requiring spatial and cell-type validation.</p><small>context-dependent</small></article>
+      </div>
+      <div class="reverse-trace">
+        <div><p class="case-kicker">RNA → DNA REVERSE TRACING</p><h3>Connect each hub to molecular evidence that can be checked.</h3><p>The public report keeps the top CpG, Pearson correlation, FDR, and partial correlation for three hubs.</p></div>
+        <div><table><thead><tr><th>Hub</th><th>Top CpG</th><th>Pearson r</th><th>FDR</th><th>Partial r</th></tr></thead><tbody><tr><td>BXXM</td><td><code>cg25064910</code></td><td>0.679</td><td>9.37e-11</td><td>0.497</td></tr><tr><td>CXXT1</td><td><code>cg19380303</code></td><td>−0.560</td><td>7.90e-15</td><td>−0.495</td></tr><tr><td>IXXG3</td><td><code>cg08217545</code></td><td>0.705</td><td>5.50e-26</td><td>0.347</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="section pdac-causality">
+      <div class="section-heading"><div><p class="section-label"><span>03</span> Causal plausibility</p><h2>Disease stage can support causality or overturn an intuition.</h2></div><p class="section-intro">PXXD1 is a leading DNA/RNA hub, but the available Stage I–IV readout shows no significant expression gradient. Survival association alone does not prove progression causality.</p></div>
+      <div class="causal-readout">
+        <figure><img src="../assets/evidence/pdac-stage-readout.png" alt="PXXD1 expression across PDAC stages"><figcaption>Disease-stage readout · Kruskal–Wallis p = 0.8044</figcaption></figure>
+        <figure><img src="../assets/evidence/pdac-survival-readout.png" alt="PXXD1 high and low expression survival curves"><figcaption>Outcome association · log-rank p = 0.0477</figcaption></figure>
+        <div class="causal-verdict"><span>VERDICT</span><h3>Association is supported; stage causality is not.</h3><p>PXXD1 remains a candidate for further research. The public evidence does not support a simple monotonic stage-driver narrative.</p></div>
+      </div>
+    </section>
+
+    <section class="section pdac-audit">
+      <div class="section-heading"><div><p class="section-label"><span>04</span> Stress tests</p><h2>A high score is not evidence until it survives audit.</h2></div></div>
+      <div class="audit-grid">
+        <article class="audit-warning"><span>SOURCE-ONLY BASELINE</span><strong>AUC 1.000</strong><h3>Source labels alone solved the split.</h3><p>This exposed severe cohort confounding and was not treated as biological performance.</p></article>
+        <article><span>LABEL PERMUTATION</span><strong>p = 0.0896</strong><h3>Random labels were not fully reproduced.</h3><p>The observed AUC was 0.762; the two-sided empirical p-value was 0.0896.</p></article>
+        <article><span>LEAVE-ONE-COHORT-OUT</span><strong>AUC 0–0.313</strong><h3>Holding out a cohort caused collapse.</h3><p>This reveals cohort-detection risk rather than deployment-grade generalization.</p></article>
+        <article class="audit-warning"><span>TXXY15 ARTIFACT</span><strong>AUC 0.563</strong><h3>A strong hub is not necessarily a biomarker.</h3><p>The signal was attributable to source/platform differences and was excluded from biological interpretation.</p></article>
+      </div>
+    </section>
+
+    <section class="section pdac-verdict-section">
+      <div><p class="section-label"><span>05</span> What is proven</p><h2>What this case supports.</h2></div>
+      <div class="pdac-verdict-grid">
+        <article><span>Supported</span><ul><li>The 25-CpG panel reached the reported metrics on a specified mixed validation set.</li><li>The newer panel reduced false positives from 20 to 8 versus the earlier 12-CpG version.</li><li>Hub evidence is traceable to cross-omics checks.</li><li>The process identifies source confounding, cohort collapse, artifacts, and weak stage causality.</li></ul></article>
+        <article><span>Not supported</span><ul><li>Clinical diagnosis or prospective cfDNA validation.</li><li>Separation from every benign pancreatic disease.</li><li>A causal target conclusion from a hub alone.</li><li>PXXD1-driven disease-stage progression.</li><li>Replacing cohorts, intervention, and wet-lab evidence with a high AUC.</li></ul></article>
+      </div>
+      <div class="decomp-actions"><a class="button button-primary" href="capabilities.html">Capability breakdown <span>↗</span></a><a class="button button-ghost" href="index.html">Back to home</a></div>
+    </section>
+  </main>
+</body>
+</html>

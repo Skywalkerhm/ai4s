@@ -129,6 +129,15 @@ img { display: block; max-width: 100%; }
   font-weight: 700;
 }
 
+.atlas-nav .language-switch {
+  padding: 0 9px;
+  color: var(--cyan);
+  border: 1px solid rgba(109, 219, 245, .24);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
 .atlas-main {
   width: min(var(--max), calc(100% - 44px));
   margin: 0 auto;

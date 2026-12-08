@@ -1,0 +1,48 @@
+.lang-en .hero h1 {
+  max-width: 780px;
+  font-size: clamp(3.1rem, 4.6vw, 4.8rem);
+  line-height: 1.03;
+  letter-spacing: -.035em;
+}
+
+.lang-en .section-heading h2,
+.lang-en .objection-head h2,
+.lang-en .thirty-seconds .section-heading h2 {
+  letter-spacing: -.025em;
+}
+
+.lang-en .objection-hero h1 {
+  max-width: 900px;
+  font-size: clamp(3rem, 4.8vw, 5rem);
+}
+
+.lang-en .pdac-hero h1 {
+  max-width: 720px;
+  font-size: clamp(2.9rem, 4.5vw, 4.8rem);
+}
+
+.lang-en .atlas-hero h1 {
+  max-inline-size: 10ch;
+}
+
+.lang-en .project-case h3 {
+  max-width: 22ch;
+}
+
+.lang-en .case-story h3,
+.lang-en .capability h3,
+.lang-en .extended-card h3 {
+  hyphens: none;
+}
+
+.lang-en .site-nav,
+.lang-en .atlas-nav {
+  gap: clamp(12px, 1.7vw, 24px);
+}
+
+.lang-en .language-switch {
+  min-width: 34px;
+  justify-content: center;
+  padding-inline: .4rem;
+  font-family: var(--mono);
+}
