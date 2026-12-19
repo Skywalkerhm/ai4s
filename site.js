@@ -29,7 +29,7 @@ if (viewer) {
 // Keep navigation and language links aligned with the section in view.
 const sectionLinks = Array.from(menu.querySelectorAll("[data-step]"));
 const sections = Array.from(document.querySelectorAll(".module"));
-const extras = Array.from(document.querySelectorAll(".collection, .restored"));
+const extras = Array.from(document.querySelectorAll(".collection, .restored, .capability-overview"));
 const locale = document.querySelector(".lang");
 const otherPage = locale.getAttribute("href");
 function syncSection() {
@@ -47,11 +47,18 @@ function syncSection() {
     const sub = extras.find(
       (el) => el.getBoundingClientRect().top <= pos && el.getBoundingClientRect().bottom > pos,
     );
+    if (sub) fragment = "#" + (sub.id || "capabilities");
+    const active = sectionLinks.findLast(
+      (link) => document.getElementById(link.dataset.step)?.getBoundingClientRect().top <= pos,
+    );
     for (const link of sectionLinks) {
-      if (link.hash === fragment) link.setAttribute("aria-current", "location");
+      if (link === active) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");
     }
-    if (sub) fragment = "#" + sub.id;
+    if (fragment === "#demo") {
+      const state = document.querySelector(".reports")?.dataset.fragment;
+      if (state && location.hash.startsWith("#report-")) fragment = "#" + state;
+    }
   }
   if (document.querySelector("footer").getBoundingClientRect().top < innerHeight * 0.65)
     fragment = "#contact";
@@ -104,25 +111,77 @@ for (const video of document.querySelectorAll(".motion video")) {
     observer.observe(video);
   }
 }
-const reports = document.querySelectorAll(".reports article");
-const picks = document.querySelectorAll(".pick a");
-function chooseReport(hash) {
-  const selected = Array.from(picks).find((a) => a.hash === hash) || picks[0];
-  if (!selected) return;
-  for (const a of picks) {
-    if (a === selected) a.setAttribute("aria-current", "true");
-    else a.removeAttribute("aria-current");
+const replay = document.querySelector(".reports");
+if (replay) {
+  const reports = [...replay.querySelectorAll("article")];
+  const picks = [...replay.querySelectorAll(".pick a")];
+  const controls = replay.querySelector(".play-controls");
+  const previous = controls.querySelector('[data-action="prev"]');
+  const next = controls.querySelector('[data-action="next"]');
+  const status = replay.querySelector('[role="status"]');
+  const english = document.documentElement.lang === "en";
+  let selected = 0;
+  let step = 0;
+  controls.hidden = false;
+  function showStep(index, number, interactive = false) {
+    selected = index;
+    const report = reports[selected];
+    const total = report.children.length;
+    step = Math.max(0, Math.min(number, total - 1));
+    picks.forEach((a, i) => {
+      if (i === selected) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+      reports[i].hidden = i !== selected;
+    });
+    [...report.children].forEach((s, i) => (s.hidden = i !== step));
+    const leavingBack = document.activeElement === previous && step === 0;
+    previous.disabled = step === 0;
+    if (leavingBack) next.focus({ preventScroll: true });
+    next.textContent =
+      step === total - 1 ? (english ? "Next case →" : "下个案例 →") : english ? "Next →" : "下一步 →";
+    const stage = report.children[step];
+    const id = stage.id || report.id;
+    replay.dataset.fragment = id;
+    if (interactive) {
+      status.textContent =
+        stage.querySelector(".replay-meta").innerText +
+        " " +
+        stage.querySelector("h3").textContent +
+        " " +
+        stage.querySelector("p").textContent;
+      history.replaceState(history.state, "", "#" + id);
+      const bounds = replay.getBoundingClientRect();
+      if (bounds.top < document.querySelector("header").offsetHeight || bounds.bottom > innerHeight) {
+        (bounds.height < innerHeight - 100 ? replay : report).scrollIntoView({ block: "start" });
+      }
+      syncSection();
+    }
   }
-  for (const report of reports) report.hidden = "#" + report.id !== selected.hash;
+  function restoreStep() {
+    const [id, number] = location.hash.slice(1).split("-step-");
+    const i = reports.findIndex((report) => report.id === id);
+    if (i >= 0 || !replay.dataset.fragment || id === "demo") {
+      showStep(Math.max(i, 0), Number.parseInt(number, 10) - 1 || 0);
+      if (i >= 0) replay.scrollIntoView({ block: "start" });
+    }
+  }
+  picks.forEach((a, i) =>
+    a.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      showStep(i, 0, true);
+    }),
+  );
+  controls.addEventListener("click", (event) => {
+    const action = event.target.dataset.action;
+    if (action === "next" && step === reports[selected].children.length - 1)
+      showStep((selected + 1) % reports.length, 0, true);
+    else if (action) showStep(selected, action === "reset" ? 0 : step + (action === "next" ? 1 : -1), true);
+  });
+  restoreStep();
+  syncSection();
+  window.addEventListener("hashchange", restoreStep);
 }
-chooseReport(location.hash);
-picks.forEach((a) =>
-  a.addEventListener("click", (e) => {
-    e.preventDefault();
-    chooseReport(a.hash);
-  }),
-);
-window.addEventListener("hashchange", () => chooseReport(location.hash));
 const filterButtons = document.querySelectorAll("[data-filter]");
 const cards = document.querySelectorAll("[data-categories]");
 function filterCards(filter) {
@@ -137,8 +196,8 @@ function filterCards(filter) {
   if (status)
     status.textContent =
       document.documentElement.lang === "en"
-        ? shown + " of " + cards.length + " deliverables"
-        : "显示 " + shown + " / " + cards.length + " 类交付物";
+        ? shown + " of " + cards.length + " research topics"
+        : "显示 " + shown + " / " + cards.length + " 个研究主题";
 }
 filterButtons.forEach((button) => button.addEventListener("click", () => filterCards(button.dataset.filter)));
 window.addEventListener("hashchange", () => {
