@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>胰腺癌靶点与小分子筛选 | AIScience</title>
+    <title>胰腺癌标志物、靶点与小分子筛选 | AIScience</title>
     <meta
       name="description"
-      content="在胰腺导管腺癌研究中，我们为一个疾病相关靶点推荐了 25 个小分子候选，并对其中 7 个完成了多轮计算复核。"
+      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/case-pdac.html" />
@@ -17,18 +17,18 @@
     <meta property="og:site_name" content="AIScience" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/case-pdac.html" />
-    <meta property="og:title" content="胰腺癌靶点与小分子筛选 | AIScience" />
+    <meta property="og:title" content="胰腺癌标志物、靶点与小分子筛选 | AIScience" />
     <meta
       property="og:description"
-      content="在胰腺导管腺癌研究中，我们为一个疾病相关靶点推荐了 25 个小分子候选，并对其中 7 个完成了多轮计算复核。"
+      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="胰腺癌靶点与小分子筛选 | AIScience" />
+    <meta name="twitter:title" content="胰腺癌标志物、靶点与小分子筛选 | AIScience" />
     <meta
       name="twitter:description"
-      content="在胰腺导管腺癌研究中，我们为一个疾病相关靶点推荐了 25 个小分子候选，并对其中 7 个完成了多轮计算复核。"
+      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -75,10 +75,10 @@
             </a>
           </div>
           <div class="label">Project / PDAC</div>
-          <h1>胰腺癌靶点与小分子筛选</h1>
+          <h1>胰腺癌标志物、靶点与小分子筛选</h1>
           <p>
-            在胰腺导管腺癌研究中，我们为一个疾病相关靶点推荐了 25 个小分子候选，并对其中 7
-            个完成了多轮计算复核。
+            这个胰腺导管腺癌（PDAC）项目回答了两个问题。哪组标志物更能区分阳性和阴性样本？围绕候选靶点
+            PXXD1，哪些小分子值得先测？我们比较了两组标志物，并为该靶点推荐了 25 个化合物。
           </p>
         </div>
       </section>
@@ -86,45 +86,51 @@
         <article class="story" id="markers">
           <div class="narrative">
             <div class="label">Validation set</div>
-            <h2>两个标志物组合的同组对比</h2>
+            <h2>哪组标志物能减少假阳性？</h2>
             <p>
-              在 688 份混合批次、混合癌种样本中，新版组合的误报数少了 12 例。两版组合的敏感性分别为 92.94% 和
-              94.12%，特异性分别为 96.68% 和 98.67%。
+              在同一批 603 份阴性样本中，12 位点组合误判了 20 份，25 位点组合误判了 8 份。假阳性减少 12
+              份，相对降幅为 60%。在 85 份阳性样本中，两组分别正确识别了 79 份和 80 份。
             </p>
             <dl class="readouts">
               <div>
-                <dt>原版 AUC</dt>
+                <dt>12 位点组合 AUC</dt>
                 <dd>0.9876</dd>
               </div>
               <div>
-                <dt>新版 AUC</dt>
+                <dt>25 位点组合 AUC</dt>
                 <dd>0.9898</dd>
               </div>
             </dl>
           </div>
           <figure class="chart">
-            <h3>同一验证集中的误报数</h3>
+            <h3>603 份阴性样本中的假阳性数</h3>
             <div class="barrow">
               <div>
-                原版组合
+                12 个 CpG 位点
                 <b>20</b>
               </div>
               <div class="track"><i style="width: 100%; background: var(--dim)"></i></div>
             </div>
             <div class="barrow">
               <div>
-                新版组合
+                25 个 CpG 位点
                 <b>8</b>
               </div>
               <div class="track"><i style="width: 40%; background: var(--mint)"></i></div>
             </div>
-            <figcaption>688 份样本 · 混合批次与癌种验证集</figcaption>
+            <figcaption>
+              同一验证集共 688 份样本，涵盖多个批次与癌种，其中胰腺导管腺癌阳性 85 份、阴性 603 份。
+            </figcaption>
           </figure>
         </article>
         <section id="panels" class="collection">
-          <div class="label">PDAC / 688</div>
+          <div class="label">标志物验证集 · 688 份样本</div>
           <h2>两组标志物的验证结果</h2>
-          <p>同一混合验证集包含多个批次与癌种。新版组合的误报减少了 60%。</p>
+          <p>
+            两组标志物分别包含 12 个和 25 个 DNA 甲基化位点（CpG）。AUC
+            衡量标志物区分阳性与阴性样本的能力。敏感性是 85 份阳性样本中正确识别的比例，特异性是 603
+            份阴性样本中正确识别的比例。准确率按全部 688 份样本计算。
+          </p>
           <div class="scroller" tabindex="0">
             <table>
               <thead>
@@ -134,7 +140,7 @@
                   <th scope="col">准确率</th>
                   <th scope="col">敏感性</th>
                   <th scope="col">特异性</th>
-                  <th scope="col">误报</th>
+                  <th scope="col">假阳性数</th>
                 </tr>
               </thead>
               <tbody>
@@ -162,7 +168,8 @@
           <div class="label">PDAC / Multi-omics</div>
           <h2>五个疾病相关分子的研究线索</h2>
           <p>
-            左侧为脱敏标识，中间是可能涉及的生物学方向，右侧为表达与相关甲基化位点的相关系数。横线代表该图未列出对应数值。
+            每行列出一个分子的脱敏代号、相关研究方向，以及该分子表达水平与相应 DNA
+            甲基化信号的相关系数。正值表示两者同向变化，负值表示反向变化。横线表示图中未列出数值。
           </p>
           <div class="hubmap">
             <div>
@@ -202,8 +209,9 @@
             <div class="label">TCGA-PAAD</div>
             <h2>候选靶点表达与生存的关联</h2>
             <p>
-              在 TCGA-PAAD 队列中，候选靶点高表达组的生存曲线在大部分观察期低于低表达组。两组曲线比较的
-              log-rank p 值为 0.0477。图中用 PXXD1 代指该靶点。
+              在 TCGA-PAAD 队列中，候选靶点
+              PXXD1（脱敏代号）高表达组的生存曲线在大部分观察期低于低表达组。两组曲线的 log-rank 检验结果为 p
+              ≈ 0.048。我们据此将 PXXD1 列为值得进一步验证的候选靶点。
             </p>
             <a class="more" href="index.html#targets">返回靶点发现 ←</a>
           </div>
@@ -222,7 +230,10 @@
           <div class="narrative">
             <div class="label">TCGA-PAAD / I–IV</div>
             <h2>不同疾病分期的表达分布</h2>
-            <p>PXXD1 的表达分布在四个分期之间有较大重叠。项目将它列为值得继续研究的生存相关靶点。</p>
+            <p>
+              在同一队列中，I 至 IV 期的 PXXD1 表达分布大幅重叠（Kruskal–Wallis 检验 p ≈
+              0.880）。后续研究可优先复核表达水平与生存时间的关联。
+            </p>
           </div>
           <figure class="result-image">
             <a href="assets/cases/pdac-stage-readout.png" target="_blank" rel="noopener">
@@ -234,10 +245,10 @@
         </article>
         <section id="cohorts" class="collection">
           <div class="label">PDAC / RNA</div>
-          <h2>识别样本来源对结果的影响</h2>
+          <h2>RNA 信号会受样本来源影响吗？</h2>
           <p>
-            在配套的 RNA 研究中，样本来源足以区分两组。换到独立队列时，AUC 为
-            0–0.313。该结果提示需要按来源复核候选信号。此处的 RNA 分析与上方甲基化组合属于不同评估。
+            在另一项 RNA 评估中，仅凭样本来源就能区分两组样本（AUC 1.000）。当我们逐个用独立队列检验 RNA
+            信号时，AUC 为 0–0.313。团队据此可以优先复核那些可能受样本来源影响的信号。
           </p>
           <div class="facts">
             <div>
@@ -260,7 +271,8 @@
             <h2>疾病相关靶点</h2>
             <div>
               <p>
-                项目识别出一组跨组学关联分子，其中一个候选靶点的表达与研究队列中的生存时间相关。团队获得了该靶点的关联图和后续研究建议。
+                我们标出了与疾病相关的分子，并为 PXXD1
+                提供生存曲线和分期对比，方便团队选择下一步要验证的关联。
               </p>
               <small>交付物 · 靶点关联图与研究报告</small>
             </div>
@@ -269,7 +281,9 @@
             <div class="num">02</div>
             <h2>潜在结合位点</h2>
             <div>
-              <p>报告列出目标蛋白的潜在结合口袋，说明各个位置的空间和可及性，帮助团队选定小分子设计区域。</p>
+              <p>
+                我们标出目标蛋白上潜在的结合口袋，比较每个口袋的空间和可及性，帮助团队选定小分子设计区域。
+              </p>
               <small>交付物 · 蛋白结构与口袋报告</small>
             </div>
           </article>
@@ -278,8 +292,8 @@
             <h2>化合物测试优先级</h2>
             <div>
               <p>
-                团队可查看 25 个候选的排序、7
-                个候选的复核结果以及可采购化合物的目录信息，安排首批采购与结合测试。
+                我们推荐了 25 个小分子候选，其中 7
+                个经过多轮计算复核。团队可结合候选排名、复核结果和供应商目录安排首批采购与结合测试。
               </p>
               <small>交付物 · 化合物清单、复核结果与实验建议</small>
             </div>

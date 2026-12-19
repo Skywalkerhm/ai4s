@@ -43,7 +43,7 @@
     <text x="26" y="158" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="600">−0.889</text>
     <text x="116" y="158" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">靶基因速率的平均 log2 变化</text>
     <rect x="26" y="186" width="240" height="35" rx="9" fill="#102b38" stroke="#285270"/>
-    <text x="42" y="208" fill="#c5dbe1" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">效应大小相关系数 0.727</text>
+    <text x="42" y="208" fill="#c5dbe1" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">效应大小秩相关 0.727</text>
   </g>
 
   <g transform="translate(812 249)">

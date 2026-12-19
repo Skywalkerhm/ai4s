@@ -6,7 +6,7 @@
     <title>虚拟细胞研究 | AIScience</title>
     <meta
       name="description"
-      content="我们研究细胞受到扰动后的反应，比较同一群体内的个体差异，并评估预测结果与真实观测的一致性。"
+      content="同样的处理可能让一部分细胞强烈响应，另一部分几乎不变。我们预测响应在细胞群体中的分布，与实测数据逐项对照，帮助团队选择值得复核的靶点和需要补测的实验条件。"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html" />
@@ -20,7 +20,7 @@
     <meta property="og:title" content="虚拟细胞研究 | AIScience" />
     <meta
       property="og:description"
-      content="我们研究细胞受到扰动后的反应，比较同一群体内的个体差异，并评估预测结果与真实观测的一致性。"
+      content="同样的处理可能让一部分细胞强烈响应，另一部分几乎不变。我们预测响应在细胞群体中的分布，与实测数据逐项对照，帮助团队选择值得复核的靶点和需要补测的实验条件。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -28,7 +28,7 @@
     <meta name="twitter:title" content="虚拟细胞研究 | AIScience" />
     <meta
       name="twitter:description"
-      content="我们研究细胞受到扰动后的反应，比较同一群体内的个体差异，并评估预测结果与真实观测的一致性。"
+      content="同样的处理可能让一部分细胞强烈响应，另一部分几乎不变。我们预测响应在细胞群体中的分布，与实测数据逐项对照，帮助团队选择值得复核的靶点和需要补测的实验条件。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -76,7 +76,9 @@
           </div>
           <div class="label">Virtual cell research</div>
           <h1>虚拟细胞研究</h1>
-          <p>我们研究细胞受到扰动后的反应，比较同一群体内的个体差异，并评估预测结果与真实观测的一致性。</p>
+          <p>
+            同样的处理可能让一部分细胞强烈响应，另一部分几乎不变。我们预测响应在细胞群体中的分布，与实测数据逐项对照，帮助团队选择值得复核的靶点和需要补测的实验条件。
+          </p>
         </div>
       </section>
       <section class="wrap list">
@@ -112,22 +114,21 @@
             <div class="label">01 / THP-1</div>
             <h2>单细胞响应分布</h2>
             <p>
-              在已有同一靶点参考数据的 THP-1
-              研究中，我们生成了指定基因面板上的单细胞计数分布，用于比较不同细胞的反应。
-              比较预测与实测数据时，分布距离越小，二者越接近。
+              已有同一靶点的实测数据时，我们可以预测 THP-1
+              细胞群体中各个基因的表达分布。团队能看到细胞间的差异，也能比较预测和实测分布有多接近。
             </p>
             <div class="facts">
               <div>
                 <b>90</b>
-                <span>同实验参考</span>
+                <span>同一实验内的参考数据组数</span>
               </div>
               <div>
                 <b>72</b>
-                <span>跨批次参考</span>
+                <span>跨批次任务数</span>
               </div>
               <div>
                 <b>0.256 / 0.279</b>
-                <span>Wasserstein 距离 · 预测与对照</span>
+                <span>同实验 Wasserstein 距离 · 预测 / 对照</span>
               </div>
             </div>
           </div>
@@ -144,8 +145,9 @@
             <div class="label">THP-1</div>
             <h2>预测的细胞群体有多接近实测？</h2>
             <p>
-              在已有同靶点参考的条件下，我们比较了 90 组同实验参考和 72
-              组跨批次参考。两个场景中，预测分布与实测分布的平均距离都小于经验对照。
+              我们评估了 90 组同一实验内的参考数据和 72 项跨批次任务。两种场景下，预测分布与实测分布的平均
+              Energy 距离都小于经验对照。同一实验内的另一项指标 Wasserstein 距离也从对照的 0.279 降至
+              0.256。两种距离都是越小越接近实测。
             </p>
           </div>
           <figure class="chart">
@@ -186,13 +188,14 @@
             <div class="label">02 / THP-1</div>
             <h2>新靶点的响应概率</h2>
             <p>
-              针对研究中留出的靶点，我们估计细胞出现不同响应的概率，并给出预测区间，帮助研究人员选择优先复核的结果。
-              预测涵盖 8 类响应。在风险较低的 75% 条件中，实际错误风险相对全部条件降低了 52.96%。
+              我们为留作验证的靶点预测了 8 类细胞响应的概率，并给出预测区间。90% 预测区间覆盖了 89.92%
+              的观测值。在预测风险最低的 75% 实验条件下，实际错误风险比所有条件合计低
+              52.96%。这能帮助团队选择优先复核的条件。
             </p>
             <div class="facts">
               <div>
                 <b>31.83%</b>
-                <span>CRPS 相对全局基线改善</span>
+                <span>概率预测评分（CRPS）相对全局基线的降幅</span>
               </div>
               <div>
                 <b>89.92%</b>
@@ -200,7 +203,7 @@
               </div>
               <div>
                 <b>0.444</b>
-                <span>平均相关系数</span>
+                <span>平均 Pearson 相关系数</span>
               </div>
             </div>
           </div>
@@ -217,9 +220,9 @@
             <div class="label">03 / TAP-seq</div>
             <h2>增强子扰动效应复核</h2>
             <p>
-              在两项独立筛选的 232,570
-              个细胞中，我们核对了增强子扰动后基因表达变化的方向。所评估的已发表效应中，96%
-              的变化方向与原研究一致。 在所评估的增强子关联中，61.7% 的已知靶点为最近候选，88.9% 位于前五名。
+              我们复核了两项独立筛选，共涉及 232,570 个细胞。所核对的已发表效应中，96%
+              的基因表达变化方向与原研究一致，效应大小的秩相关系数为
+              0.727。另按与增强子的距离排列候选基因，已知靶基因排在最近一位的占 61.7%，排在前五位的占 88.9%。
             </p>
             <div class="facts">
               <div>
@@ -228,11 +231,11 @@
               </div>
               <div>
                 <b>96%</b>
-                <span>已发表效应方向复现</span>
+                <span>已复核效应的方向一致率</span>
               </div>
               <div>
                 <b>0.727</b>
-                <span>效应大小秩相关</span>
+                <span>效应大小的 Spearman 相关系数</span>
               </div>
             </div>
           </div>
@@ -249,8 +252,7 @@
             <div class="label">04 / Research assessment</div>
             <h2>研究结果可靠性评估</h2>
             <p>
-              我们按研究任务说明已有数据支持哪些判断，标出需要补充观测的条件，帮助团队确定验证优先级。
-              研究报告标明结论对应的细胞体系、已有观测和优先复核的场景。
+              换一个细胞系或实验批次，原来的结论还适用吗？我们按细胞类型、处理条件和已有观测列出证据，标明哪些结果在多个条件下都出现过，以及哪些条件值得优先补测。
             </p>
           </div>
           <figure class="result-image">
@@ -266,9 +268,8 @@
             <div class="label">05 / K562</div>
             <h2>虚拟细胞群体差异</h2>
             <p>
-              我们在指定基因面板上生成 K562
-              虚拟细胞群体，对照实测数据比较基因表达的分布、变异程度和基因间相关性。 第 13
-              天独立数据的四项结果见下方对比图。
+              两组细胞的平均表达量相近，细胞之间的差异却可能很大。我们在固定基因面板上对比 K562
+              虚拟细胞与实测细胞，检查表达分布、细胞间差异和基因之间的关联。
             </p>
           </div>
           <figure class="result-image">
@@ -284,8 +285,8 @@
             <div class="label">K562</div>
             <h2>单基因表达分布的误差降低了 26.42%</h2>
             <p>
-              在 K562 第 13
-              天独立数据上，虚拟细胞与实测细胞之间的差异在四项指标上均小于预设生成基线。单基因表达分布改善最大，基因间相关性改善较小。
+              在第 13
+              天的独立数据上，与预设的生成基线相比，四项误差均有下降。单基因表达分布的误差降幅最大（26.42%），基因间相关性的误差降幅最小（1.88%）。团队可以据此判断哪些群体特征需要进一步核实。
             </p>
           </div>
           <figure class="chart">
@@ -325,7 +326,10 @@
           <div class="narrative">
             <div class="label">06 / K562</div>
             <h2>真实细胞参照</h2>
-            <p>在第 7 天和第 13 天的 K562 研究中，真实参照为评估群体差异提供了比较依据。</p>
+            <p>
+              我们为第 7 天和第 13 天的 K562
+              虚拟细胞分别提供实测细胞作为参照，便于团队在相同时间点核对表达分布和细胞间差异。
+            </p>
           </div>
           <figure class="result-image">
             <a href="assets/cases/reference-zh.svg" target="_blank" rel="noopener">

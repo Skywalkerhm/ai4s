@@ -6,7 +6,7 @@
     <title>跨环境响应研究 | AIScience</title>
     <meta
       name="description"
-      content="我们比较不同批次、细胞类型和细胞系的响应，评估哪些变化会在新的研究环境中再次出现。"
+      content="同一种扰动换到另一批样本、另一种细胞或另一个细胞系，反应还会一致吗？我们比较响应方向、幅度和分布，帮助团队判断哪些结果值得在新环境中优先验证。"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html" />
@@ -32,7 +32,7 @@
     <meta property="og:title" content="跨环境响应研究 | AIScience" />
     <meta
       property="og:description"
-      content="我们比较不同批次、细胞类型和细胞系的响应，评估哪些变化会在新的研究环境中再次出现。"
+      content="同一种扰动换到另一批样本、另一种细胞或另一个细胞系，反应还会一致吗？我们比较响应方向、幅度和分布，帮助团队判断哪些结果值得在新环境中优先验证。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -40,7 +40,7 @@
     <meta name="twitter:title" content="跨环境响应研究 | AIScience" />
     <meta
       name="twitter:description"
-      content="我们比较不同批次、细胞类型和细胞系的响应，评估哪些变化会在新的研究环境中再次出现。"
+      content="同一种扰动换到另一批样本、另一种细胞或另一个细胞系，反应还会一致吗？我们比较响应方向、幅度和分布，帮助团队判断哪些结果值得在新环境中优先验证。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -84,7 +84,9 @@
           </div>
           <div class="label">Virtual cells / Context</div>
           <h1>跨环境响应研究</h1>
-          <p>我们比较不同批次、细胞类型和细胞系的响应，评估哪些变化会在新的研究环境中再次出现。</p>
+          <p>
+            同一种扰动换到另一批样本、另一种细胞或另一个细胞系，反应还会一致吗？我们比较响应方向、幅度和分布，帮助团队判断哪些结果值得在新环境中优先验证。
+          </p>
         </div>
       </section>
       <section class="wrap list">
@@ -92,30 +94,33 @@
         <section id="comparison" class="collection">
           <div class="label">Across cell systems</div>
           <h2>不同环境下的响应比较</h2>
-          <p>与同环境背景相比，三组研究中预测分布的 Energy 距离均有下降。数值列出各组距离的减少量。</p>
+          <p>
+            我们分别比较预测分布和同环境背景分布与实测结果的差距。下表列出预测相对背景减少的 Energy
+            距离，数值为绝对差。前两行按任务数统计，小分子研究按任务类别统计。
+          </p>
           <div class="scroller" tabindex="0">
             <table>
               <thead>
                 <tr>
                   <th scope="col">研究体系</th>
-                  <th scope="col">任务数</th>
-                  <th scope="col">Energy 距离降幅</th>
+                  <th scope="col">研究规模</th>
+                  <th scope="col">Energy 距离减少量</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <th scope="row">THP-1</th>
-                  <td>511</td>
+                  <td>511 项任务</td>
                   <td>0.187</td>
                 </tr>
                 <tr>
                   <th scope="row">K562</th>
-                  <td>914</td>
+                  <td>914 项任务</td>
                   <td>0.234</td>
                 </tr>
                 <tr>
                   <th scope="row">三种细胞系 · 小分子</th>
-                  <td>99</td>
+                  <td>99 类任务</td>
                   <td>0.217</td>
                 </tr>
               </tbody>
@@ -125,11 +130,15 @@
         <section id="response" class="collection">
           <div class="label">Drug classes</div>
           <h2>94 个药物响应任务</h2>
-          <p>药物机制类平均响应与实测分布的 Energy 距离为 2.80，对照为 3.52。</p>
+          <p>
+            另一项研究包含 94 个药物响应任务。在相同细胞系和剂量下，同一作用机制类别药物的平均响应与实测结果的
+            Energy 距离为 2.80，原始对照为
+            3.52。距离越小，分布越接近。下方三项指标分别衡量变化方向、正负号和幅度。
+          </p>
           <div class="facts">
             <div>
               <b>0.372</b>
-              <span>平均方向余弦</span>
+              <span>响应方向余弦相似度均值</span>
             </div>
             <div>
               <b>55.1%</b>
@@ -146,7 +155,10 @@
             <div class="num">01</div>
             <h2>跨细胞类型比较</h2>
             <div>
-              <p>在免疫细胞研究中，我们比较了相同刺激在不同细胞类型中的响应方向，覆盖 103,518 个细胞。</p>
+              <p>
+                这项研究覆盖 103,518
+                个细胞。我们比较三种主要免疫细胞在相同刺激下的变化方向，找出共同响应和各自特有的变化。
+              </p>
               <small>3 种主要免疫细胞类型</small>
             </div>
           </article>
@@ -154,7 +166,7 @@
             <div class="num">02</div>
             <h2>组合响应研究</h2>
             <div>
-              <p>对于已有单独观测的基因，我们研究共同扰动时细胞群体的变化，并与单独扰动的结果比较。</p>
+              <p>针对已有单独扰动数据的基因，我们比较单独和共同扰动后的响应，找出值得进一步研究的组合。</p>
               <small>研究结果 · 单独与组合响应对比</small>
             </div>
           </article>
@@ -162,7 +174,9 @@
             <div class="num">03</div>
             <h2>同类药物的平均响应</h2>
             <div>
-              <p>在相同剂量和细胞系下，我们评估同一机制类别药物引起的平均响应方向和分布。</p>
+              <p>
+                我们汇总相同细胞系、相同剂量下同类药物的反应，帮助团队判断该类药物的平均表现能在多大程度上代表实测结果。
+              </p>
               <small>研究结果 · 类别响应分布</small>
             </div>
           </article>
@@ -170,7 +184,7 @@
             <div class="num">04</div>
             <h2>跨细胞系比较</h2>
             <div>
-              <p>我们比较了不同细胞系中相同靶基因受到扰动后的响应方向，评估哪些变化具有一致性。</p>
+              <p>我们比较不同细胞系中 1,676 个共同靶基因受到扰动后的变化，标出响应方向一致的靶基因。</p>
               <small>1,676 个共同靶基因</small>
             </div>
           </article>

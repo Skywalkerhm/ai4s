@@ -6,7 +6,7 @@
     <title>Responses across conditions | AIScience</title>
     <meta
       name="description"
-      content="We compare responses across batches, cell types and cell lines to identify changes that recur in a new setting."
+      content="Will the same perturbation have a similar effect in a new batch, cell type or cell line? We compare response directions, magnitudes and distributions to prioritize findings for validation in a new setting."
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-transfer.html" />
@@ -32,7 +32,7 @@
     <meta property="og:title" content="Responses across conditions | AIScience" />
     <meta
       property="og:description"
-      content="We compare responses across batches, cell types and cell lines to identify changes that recur in a new setting."
+      content="Will the same perturbation have a similar effect in a new batch, cell type or cell line? We compare response directions, magnitudes and distributions to prioritize findings for validation in a new setting."
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -40,7 +40,7 @@
     <meta name="twitter:title" content="Responses across conditions | AIScience" />
     <meta
       name="twitter:description"
-      content="We compare responses across batches, cell types and cell lines to identify changes that recur in a new setting."
+      content="Will the same perturbation have a similar effect in a new batch, cell type or cell line? We compare response directions, magnitudes and distributions to prioritize findings for validation in a new setting."
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
@@ -85,8 +85,9 @@
           <div class="label">Virtual cells / Context</div>
           <h1>Responses across conditions</h1>
           <p>
-            We compare responses across batches, cell types and cell lines to identify changes that recur in a
-            new setting.
+            Will the same perturbation have a similar effect in a new batch, cell type or cell line? We
+            compare response directions, magnitudes and distributions to prioritize findings for validation in
+            a new setting.
           </p>
         </div>
       </section>
@@ -96,32 +97,33 @@
           <div class="label">Across cell systems</div>
           <h2>Responses across environments</h2>
           <p>
-            Energy distances fell relative to the corresponding background in all three settings. The table
-            shows the absolute decrease.
+            We compared the distance from observations for predictions and for a background population from
+            the same setting. The table shows the absolute reduction in energy distance. The first two studies
+            count tasks and the small-molecule study counts task categories.
           </p>
           <div class="scroller" tabindex="0">
             <table>
               <thead>
                 <tr>
                   <th scope="col">Study</th>
-                  <th scope="col">Tasks</th>
-                  <th scope="col">Decrease in energy distance</th>
+                  <th scope="col">Study size</th>
+                  <th scope="col">Reduction in energy distance</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <th scope="row">THP-1</th>
-                  <td>511</td>
+                  <td>511 tasks</td>
                   <td>0.187</td>
                 </tr>
                 <tr>
                   <th scope="row">K562</th>
-                  <td>914</td>
+                  <td>914 tasks</td>
                   <td>0.234</td>
                 </tr>
                 <tr>
                   <th scope="row">Small molecules · three lines</th>
-                  <td>99</td>
+                  <td>99 task categories</td>
                   <td>0.217</td>
                 </tr>
               </tbody>
@@ -132,8 +134,10 @@
           <div class="label">Drug classes</div>
           <h2>94 drug response tasks</h2>
           <p>
-            The energy distance from measured responses was 2.80 for the drug-class average and 3.52 for the
-            control.
+            In a separate study of 94 drug response tasks, we compared drugs with the same mechanism at
+            matched doses in the same cell line. Energy distance to observations was 2.80 for the
+            class-average response and 3.52 for the original control. Smaller distances mean closer agreement.
+            The measures below describe direction, sign and magnitude.
           </p>
           <div class="facts">
             <div>
@@ -156,8 +160,8 @@
             <h2>Comparing cell types</h2>
             <div>
               <p>
-                We compared the direction of responses to the same stimulus across immune cell types in a
-                study of 103,518 cells.
+                Across 103,518 cells, we compared responses to the same stimulus in three major immune cell
+                types to distinguish shared changes from cell-type-specific ones.
               </p>
               <small>3 major immune cell types</small>
             </div>
@@ -167,8 +171,8 @@
             <h2>Combined responses</h2>
             <div>
               <p>
-                For genes with individual observations, we studied changes under paired perturbations and
-                compared them with the individual responses.
+                For genes studied individually, we compare responses to single and combined perturbations to
+                identify combinations for further study.
               </p>
               <small>Research output · Individual and paired responses</small>
             </div>
@@ -178,8 +182,8 @@
             <h2>Average response by drug class</h2>
             <div>
               <p>
-                We assessed the average direction and distribution of responses for drugs in the same
-                mechanistic class at a given dose and in a given cell line.
+                We summarize responses within a drug class at matched doses and in the same cell line to
+                assess how well the class average represents observed responses.
               </p>
               <small>Research output · Class response distributions</small>
             </div>
@@ -189,7 +193,8 @@
             <h2>Comparing cell lines</h2>
             <div>
               <p>
-                We compared the direction of responses to perturbations of the same genes across cell lines.
+                We compared perturbations of 1,676 shared target genes across cell lines to identify responses
+                that changed in the same direction.
               </p>
               <small>1,676 shared target genes</small>
             </div>

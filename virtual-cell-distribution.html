@@ -6,7 +6,7 @@
     <title>类器官细胞差异研究 | AIScience</title>
     <meta
       name="description"
-      content="在三位患者来源的类器官回顾性研究中，我们比较了处理前后 44 项标志物的变化。"
+      content="同一种处理后，细胞的反应有多大差异？我们回顾了来自三位患者的类器官数据，比较 44 项标志物的平均变化、细胞间差异和标志物之间的关联。"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html" />
@@ -32,7 +32,7 @@
     <meta property="og:title" content="类器官细胞差异研究 | AIScience" />
     <meta
       property="og:description"
-      content="在三位患者来源的类器官回顾性研究中，我们比较了处理前后 44 项标志物的变化。"
+      content="同一种处理后，细胞的反应有多大差异？我们回顾了来自三位患者的类器官数据，比较 44 项标志物的平均变化、细胞间差异和标志物之间的关联。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -40,7 +40,7 @@
     <meta name="twitter:title" content="类器官细胞差异研究 | AIScience" />
     <meta
       name="twitter:description"
-      content="在三位患者来源的类器官回顾性研究中，我们比较了处理前后 44 项标志物的变化。"
+      content="同一种处理后，细胞的反应有多大差异？我们回顾了来自三位患者的类器官数据，比较 44 项标志物的平均变化、细胞间差异和标志物之间的关联。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -84,7 +84,10 @@
           </div>
           <div class="label">Virtual cells / Organoids</div>
           <h1>类器官细胞差异研究</h1>
-          <p>在三位患者来源的类器官回顾性研究中，我们比较了处理前后 44 项标志物的变化。</p>
+          <p>
+            同一种处理后，细胞的反应有多大差异？我们回顾了来自三位患者的类器官数据，比较 44
+            项标志物的平均变化、细胞间差异和标志物之间的关联。
+          </p>
         </div>
       </section>
       <section class="wrap list">
@@ -94,8 +97,9 @@
           <div class="label">PDO / 44 markers</div>
           <h2>三组类器官的实测对比</h2>
           <p>
-            在三位患者来源的类器官中，预测分布的 Energy 距离点估计均低于无响应基线，PDO75
-            的差异置信区间跨越零。细胞间标准差误差降低了 22% 至 30%。
+            我们以“处理后没有变化”为基线，比较预测分布与实测分布的 Energy
+            距离。距离越小，结果越接近。三组的预测距离均低于基线，其中 PDO75
+            的差值置信区间跨过零，改善幅度仍有不确定性。
           </p>
           <div class="scroller" tabindex="0">
             <table>
@@ -129,13 +133,18 @@
               </tbody>
             </table>
           </div>
+          <p>
+            表中每一行对应一位患者来源的类器官。方向一致率按“处理条件与响应程序”的组合统计，表示预测与实测的变化方向相同的组合占比。
+          </p>
         </section>
         <div class="rows">
           <article id="mean">
             <div class="num">01</div>
             <h2>平均响应</h2>
             <div>
-              <p>我们对比每位患者的类器官在处理前后的标志物平均水平，说明变化的方向和幅度。</p>
+              <p>
+                我们对照处理前后 44 项标志物的平均水平，指出每组类器官中哪些指标升高或降低，以及变化幅度。
+              </p>
               <small>研究结果 · 标志物变化概览</small>
             </div>
           </article>
@@ -143,7 +152,10 @@
             <div class="num">02</div>
             <h2>群体内部差异</h2>
             <div>
-              <p>我们评估同一处理条件下细胞间的差异，找出反应较为集中或较为分散的标志物。</p>
+              <p>
+                我们用标准差衡量同一条件下细胞之间的差异。与基线相比，三组类器官中细胞间标准差的估计误差降低了
+                22% 至 30%。
+              </p>
               <small>研究结果 · 单细胞响应分布</small>
             </div>
           </article>
@@ -151,7 +163,9 @@
             <div class="num">03</div>
             <h2>标志物之间的关系</h2>
             <div>
-              <p>我们研究哪些标志物共同变化，并比较不同患者来源的类器官中与细胞周期相关的信号。</p>
+              <p>
+                我们找出共同变化的标志物，并比较三组类器官中与细胞周期相关的信号，帮助团队选择需要一起观察的指标。
+              </p>
               <small>研究结果 · 标志物关联与细胞周期信号</small>
             </div>
           </article>

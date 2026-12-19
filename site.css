@@ -814,6 +814,9 @@ figure figcaption {
   margin-top: 24px;
   font-size: 14px;
 }
+.chart figcaption + .more {
+  margin-top: 16px;
+}
 .barrow {
   margin-top: 22px;
 }

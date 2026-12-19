@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pancreatic cancer targets and compounds | AIScience</title>
+    <title>Pancreatic cancer markers, targets and compounds | AIScience</title>
     <meta
       name="description"
-      content="For a pancreatic ductal adenocarcinoma study, we ranked 25 compounds for a disease-associated target and completed multiple computational reviews of seven."
+      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/case-pdac.html" />
@@ -17,18 +17,18 @@
     <meta property="og:site_name" content="AIScience" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/case-pdac.html" />
-    <meta property="og:title" content="Pancreatic cancer targets and compounds | AIScience" />
+    <meta property="og:title" content="Pancreatic cancer markers, targets and compounds | AIScience" />
     <meta
       property="og:description"
-      content="For a pancreatic ductal adenocarcinoma study, we ranked 25 compounds for a disease-associated target and completed multiple computational reviews of seven."
+      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Pancreatic cancer targets and compounds | AIScience" />
+    <meta name="twitter:title" content="Pancreatic cancer markers, targets and compounds | AIScience" />
     <meta
       name="twitter:description"
-      content="For a pancreatic ductal adenocarcinoma study, we ranked 25 compounds for a disease-associated target and completed multiple computational reviews of seven."
+      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
@@ -75,10 +75,11 @@
             </a>
           </div>
           <div class="label">Project / PDAC</div>
-          <h1>Pancreatic cancer targets and compounds</h1>
+          <h1>Pancreatic cancer markers, targets and compounds</h1>
           <p>
-            For a pancreatic ductal adenocarcinoma study, we ranked 25 compounds for a disease-associated
-            target and completed multiple computational reviews of seven.
+            In this pancreatic ductal adenocarcinoma (PDAC) project, we compared two marker panels to see
+            which better distinguished positive from negative samples. We also shortlisted 25 compounds for
+            the candidate target PXXD1.
           </p>
         </div>
       </section>
@@ -86,47 +87,52 @@
         <article class="story" id="markers">
           <div class="narrative">
             <div class="label">Validation set</div>
-            <h2>Two panels, one validation set</h2>
+            <h2>Which panel gave fewer false positives?</h2>
             <p>
-              Across 688 samples from mixed batches and cancer types, the revised panel yielded 12 fewer false
-              positives. Sensitivity rose from 92.94% to 94.12% and specificity from 96.68% to 98.67%.
+              Of the same 603 negative samples, the 12-site panel misclassified 20 and the 25-site panel
+              misclassified 8. That is 12 fewer false positives, a 60% relative reduction. Among 85 positive
+              samples, the panels correctly identified 79 and 80, respectively.
             </p>
             <dl class="readouts">
               <div>
-                <dt>Original AUC</dt>
+                <dt>12-site AUC</dt>
                 <dd>0.9876</dd>
               </div>
               <div>
-                <dt>Revised AUC</dt>
+                <dt>25-site AUC</dt>
                 <dd>0.9898</dd>
               </div>
             </dl>
           </div>
           <figure class="chart">
-            <h3>False positives in the same validation set</h3>
+            <h3>False positives among 603 negative samples</h3>
             <div class="barrow">
               <div>
-                Original panel
+                12 CpG sites
                 <b>20</b>
               </div>
               <div class="track"><i style="width: 100%; background: var(--dim)"></i></div>
             </div>
             <div class="barrow">
               <div>
-                Revised panel
+                25 CpG sites
                 <b>8</b>
               </div>
               <div class="track"><i style="width: 40%; background: var(--mint)"></i></div>
             </div>
-            <figcaption>688 samples · Mixed batches and cancer types</figcaption>
+            <figcaption>
+              Both panels used the same 688 samples across batches and cancer types. Of these, 85 were
+              positive and 603 negative for pancreatic ductal adenocarcinoma.
+            </figcaption>
           </figure>
         </article>
         <section id="panels" class="collection">
-          <div class="label">PDAC / 688</div>
+          <div class="label">Validation set · 688 samples</div>
           <h2>Results for both marker panels</h2>
           <p>
-            Both panels used the same mixed validation set across batches and cancer types. False positives
-            fell by 60%.
+            The panels cover 12 and 25 DNA methylation sites (CpGs). AUC measures how well a panel separates
+            the two groups. Sensitivity is the share of 85 positives identified correctly and specificity is
+            the share of 603 negatives identified correctly. Accuracy covers all 688 samples.
           </p>
           <div class="scroller" tabindex="0">
             <table>
@@ -165,8 +171,9 @@
           <div class="label">PDAC / Multi-omics</div>
           <h2>Five disease-associated signals</h2>
           <p>
-            Each row shows a masked identifier, biological context and the expression–methylation correlation
-            where reported.
+            Each row shows a masked molecule ID, a research question and the correlation between expression
+            and the corresponding DNA methylation signal. Positive values indicate changes in the same
+            direction and negative values indicate opposite directions. A dash marks an unreported value.
           </p>
           <div class="hubmap">
             <div>
@@ -206,9 +213,9 @@
             <div class="label">TCGA-PAAD</div>
             <h2>Target expression and survival</h2>
             <p>
-              In the TCGA-PAAD cohort, the high-expression group had a lower survival curve for much of the
-              observation period. The log-rank comparison yielded p = 0.0477. PXXD1 is a masked target
-              identifier.
+              In the TCGA-PAAD cohort, the survival curve for patients with higher expression of PXXD1, a
+              masked target ID, was lower for most of the follow-up period (log-rank p ≈ 0.048). We
+              prioritized this association for further study.
             </p>
             <a class="more" href="index.html#targets">Back to target discovery ←</a>
           </div>
@@ -231,8 +238,8 @@
             <div class="label">TCGA-PAAD / I–IV</div>
             <h2>Expression across tumor stages</h2>
             <p>
-              Expression of PXXD1 overlapped substantially across the four stages. Its association with
-              survival makes it a candidate for follow-up.
+              In the same cohort, PXXD1 expression overlapped substantially across stages I–IV (Kruskal–Wallis
+              p ≈ 0.880). We recommended further study of the association between expression and survival.
             </p>
           </div>
           <figure class="result-image">
@@ -245,11 +252,11 @@
         </article>
         <section id="cohorts" class="collection">
           <div class="label">PDAC / RNA</div>
-          <h2>Detecting cohort effects</h2>
+          <h2>Could sample source explain the RNA signal?</h2>
           <p>
-            In the companion RNA study, sample source separated the groups. AUC ranged from 0 to 0.313 across
-            held-out cohorts, highlighting a cohort effect. These RNA results are separate from the
-            methylation panel above.
+            In a separate RNA analysis, sample source alone separated the two groups (AUC 1.000). The RNA
+            signal had an AUC of 0–0.313 across held-out cohorts. This flagged signals to recheck for source
+            effects. The methylation panels above were evaluated separately.
           </p>
           <div class="facts">
             <div>
@@ -272,9 +279,8 @@
             <h2>Disease-associated target</h2>
             <div>
               <p>
-                The study identified a set of linked molecules across omics datasets. Expression of one
-                candidate was associated with survival in the study cohort. The team received a map of its
-                associations and follow-up recommendations.
+                We mapped disease-associated molecules and supplied survival and stage comparisons for PXXD1
+                to guide follow-up studies.
               </p>
               <small>Deliverables · Target map and research report</small>
             </div>
@@ -284,8 +290,8 @@
             <h2>Potential binding sites</h2>
             <div>
               <p>
-                The report describes how much space is available at potential binding sites and which sites
-                are accessible for small-molecule design.
+                We mapped potential binding pockets on the target protein and compared their size and
+                accessibility to help the team select a design site.
               </p>
               <small>Deliverables · Protein structure and pocket report</small>
             </div>
@@ -295,8 +301,8 @@
             <h2>Compounds for testing</h2>
             <div>
               <p>
-                The team can compare the 25 ranked candidates, review findings for seven and use supplier
-                listings to plan initial purchases and binding tests.
+                We prioritized 25 compounds and ran repeated computational checks on 7 of them. The ranking,
+                review results and supplier listings help the team plan initial purchases and binding tests.
               </p>
               <small>Deliverables · Compound list, review findings and testing plan</small>
             </div>

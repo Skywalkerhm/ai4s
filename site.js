@@ -138,7 +138,7 @@ function filterCards(filter) {
     status.textContent =
       document.documentElement.lang === "en"
         ? shown + " of " + cards.length + " deliverables"
-        : "显示 " + shown + " / " + cards.length + " 类交付";
+        : "显示 " + shown + " / " + cards.length + " 类交付物";
 }
 filterButtons.forEach((button) => button.addEventListener("click", () => filterCards(button.dataset.filter)));
 window.addEventListener("hashchange", () => {

@@ -6,7 +6,7 @@
     <title>项目交付清单 | AIScience</title>
     <meta
       name="description"
-      content="按研究任务查看八类交付物，选择适合当前项目的报告、候选清单与实验建议。"
+      content="选择当前的研发任务，查看我们能帮你做哪些决定、交付哪些材料，以及对应的项目结果。"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html" />
@@ -28,7 +28,7 @@
     <meta property="og:title" content="项目交付清单 | AIScience" />
     <meta
       property="og:description"
-      content="按研究任务查看八类交付物，选择适合当前项目的报告、候选清单与实验建议。"
+      content="选择当前的研发任务，查看我们能帮你做哪些决定、交付哪些材料，以及对应的项目结果。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -36,7 +36,7 @@
     <meta name="twitter:title" content="项目交付清单 | AIScience" />
     <meta
       name="twitter:description"
-      content="按研究任务查看八类交付物，选择适合当前项目的报告、候选清单与实验建议。"
+      content="选择当前的研发任务，查看我们能帮你做哪些决定、交付哪些材料，以及对应的项目结果。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
@@ -80,7 +80,7 @@
           </div>
           <div class="label">Deliverables</div>
           <h1>项目交付清单</h1>
-          <p>按研究任务查看八类交付物，选择适合当前项目的报告、候选清单与实验建议。</p>
+          <p>选择当前的研发任务，查看我们能帮你做哪些决定、交付哪些材料，以及对应的项目结果。</p>
         </div>
       </section>
       <section class="wrap list">
@@ -106,105 +106,109 @@
               实验建议
             </button>
           </div>
-          <p id="filterStatus" aria-live="polite">共 8 类交付</p>
+          <p id="filterStatus" aria-live="polite">共 8 类交付物</p>
           <div class="capability-grid">
             <article class="capability-card" data-categories="discovery" id="targets">
               <div class="card-topline">
                 <span>01 / TARGET DISCOVERY</span>
-                <span>PDAC</span>
+                <span>胰腺癌</span>
               </div>
-              <h3>识别疾病相关靶点</h3>
-              <p>把 DNA、RNA、甲基化、蛋白与临床信息收敛为带方向和可信度的靶点假设。</p>
+              <h3>哪些疾病靶点值得优先研究？</h3>
+              <p>我们结合组学数据和临床信息，比较不同样本中的疾病相关信号，说明哪些候选值得优先验证。</p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>候选靶点与相关分子实体</li>
-                  <li>稳定性、混杂、伪影与适用域</li>
-                  <li>因果可信度和下一轮验证建议</li>
+                  <li>候选靶点排名和入选依据</li>
+                  <li>跨样本一致性与样本来源影响分析</li>
+                  <li>靶点关联图和验证建议</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#targets">
-                查看相关案例
+              <a class="more" href="../case-pdac.html#map">
+                查看五个疾病相关分子
                 <span aria-hidden="true">→</span>
               </a>
             </article>
             <article class="capability-card" data-categories="discovery structure" id="profile">
               <div class="card-topline">
                 <span>02 / TARGET DOSSIER</span>
-                <span>PXXD1</span>
+                <span>靶点 PXXD1</span>
               </div>
-              <h3>从基因或序列形成可设计靶点档案</h3>
-              <p>把基因、转录本、蛋白序列、结构模型、基础注释和可设计性信息整理成统一入口。</p>
+              <h3>目标蛋白的哪些资料能用于设计？</h3>
+              <p>
+                我们核对基因、转录本和蛋白之间的对应关系，说明已有结构能支持哪些设计工作，还需要补充哪些信息。
+              </p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>靶点、转录本与蛋白序列档案</li>
-                  <li>结构模型和基础注释</li>
-                  <li>结构质量、设计条件与缺口清单</li>
+                  <li>基因、转录本和蛋白序列对照表</li>
+                  <li>蛋白结构模型和功能注释</li>
+                  <li>结构质量评估和待补资料清单</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#hubs">
-                查看相关案例
+              <a class="more" href="../case-pdac.html#survival">
+                查看 PXXD1 的生存与分期数据
                 <span aria-hidden="true">→</span>
               </a>
             </article>
             <article class="capability-card" data-categories="engineering" id="variants">
               <div class="card-topline">
                 <span>03 / PROTEIN ENGINEERING</span>
-                <span>SXXK1</span>
+                <span>项目 SXXK1</span>
               </div>
-              <h3>从序列与变体数据优化蛋白功能</h3>
-              <p>寻找更值得测试的单点或多点突变组合，并给出结构、功能和口袋层面的候选依据。</p>
+              <h3>哪些蛋白变体值得先测？</h3>
+              <p>
+                我们对比单个或多个位点发生变化的蛋白，评估它们对结构、功能和结合口袋的潜在影响，推荐首批测试的变体。
+              </p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>优先变体序列与排名</li>
-                  <li>突变体结构模型</li>
-                  <li>功能预测、口袋结果与实验建议</li>
+                  <li>候选变体序列及排名</li>
+                  <li>变体结构和口袋对比图</li>
+                  <li>预期功能变化和验证建议</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#pockets">
-                查看相关案例
+              <a class="more" href="../capabilities.html#pockets">
+                查看蛋白工程与结构评估能力
                 <span aria-hidden="true">→</span>
               </a>
             </article>
             <article class="capability-card" data-categories="structure" id="pockets">
               <div class="card-topline">
                 <span>04 / CONFORMATION</span>
-                <span>PXXD11</span>
+                <span>项目 PXXD11</span>
               </div>
-              <h3>从静态结构推进到蛋白状态</h3>
-              <p>识别代表性构象、状态频率和结构差异，判断口袋是否会随蛋白状态出现或消失。</p>
+              <h3>在哪种构象下能找到结合口袋？</h3>
+              <p>我们比较同一蛋白的不同构象，标出哪些结合口袋经常开放，哪些只在特定构象下出现。</p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>代表性构象集合与状态摘要</li>
-                  <li>不同状态下的口袋变化</li>
-                  <li>结构可及性与设计条件</li>
+                  <li>代表性构象和各状态占比</li>
+                  <li>不同构象的口袋对比图</li>
+                  <li>口袋空间、可及性和位点建议</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#hidden-pockets">
-                查看相关案例
+              <a class="more" href="../index.html#pockets">
+                对比 100 个构象的评估结果
                 <span aria-hidden="true">→</span>
               </a>
             </article>
             <article class="capability-card" data-categories="design" id="molecules">
               <div class="card-topline">
                 <span>05 / SMALL MOLECULES</span>
-                <span>25</span>
+                <span>25 个候选</span>
               </div>
-              <h3>从口袋走到可筛选的小分子候选</h3>
-              <p>形成具有结合姿态、亲和力、化学有效性和可制造性信息的化合物候选集。</p>
+              <h3>哪些化合物值得合成或采购？</h3>
+              <p>我们围绕选定口袋筛选化合物，对照预测结合方式、分子性质和采购信息，给出首批候选名单。</p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>候选结构与结合姿态</li>
-                  <li>亲和力、稳定性和风险排序</li>
-                  <li>供应商、实验方法和对照建议</li>
+                  <li>候选结构和预测结合姿态</li>
+                  <li>结合强度、稳定性与风险排序</li>
+                  <li>采购目录、实验和对照建议</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#molecules">
-                查看相关案例
+              <a class="more" href="../case-pdac.html#compounds">
+                查看 25 个候选的复核情况
                 <span aria-hidden="true">→</span>
               </a>
             </article>
@@ -213,18 +217,20 @@
                 <span>06 / AFFINITY + ADMET</span>
                 <span>ADMET</span>
               </div>
-              <h3>在合成前判断结合与可开发性风险</h3>
-              <p>对候选进行亲和力预测、ADMET 性质预测、成药性评估和优先级排序。</p>
+              <h3>合成前应优先核实哪些性质？</h3>
+              <p>
+                我们比较候选分子的预测结合强度和类药性，标出吸收、分布、代谢、排泄和毒性（ADMET）方面值得优先测试的性质。
+              </p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>预测结合强度与候选排名</li>
-                  <li>吸收、分布、代谢、排泄和毒性风险</li>
-                  <li>药性规则、综合评分与实验优先级</li>
+                  <li>预测结合强度和候选排名</li>
+                  <li>ADMET 性质与风险汇总</li>
+                  <li>类药性评分与优先测试项目</li>
                 </ul>
               </div>
               <a class="more" href="../index.html#binding">
-                查看相关案例
+                查看候选分子的两项预测评分
                 <span aria-hidden="true">→</span>
               </a>
             </article>
@@ -233,38 +239,40 @@
                 <span>07 / PEPTIDES</span>
                 <span>L / D</span>
               </div>
-              <h3>从界面条件设计多肽与镜像多肽</h3>
-              <p>短肽、长肽和镜像多肽的结构对比、手性评估和实验对照。</p>
+              <h3>哪些多肽能保留关键接触位点？</h3>
+              <p>
+                我们为指定界面设计短肽、长肽和镜像多肽，比较关键接触位置、手性和结构冲突，帮助团队选择合成对象。
+              </p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>多肽候选与结构验证</li>
-                  <li>手性、往返一致性和碰撞报告</li>
-                  <li>候选、对照与可直接进入实验的面板</li>
+                  <li>多肽候选和预测复合物结构</li>
+                  <li>手性、镜像结构偏差与原子碰撞报告</li>
+                  <li>首测候选和配套对照</li>
                 </ul>
               </div>
               <a class="more" href="../index.html#chirality">
-                查看相关案例
+                查看 3IWY 镜像多肽结构对比
                 <span aria-hidden="true">→</span>
               </a>
             </article>
             <article class="capability-card" data-categories="validation" id="testing">
               <div class="card-topline">
                 <span>08 / EVIDENCE + PANEL</span>
-                <span>3 + 20</span>
+                <span>3 条首测</span>
               </div>
-              <h3>决定哪些候选值得进入实验</h3>
-              <p>汇总分子结构、预测性质、候选和对照，列出首轮实验的优先级。</p>
+              <h3>第一轮先测哪些分子，配哪些对照？</h3>
+              <p>我们根据实验容量为候选排序，另列配套对照，说明每项结果如何影响下一轮选择。</p>
               <div class="deliver-block">
                 <span>你会拿到</span>
                 <ul>
-                  <li>每个候选的评估摘要</li>
-                  <li>候选和对照的实验面板</li>
-                  <li>下一实验、验收标准和后续验证路径</li>
+                  <li>逐项推荐理由</li>
+                  <li>首测名单和配套对照清单</li>
+                  <li>测试顺序、判读标准和后续建议</li>
                 </ul>
               </div>
-              <a class="more" href="../index.html#demo">
-                查看相关案例
+              <a class="more" href="../index.html#testing">
+                查看 3 条候选与 20 条对照的实验建议
                 <span aria-hidden="true">→</span>
               </a>
             </article>
@@ -276,7 +284,10 @@
           <div class="narrative">
             <div class="label">PXXD11</div>
             <h2>蛋白构象对比</h2>
-            <p>100 个已评估构象，45 条口袋记录。播放动图，对比主构象与另一代表性状态。</p>
+            <p>
+              我们在 PXXD11 项目中评估了 100 个构象，整理出 45
+              条口袋记录。播放动图，可对比主构象与另一代表性状态的形状差异。
+            </p>
           </div>
           <figure class="motion">
             <video

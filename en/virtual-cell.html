@@ -6,7 +6,7 @@
     <title>Virtual cell research | AIScience</title>
     <meta
       name="description"
-      content="We study how cells respond to perturbations, how individual cells differ and how closely predictions match observations."
+      content="Cells exposed to the same perturbation can respond very differently. We predict the range of responses across cells and compare it with observations to identify targets worth reviewing and conditions worth measuring next."
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell.html" />
@@ -20,7 +20,7 @@
     <meta property="og:title" content="Virtual cell research | AIScience" />
     <meta
       property="og:description"
-      content="We study how cells respond to perturbations, how individual cells differ and how closely predictions match observations."
+      content="Cells exposed to the same perturbation can respond very differently. We predict the range of responses across cells and compare it with observations to identify targets worth reviewing and conditions worth measuring next."
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -28,7 +28,7 @@
     <meta name="twitter:title" content="Virtual cell research | AIScience" />
     <meta
       name="twitter:description"
-      content="We study how cells respond to perturbations, how individual cells differ and how closely predictions match observations."
+      content="Cells exposed to the same perturbation can respond very differently. We predict the range of responses across cells and compare it with observations to identify targets worth reviewing and conditions worth measuring next."
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
@@ -77,8 +77,9 @@
           <div class="label">Virtual cell research</div>
           <h1>Virtual cell research</h1>
           <p>
-            We study how cells respond to perturbations, how individual cells differ and how closely
-            predictions match observations.
+            Cells exposed to the same perturbation can respond very differently. We predict the range of
+            responses across cells and compare it with observations to identify targets worth reviewing and
+            conditions worth measuring next.
           </p>
         </div>
       </section>
@@ -115,22 +116,22 @@
             <div class="label">01 / THP-1</div>
             <h2>Single-cell response distributions</h2>
             <p>
-              In a THP-1 study with reference data for the same target, we generated single-cell count
-              distributions for a defined gene panel to compare individual responses. Smaller distribution
-              distances indicate closer agreement with observed cells.
+              With observations for the same target, we can predict the distribution of gene expression across
+              THP-1 cells. Teams can inspect variation between cells and compare predicted and measured
+              distributions.
             </p>
             <div class="facts">
               <div>
                 <b>90</b>
-                <span>Within-experiment references</span>
+                <span>Within-experiment reference sets</span>
               </div>
               <div>
                 <b>72</b>
-                <span>Cross-batch references</span>
+                <span>Cross-batch tasks</span>
               </div>
               <div>
                 <b>0.256 / 0.279</b>
-                <span>Wasserstein · prediction / reference</span>
+                <span>Within-experiment Wasserstein distance · prediction / baseline</span>
               </div>
             </div>
           </div>
@@ -150,9 +151,10 @@
             <div class="label">THP-1</div>
             <h2>How close were predictions to observed cells?</h2>
             <p>
-              With reference data for the same target, we assessed 90 within-experiment and 72 cross-batch
-              references. In both settings, predicted distributions were closer to the observations on average
-              than the empirical reference.
+              We evaluated 90 within-experiment reference sets and 72 cross-batch tasks. Mean energy distance
+              to observations was lower for the prediction than for the empirical baseline in both settings.
+              Within experiments, Wasserstein distance also fell from 0.279 to 0.256. Smaller distances mean
+              closer agreement.
             </p>
           </div>
           <figure class="chart">
@@ -193,14 +195,15 @@
             <div class="label">02 / THP-1</div>
             <h2>Response probabilities</h2>
             <p>
-              For targets held out of the study data, we estimated the probability of different responses and
-              reported prediction intervals to guide review. Across eight response programs, the lower-risk
-              75% of conditions had 52.96% lower error risk than the full set.
+              We estimated probabilities for eight response programs for targets held out for evaluation. The
+              90% prediction intervals covered 89.92% of observations. Among the 75% of conditions rated
+              lowest risk, observed error risk was 52.96% lower than across all conditions. The risk estimates
+              help prioritize follow-up measurements.
             </p>
             <div class="facts">
               <div>
                 <b>31.83%</b>
-                <span>CRPS improvement vs. global baseline</span>
+                <span>Lower CRPS vs. global baseline</span>
               </div>
               <div>
                 <b>89.92%</b>
@@ -228,10 +231,10 @@
             <div class="label">03 / TAP-seq</div>
             <h2>Enhancer perturbations</h2>
             <p>
-              Across two independent screens totaling 232,570 cells, we compared changes in gene expression
-              after enhancer perturbation. The direction matched the original study for 96% of the published
-              effects assessed. Among assessed enhancer associations, 61.7% of known targets were the closest
-              candidate and 88.9% were among the five closest.
+              We reviewed two independent screens covering 232,570 cells. For 96% of the published effects
+              assessed, expression changed in the reported direction. The rank correlation for effect sizes
+              was 0.727. When candidate genes were ranked by proximity to the enhancer, the known target was
+              closest in 61.7% of cases and in the top five in 88.9%.
             </p>
             <div class="facts">
               <div>
@@ -240,11 +243,11 @@
               </div>
               <div>
                 <b>96%</b>
-                <span>Direction agreement</span>
+                <span>Directional agreement for reviewed effects</span>
               </div>
               <div>
                 <b>0.727</b>
-                <span>Rank correlation</span>
+                <span>Spearman’s ρ for effect sizes</span>
               </div>
             </div>
           </div>
@@ -264,9 +267,8 @@
             <div class="label">04 / Research assessment</div>
             <h2>Reliability assessment</h2>
             <p>
-              We summarize what the evidence supports for each research task and flag conditions where
-              additional observations would be useful. The report describes the cell system, supporting
-              observations and priorities for further review.
+              Will a finding hold in another cell line or batch? We organize the evidence by cell type and
+              condition, flag results observed in multiple settings and recommend where to collect more data.
             </p>
           </div>
           <figure class="result-image">
@@ -282,9 +284,9 @@
             <div class="label">05 / K562</div>
             <h2>Virtual cell populations</h2>
             <p>
-              We generated virtual K562 cell populations for a defined gene panel and compared expression
-              distributions, variation and gene correlations with measurements. The chart below shows all four
-              measures on independent day 13 data.
+              Two populations can have similar average expression but differ widely from cell to cell. We
+              compare simulated and observed K562 cells on a fixed gene panel, checking expression
+              distributions, variation and relationships between genes.
             </p>
           </div>
           <figure class="result-image">
@@ -303,9 +305,10 @@
             <div class="label">K562</div>
             <h2>26.42% lower error for single-gene distributions</h2>
             <p>
-              On independent day 13 data, simulated K562 cells showed smaller errors than the preset
-              generative baseline on all four measures. The largest gain was in single-gene distributions and
-              the smallest in gene correlations.
+              On independent day 13 data, all four errors were lower than for the preset generative baseline.
+              The largest reduction was for individual gene distributions (26.42%) and the smallest for
+              correlations between genes (1.88%). This comparison highlights which features need closer
+              review.
             </p>
           </div>
           <figure class="chart">
@@ -345,7 +348,10 @@
           <div class="narrative">
             <div class="label">06 / K562</div>
             <h2>Real-cell references</h2>
-            <p>Observed reference cells supported comparisons on days 7 and 13 in K562.</p>
+            <p>
+              We provided observed K562 cells as references for days 7 and 13 so teams could check expression
+              distributions and cell-to-cell variation at each time point.
+            </p>
           </div>
           <figure class="result-image">
             <a href="../assets/cases/reference-en.svg" target="_blank" rel="noopener">
