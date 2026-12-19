@@ -69,6 +69,90 @@
         </div>
       </section>
       <section class="wrap list">
+        <article class="story" id="thp-1">
+          <div class="narrative">
+            <div class="label">THP-1</div>
+            <h2>预测的细胞群体有多接近实测？</h2>
+            <p>
+              在已有同靶点参考的条件下，我们比较了 90 组同实验参考和 72
+              组跨批次参考。两个场景中，预测分布与实测分布的平均距离都小于经验对照。
+            </p>
+          </div>
+          <figure class="chart">
+            <h3>预测分布与实测分布的距离</h3>
+            <div class="barrow">
+              <div>
+                同实验 · 经验对照
+                <b>1.124</b>
+              </div>
+              <div class="track"><i style="width: 93.67%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                同实验 · 预测
+                <b>0.849</b>
+              </div>
+              <div class="track"><i style="width: 70.75%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                跨批次 · 经验对照
+                <b>1.067</b>
+              </div>
+              <div class="track"><i style="width: 88.92%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                跨批次 · 预测
+                <b>0.774</b>
+              </div>
+              <div class="track"><i style="width: 64.5%; background: var(--mint)"></i></div>
+            </div>
+            <figcaption>Energy 距离越小，分布越接近。</figcaption>
+          </figure>
+        </article>
+        <article class="story" id="k562">
+          <div class="narrative">
+            <div class="label">K562</div>
+            <h2>单基因表达分布的误差降低了 26.42%</h2>
+            <p>
+              在 K562 第 13
+              天独立数据上，虚拟细胞与实测细胞之间的差异在四项指标上均小于预设生成基线。单基因表达分布改善最大，基因间相关性改善较小。
+            </p>
+          </div>
+          <figure class="chart">
+            <h3>与预设生成基线相比的误差降幅</h3>
+            <div class="barrow">
+              <div>
+                单基因分布
+                <b>26.42%</b>
+              </div>
+              <div class="track"><i style="width: 88.07%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                联合投影
+                <b>18.77%</b>
+              </div>
+              <div class="track"><i style="width: 62.57%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                方差
+                <b>7.89%</b>
+              </div>
+              <div class="track"><i style="width: 26.3%; background: var(--aqua)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                基因间相关性
+                <b>1.88%</b>
+              </div>
+              <div class="track"><i style="width: 6.27%; background: var(--aqua)"></i></div>
+            </div>
+            <figcaption>K562 固定基因面板 · 第 13 天独立数据</figcaption>
+          </figure>
+        </article>
         <span class="anchor" id="distribution-reference"></span>
         <div class="rows">
           <article id="generator">

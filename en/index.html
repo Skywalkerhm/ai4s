@@ -6,7 +6,7 @@
     <title>Target discovery and molecular design | AIScience</title>
     <meta
       name="description"
-      content="We help research teams prioritize disease targets, assess protein binding sites and select small molecules and peptides for testing."
+      content="Explore predicted peptide structures, pancreatic cancer marker results and virtual cell research alongside our target discovery and design services."
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/" />
@@ -20,7 +20,7 @@
     <meta property="og:title" content="Target discovery and molecular design | AIScience" />
     <meta
       property="og:description"
-      content="We help research teams prioritize disease targets, assess protein binding sites and select small molecules and peptides for testing."
+      content="Explore predicted peptide structures, pancreatic cancer marker results and virtual cell research alongside our target discovery and design services."
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
@@ -28,7 +28,7 @@
     <meta name="twitter:title" content="Target discovery and molecular design | AIScience" />
     <meta
       name="twitter:description"
-      content="We help research teams prioritize disease targets, assess protein binding sites and select small molecules and peptides for testing."
+      content="Explore predicted peptide structures, pancreatic cancer marker results and virtual cell research alongside our target discovery and design services."
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
@@ -45,7 +45,7 @@
         </a>
         <nav id="menu" aria-label="Main navigation">
           <a href="../en/capabilities.html">Capabilities</a>
-          <a href="#cases">Projects</a>
+          <a href="#main">Projects</a>
           <a href="../en/virtual-cell.html">Virtual cells</a>
           <a href="../en/why-aiscience.html">Partnerships</a>
         </nav>
@@ -64,29 +64,317 @@
       <section class="hero">
         <div class="wrap">
           <div class="copy">
-            <div class="label">AI for Life Sciences</div>
+            <div class="label">01 / Peptide design · 4ZEQ</div>
             <h1>
-              From target discovery
+              A closer look at
               <br />
-              <em>to molecular design</em>
+              <em>peptide binding</em>
             </h1>
             <p>
-              We help research teams prioritize disease targets, assess protein binding sites and select small
-              molecules and peptides for testing.
+              For the 4ZEQ project, we predicted how a 26-residue peptide could bind to its receptor. The
+              green strand traces the peptide. Switch to the close-up to see its predicted contacts.
             </p>
+            <dl class="readouts">
+              <div>
+                <dt>Residues</dt>
+                <dd>26</dd>
+              </div>
+              <div>
+                <dt>Interface score · ipTM</dt>
+                <dd>0.919</dd>
+              </div>
+              <div>
+                <dt>Cα RMSD after review</dt>
+                <dd>0.110 Å</dd>
+              </div>
+            </dl>
             <div class="actions">
               <a class="primary" href="#cases">
-                Explore projects
+                More projects
                 <span aria-hidden="true">↓</span>
               </a>
-              <a class="more" href="../en/capabilities.html">
+              <a class="more" href="#system">
                 Our capabilities
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
-          <div class="art" aria-hidden="true">
-            <img src="../assets/ribbon.webp" width="1800" height="1560" alt="" fetchpriority="high" />
+          <figure class="complex">
+            <figcaption>
+              <span>4ZEQ · Predicted complex</span>
+              <a class="more" target="_blank" rel="noopener" href="../assets/cases/4zeq-complex-v2.png">
+                Full figure
+                <span aria-hidden="true">↗</span>
+              </a>
+            </figcaption>
+            <div class="viewer">
+              <img
+                fetchpriority="high"
+                src="../assets/cases/4zeq-complex-v2.png"
+                alt="Predicted 4ZEQ complex with the peptide in green and an atomic close-up of its contacts"
+              />
+            </div>
+            <div class="switch" role="group" aria-label="Structure view">
+              <button aria-pressed="true">Full complex</button>
+              <button aria-pressed="false">Binding interface</button>
+            </div>
+          </figure>
+        </div>
+      </section>
+      <section id="cases" class="results">
+        <div class="wrap">
+          <span id="evidence"></span>
+          <article class="story" id="project-0">
+            <div class="narrative">
+              <div class="label">02 / Pancreatic cancer</div>
+              <h2>12 fewer false positives in 688 samples</h2>
+              <p>
+                In a pancreatic cancer study, the revised marker panel yielded 60% fewer false positives on
+                the same mixed validation set. In a separate analysis, we ranked 25 compounds for a
+                disease-associated target and reviewed seven in depth.
+              </p>
+              <a class="more" href="case-pdac.html">
+                See validation results and survival curves
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <figure class="chart">
+              <h3>False positives in the same validation set</h3>
+              <div class="barrow">
+                <div>
+                  Original panel
+                  <b>20</b>
+                </div>
+                <div class="track"><i style="width: 100%; background: var(--dim)"></i></div>
+              </div>
+              <div class="barrow">
+                <div>
+                  Revised panel
+                  <b>8</b>
+                </div>
+                <div class="track"><i style="width: 40%; background: var(--mint)"></i></div>
+              </div>
+              <figcaption>688 samples · Mixed batches and cancer types</figcaption>
+            </figure>
+          </article>
+          <article class="story" id="project-2">
+            <div class="narrative">
+              <div class="label">03 / Protein structure</div>
+              <h2>One protein, 100 conformations</h2>
+              <p>
+                Which protein shape makes a binding site more accessible? We assessed 100 conformations and
+                documented 45 pocket observations. The team can compare pocket positions and available space
+                when selecting a structure for design.
+              </p>
+              <dl class="readouts">
+                <div>
+                  <dt>Conformations</dt>
+                  <dd>100</dd>
+                </div>
+                <div>
+                  <dt>Representative state</dt>
+                  <dd>34%</dd>
+                </div>
+                <div>
+                  <dt>Pocket observations</dt>
+                  <dd>45</dd>
+                </div>
+              </dl>
+              <a class="more" href="capabilities.html#pockets">
+                Explore binding-site assessment
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <figure class="result-image">
+              <a href="../assets/cases/conformation-states-morph.png" target="_blank" rel="noopener">
+                <img
+                  src="../assets/cases/conformation-states-morph.png"
+                  alt="Main protein conformation with atoms colored by element"
+                />
+                <span>Full figure ↗</span>
+              </a>
+              <figcaption>Project structure · Main conformation of PXXD11, a masked identifier</figcaption>
+            </figure>
+          </article>
+          <article class="story" id="virtual-cell">
+            <div class="narrative">
+              <div class="label">04 / Virtual cell research</div>
+              <h2>Revisiting responses in over 230,000 cells</h2>
+              <p>
+                We revisited 232,570 cells from two independent screens. For 96% of the published enhancer
+                perturbation effects assessed, gene expression changed in the same direction as in the
+                original study. Effect sizes also correlated with published values (Spearman ρ = 0.727).
+              </p>
+              <a class="more" href="virtual-cell.html">
+                Explore virtual cell comparisons
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <figure class="chart gridchart">
+              <div class="dots" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+              <div>
+                <strong>96%</strong>
+                <h3>Agreement with published effect directions</h3>
+                <figcaption>Each square is one percentage point</figcaption>
+              </div>
+            </figure>
+          </article>
+          <div class="duo">
+            <article id="project-1">
+              <div class="label">05 / Breast cancer</div>
+              <h2>Two gene signatures for follow-up</h2>
+              <div class="genechart" aria-hidden="true">
+                <div>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+                <div>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+              <p>
+                After reviewing breast cancer signals in external samples, we selected signatures of three and
+                five genes. The report documents the direction of change and supporting studies for each gene.
+              </p>
+              <a class="more" href="capabilities.html#targets">
+                Explore target discovery
+                <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article id="project-3">
+              <span id="demo"></span>
+              <div class="label">06 / Peptide selection</div>
+              <h2>Three of 13 peptides shortlisted</h2>
+              <div class="peptidechart" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+              <p>
+                In a separate project, we selected three peptides from 13 candidates and recommended 20
+                controls. The team could use this list to plan synthesis and initial binding tests.
+              </p>
+              <a class="more" href="capabilities.html#peptide-examples">
+                See two structural reviews
+                <span aria-hidden="true">↗</span>
+              </a>
+            </article>
           </div>
         </div>
       </section>
@@ -97,7 +385,7 @@
         <div class="heading">
           <div>
             <div class="label">Capabilities</div>
-            <h2>What we deliver</h2>
+            <h2>What we can deliver for your project</h2>
           </div>
           <a class="more" href="../en/capability-atlas.html">
             All deliverables
@@ -150,126 +438,6 @@
             </p>
             <span aria-hidden="true">↗</span>
           </a>
-        </div>
-      </section>
-      <section class="projects block" id="cases">
-        <div class="wrap">
-          <span class="anchor" id="evidence"></span>
-          <span class="anchor" id="demo"></span>
-          <div class="heading">
-            <div>
-              <div class="label">Selected projects</div>
-              <h2>Selected projects</h2>
-            </div>
-          </div>
-          <div class="showcase">
-            <div class="tabs">
-              <a href="#project-0" id="tab-0">
-                <small>01</small>
-                Pancreatic cancer
-                <span aria-hidden="true">→</span>
-              </a>
-              <a href="#project-1" id="tab-1">
-                <small>02</small>
-                Breast cancer
-                <span aria-hidden="true">→</span>
-              </a>
-              <a href="#project-2" id="tab-2">
-                <small>03</small>
-                Protein structure
-                <span aria-hidden="true">→</span>
-              </a>
-              <a href="#project-3" id="tab-3">
-                <small>04</small>
-                Peptide design
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-            <div class="panels">
-              <article id="project-0">
-                <div class="metric">
-                  <b>25</b>
-                  small-molecule candidates
-                </div>
-                <h3>Choosing compounds to order</h3>
-                <p>
-                  We ranked 25 small molecules for a pancreatic cancer project and reviewed seven in multiple
-                  rounds of computational assessment. A binding-site report and purchasing list helped the
-                  team plan what to order.
-                </p>
-                <a class="more" href="../en/case-pdac.html">
-                  View project results
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-              <article id="project-1">
-                <div class="metric">
-                  <b>2</b>
-                  gene signatures
-                </div>
-                <h3>Selecting gene signatures for follow-up</h3>
-                <p>
-                  We assessed breast cancer signals in external samples and selected two signatures, one with
-                  three genes and one with five. The report documents the direction of change, relevant
-                  studies and follow-up questions.
-                </p>
-                <a class="more" href="../en/capabilities.html#targets">
-                  Explore target discovery
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-              <article id="project-2">
-                <div class="metric">
-                  <b>100</b>
-                  protein conformations assessed
-                </div>
-                <h3>Identifying pockets that open as a protein changes shape</h3>
-                <p>
-                  We compared 100 conformations of one protein and documented 45 pocket observations. The
-                  report shows which states expose each pocket and how much space is available for binding.
-                </p>
-                <a class="more" href="../en/capabilities.html#pockets">
-                  Explore structural analysis
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-              <article id="project-3">
-                <div class="metric">
-                  <b>3</b>
-                  peptides shortlisted
-                </div>
-                <h3>Choosing peptides and controls for a first experiment</h3>
-                <p>
-                  We recommended three of 13 peptide candidates for testing alongside 20 controls. The project
-                  team received sequences, predicted structures and binding assay recommendations to plan
-                  synthesis and testing.
-                </p>
-                <a class="more" href="../en/capability-atlas.html#peptides">
-                  View peptide deliverables
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="wrap block cell" id="virtual-cell">
-        <div>
-          <div class="label">Virtual cell research</div>
-          <h2>Virtual cell research</h2>
-          <p>
-            How differently do individual cells respond to the same treatment? We study the range of responses
-            across a population, estimate response probabilities after a target perturbation and compare
-            predictions with observed cells.
-          </p>
-          <a class="more" href="../en/virtual-cell.html">
-            Explore six research outcomes
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-        <div class="stat">
-          <b>232,570</b>
-          <p>cells across two independent enhancer perturbation screens</p>
         </div>
       </section>
     </main>

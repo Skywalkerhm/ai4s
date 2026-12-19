@@ -72,6 +72,92 @@
         </div>
       </section>
       <section class="wrap list">
+        <article class="story" id="thp-1">
+          <div class="narrative">
+            <div class="label">THP-1</div>
+            <h2>How close were predictions to observed cells?</h2>
+            <p>
+              With reference data for the same target, we assessed 90 within-experiment and 72 cross-batch
+              references. In both settings, predicted distributions were closer to the observations on average
+              than the empirical reference.
+            </p>
+          </div>
+          <figure class="chart">
+            <h3>Distance from observed distributions</h3>
+            <div class="barrow">
+              <div>
+                Same experiment · Reference
+                <b>1.124</b>
+              </div>
+              <div class="track"><i style="width: 93.67%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Same experiment · Prediction
+                <b>0.849</b>
+              </div>
+              <div class="track"><i style="width: 70.75%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Across batches · Reference
+                <b>1.067</b>
+              </div>
+              <div class="track"><i style="width: 88.92%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Across batches · Prediction
+                <b>0.774</b>
+              </div>
+              <div class="track"><i style="width: 64.5%; background: var(--mint)"></i></div>
+            </div>
+            <figcaption>A smaller energy distance means closer agreement.</figcaption>
+          </figure>
+        </article>
+        <article class="story" id="k562">
+          <div class="narrative">
+            <div class="label">K562</div>
+            <h2>26.42% lower error for single-gene distributions</h2>
+            <p>
+              On independent day 13 data, simulated K562 cells showed smaller errors than the preset
+              generative baseline on all four measures. The largest gain was in single-gene distributions and
+              the smallest in gene correlations.
+            </p>
+          </div>
+          <figure class="chart">
+            <h3>Error reductions vs. the preset generative baseline</h3>
+            <div class="barrow">
+              <div>
+                Marginal distributions
+                <b>26.42%</b>
+              </div>
+              <div class="track"><i style="width: 88.07%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Joint projections
+                <b>18.77%</b>
+              </div>
+              <div class="track"><i style="width: 62.57%; background: var(--mint)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Variance
+                <b>7.89%</b>
+              </div>
+              <div class="track"><i style="width: 26.3%; background: var(--aqua)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Gene correlations
+                <b>1.88%</b>
+              </div>
+              <div class="track"><i style="width: 6.27%; background: var(--aqua)"></i></div>
+            </div>
+            <figcaption>K562 · Fixed gene panel · Independent day 13 data</figcaption>
+          </figure>
+        </article>
         <span class="anchor" id="distribution-reference"></span>
         <div class="rows">
           <article id="generator">

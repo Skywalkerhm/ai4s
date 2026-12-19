@@ -72,6 +72,64 @@
         </div>
       </section>
       <section class="wrap list">
+        <article class="story" id="markers">
+          <div class="narrative">
+            <div class="label">Validation set</div>
+            <h2>两个标志物组合的同组对比</h2>
+            <p>
+              在 688 份混合批次、混合癌种样本中，新版组合的误报数少了 12 例。两版组合的敏感性分别为 92.94% 和
+              94.12%，特异性分别为 96.68% 和 98.67%。
+            </p>
+            <dl class="readouts">
+              <div>
+                <dt>原版 AUC</dt>
+                <dd>0.9876</dd>
+              </div>
+              <div>
+                <dt>新版 AUC</dt>
+                <dd>0.9898</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="chart">
+            <h3>同一验证集中的误报数</h3>
+            <div class="barrow">
+              <div>
+                原版组合
+                <b>20</b>
+              </div>
+              <div class="track"><i style="width: 100%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                新版组合
+                <b>8</b>
+              </div>
+              <div class="track"><i style="width: 40%; background: var(--mint)"></i></div>
+            </div>
+            <figcaption>688 份样本 · 混合批次与癌种验证集</figcaption>
+          </figure>
+        </article>
+        <article class="story" id="survival">
+          <div class="narrative">
+            <div class="label">TCGA-PAAD</div>
+            <h2>候选靶点表达与生存的关联</h2>
+            <p>
+              在 TCGA-PAAD 队列中，候选靶点高表达组的生存曲线在大部分观察期低于低表达组。两组曲线比较的
+              log-rank p 值为 0.0477。图中用 PXXD1 代指该靶点。
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/pdac-survival-readout.png" target="_blank" rel="noopener">
+              <img
+                src="assets/cases/pdac-survival-readout.png"
+                alt="原项目生存曲线，高表达组的生存曲线在多数观察期低于低表达组"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>TCGA-PAAD 队列 · 蓝色为高表达组，橙色为低表达组。阴影表示置信区间。</figcaption>
+          </figure>
+        </article>
         <div class="rows">
           <article id="target">
             <div class="num">01</div>

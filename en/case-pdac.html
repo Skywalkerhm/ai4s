@@ -72,6 +72,68 @@
         </div>
       </section>
       <section class="wrap list">
+        <article class="story" id="markers">
+          <div class="narrative">
+            <div class="label">Validation set</div>
+            <h2>Two panels, one validation set</h2>
+            <p>
+              Across 688 samples from mixed batches and cancer types, the revised panel yielded 12 fewer false
+              positives. Sensitivity rose from 92.94% to 94.12% and specificity from 96.68% to 98.67%.
+            </p>
+            <dl class="readouts">
+              <div>
+                <dt>Original AUC</dt>
+                <dd>0.9876</dd>
+              </div>
+              <div>
+                <dt>Revised AUC</dt>
+                <dd>0.9898</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="chart">
+            <h3>False positives in the same validation set</h3>
+            <div class="barrow">
+              <div>
+                Original panel
+                <b>20</b>
+              </div>
+              <div class="track"><i style="width: 100%; background: var(--dim)"></i></div>
+            </div>
+            <div class="barrow">
+              <div>
+                Revised panel
+                <b>8</b>
+              </div>
+              <div class="track"><i style="width: 40%; background: var(--mint)"></i></div>
+            </div>
+            <figcaption>688 samples · Mixed batches and cancer types</figcaption>
+          </figure>
+        </article>
+        <article class="story" id="survival">
+          <div class="narrative">
+            <div class="label">TCGA-PAAD</div>
+            <h2>Target expression and survival</h2>
+            <p>
+              In the TCGA-PAAD cohort, the high-expression group had a lower survival curve for much of the
+              observation period. The log-rank comparison yielded p = 0.0477. PXXD1 is a masked target
+              identifier.
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/pdac-survival-readout.png" target="_blank" rel="noopener">
+              <img
+                src="../assets/cases/pdac-survival-readout.png"
+                alt="Original survival curves for the high- and low-expression groups"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>
+              TCGA-PAAD · Blue shows high expression and orange shows low expression. Shading indicates
+              confidence intervals.
+            </figcaption>
+          </figure>
+        </article>
         <div class="rows">
           <article id="target">
             <div class="num">01</div>
