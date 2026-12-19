@@ -121,6 +121,82 @@
             <figcaption>688 份样本 · 混合批次与癌种验证集</figcaption>
           </figure>
         </article>
+        <section id="panels" class="collection">
+          <div class="label">PDAC / 688</div>
+          <h2>两组标志物的验证结果</h2>
+          <p>同一混合验证集包含多个批次与癌种。新版组合的误报减少了 60%。</p>
+          <div class="scroller" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">组合</th>
+                  <th scope="col">AUC</th>
+                  <th scope="col">准确率</th>
+                  <th scope="col">敏感性</th>
+                  <th scope="col">特异性</th>
+                  <th scope="col">误报</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">12 CpG</th>
+                  <td>0.9876</td>
+                  <td>96.22%</td>
+                  <td>92.94%</td>
+                  <td>96.68%</td>
+                  <td>20</td>
+                </tr>
+                <tr>
+                  <th scope="row">25 CpG</th>
+                  <td>0.9898</td>
+                  <td>98.11%</td>
+                  <td>94.12%</td>
+                  <td>98.67%</td>
+                  <td>8</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section id="map" class="collection">
+          <div class="label">PDAC / Multi-omics</div>
+          <h2>五个疾病相关分子的研究线索</h2>
+          <p>
+            左侧为脱敏标识，中间是可能涉及的生物学方向，右侧为表达与相关甲基化位点的相关系数。横线代表该图未列出对应数值。
+          </p>
+          <div class="hubmap">
+            <div>
+              <b>SFXXA2</b>
+              <i></i>
+              <span>表面活性蛋白相关信号</span>
+              <strong>—</strong>
+            </div>
+            <div>
+              <b>BXXM</b>
+              <i></i>
+              <span>免疫呈递与微环境</span>
+              <strong>0.679</strong>
+            </div>
+            <div>
+              <b>CXXT1</b>
+              <i></i>
+              <span>炎症与巨噬细胞</span>
+              <strong>−0.560</strong>
+            </div>
+            <div>
+              <b>IXXG3</b>
+              <i></i>
+              <span>B 细胞和浆细胞</span>
+              <strong>0.705</strong>
+            </div>
+            <div>
+              <b>FXXA3</b>
+              <i></i>
+              <span>血管与间质</span>
+              <strong>—</strong>
+            </div>
+          </div>
+        </section>
         <article class="story" id="survival">
           <div class="narrative">
             <div class="label">TCGA-PAAD</div>
@@ -142,6 +218,42 @@
             <figcaption>TCGA-PAAD 队列 · 蓝色为高表达组，橙色为低表达组。阴影表示置信区间。</figcaption>
           </figure>
         </article>
+        <article class="story restored" id="stages">
+          <div class="narrative">
+            <div class="label">TCGA-PAAD / I–IV</div>
+            <h2>不同疾病分期的表达分布</h2>
+            <p>PXXD1 的表达分布在四个分期之间有较大重叠。项目将它列为值得继续研究的生存相关靶点。</p>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/pdac-stage-readout.png" target="_blank" rel="noopener">
+              <img alt="PXXD1 · I 至 IV 期样本表达分布" src="assets/cases/pdac-stage-readout.png" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>PXXD1 · I 至 IV 期样本表达分布</figcaption>
+          </figure>
+        </article>
+        <section id="cohorts" class="collection">
+          <div class="label">PDAC / RNA</div>
+          <h2>识别样本来源对结果的影响</h2>
+          <p>
+            在配套的 RNA 研究中，样本来源足以区分两组。换到独立队列时，AUC 为
+            0–0.313。该结果提示需要按来源复核候选信号。此处的 RNA 分析与上方甲基化组合属于不同评估。
+          </p>
+          <div class="facts">
+            <div>
+              <b>1.000</b>
+              <span>仅样本来源 · AUC</span>
+            </div>
+            <div>
+              <b>0–0.313</b>
+              <span>整队列留出 · AUC</span>
+            </div>
+            <div>
+              <b>0.563</b>
+              <span>来源相关信号 TXXY15 · AUC</span>
+            </div>
+          </div>
+        </section>
         <div class="rows">
           <article id="target">
             <div class="num">01</div>

@@ -64,20 +64,76 @@
     <main id="main">
       <section class="overview" id="system">
         <div class="wrap">
-          <span class="anchor" id="domains"></span>
+          <span class="anchor" id="overview"></span>
           <span class="anchor" id="why"></span>
-          <div class="lead">
-            <div class="label">Drug discovery and design</div>
-            <h1>
-              From disease signals
-              <br />
-              <em>to candidates for testing</em>
-            </h1>
-            <p>
-              We help research teams decide which targets to pursue and which molecules to test first. Choose
-              a stage to see project results and deliverables.
-            </p>
-            <img alt="" src="../assets/ribbon.webp" width="1800" height="1560" />
+          <div class="lead original-lead">
+            <div class="lead-text">
+              <div class="label">AIScience / 4B · AI for Science</div>
+              <h1>
+                From omics signals to
+                <br />
+                <em>testable molecules.</em>
+              </h1>
+              <p>
+                We help teams select disease targets, assess protein structures and choose small molecules and
+                peptides for their first experiments.
+              </p>
+              <div class="actions">
+                <a class="primary" href="#cases">Project results ↓</a>
+                <a class="more" href="capability-atlas.html">
+                  Eight deliverables
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+              <div class="original-proof">
+                <a class="more" href="#demo">
+                  4 peptide studies
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a class="more" href="#workbench">
+                  6 virtual cell studies
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <div class="orbit-frame">
+              <div class="hero-visual" aria-label="Capability portfolio illustration" aria-hidden="true">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-core">
+                  <div class="peptide-chain discovery-chain" aria-hidden="true">
+                    <span style="--angle: 0deg">TARGETS</span>
+                    <span style="--angle: 40deg">GENES</span>
+                    <span style="--angle: 80deg">PROTEINS</span>
+                    <span style="--angle: 120deg">STATES</span>
+                    <span style="--angle: 160deg">POCKETS</span>
+                    <span style="--angle: 200deg">MOLECULES</span>
+                    <span style="--angle: 240deg">PEPTIDES</span>
+                    <span style="--angle: 280deg">CONTROLS</span>
+                    <span style="--angle: 320deg">MARKERS</span>
+                  </div>
+                  <div class="core-label">
+                    <span>CAPABILITY PORTFOLIO</span>
+                    <strong>AI4S</strong>
+                    <small>8 deliverables · 6 studies</small>
+                  </div>
+                </div>
+                <div class="floating-card card-a">
+                  <span class="card-kicker">PDAC</span>
+                  <strong>688 samples</strong>
+                </div>
+                <div class="floating-card card-b">
+                  <span class="card-kicker">PROTEIN STATES</span>
+                  <strong>100 states</strong>
+                  <small>45 pocket records</small>
+                </div>
+                <div class="floating-card card-c">
+                  <span class="status-dot"></span>
+                  <span>PEPTIDES</span>
+                  <strong>13 → 3</strong>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="route">
             <a href="#targets">
@@ -107,13 +163,6 @@
               <span>Plan the first tests</span>
               <small>3 of 13 peptides selected</small>
               <i aria-hidden="true">↓</i>
-            </a>
-          </div>
-          <div class="branch">
-            Studying how cells respond to perturbations?
-            <a class="more" href="#virtual-cell">
-              See virtual cell research
-              <span aria-hidden="true">↓</span>
             </a>
           </div>
         </div>
@@ -189,6 +238,31 @@
               <figcaption>688 samples · Mixed batches and cancer types</figcaption>
             </figure>
           </article>
+          <article class="story restored" id="hubs">
+            <div class="narrative">
+              <div class="label">Multi-omics / PDAC</div>
+              <h2>What do five associated molecules suggest?</h2>
+              <p>
+                We identified five associated molecules in a pancreatic cancer study. Their biological
+                contexts include antigen presentation, inflammation, cell composition and vascular signals.
+                The report also quantifies three associations with DNA methylation.
+              </p>
+              <a class="more" href="case-pdac.html#map">
+                View the five associations
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <figure class="result-image">
+              <a href="../assets/cases/hero-lattice.svg" target="_blank" rel="noopener">
+                <img
+                  alt="Illustration of associated signals across omics layers"
+                  src="../assets/cases/hero-lattice.svg"
+                />
+                <span>Full figure ↗</span>
+              </a>
+              <figcaption>Illustration of associated signals across omics layers</figcaption>
+            </figure>
+          </article>
           <span class="anchor" id="project-2"></span>
           <article class="module story" id="pockets">
             <div class="narrative">
@@ -224,19 +298,54 @@
                 </div>
               </dl>
             </div>
-            <figure class="result-image">
-              <a href="../assets/cases/conformation-states-morph.png" target="_blank" rel="noopener">
-                <img
-                  src="../assets/cases/conformation-states-morph.png"
-                  width="782"
-                  height="698"
-                  alt="Main protein conformation with atoms colored by element"
-                />
-                <span>Full figure ↗</span>
+            <figure class="motion">
+              <video
+                preload="metadata"
+                playsinline
+                loop
+                muted
+                controls
+                poster="../assets/cases/conformation-states-morph.png"
+                aria-label="Comparison of two protein conformations"
+              >
+                <source src="../assets/cases/conformations.mp4" type="video/mp4" />
+                <source src="../assets/cases/conformations.webm" type="video/webm" />
+              </video>
+              <figcaption>PXXD11 · Visual interpolation between two representative states</figcaption>
+              <a class="more" href="../assets/cases/conformation-states-morph.png">
+                View the original structure
+                <span aria-hidden="true">→</span>
               </a>
-              <figcaption>Project structure · Main conformation of PXXD11, a masked identifier</figcaption>
             </figure>
           </article>
+          <section id="hidden-pockets" class="collection">
+            <div class="label">Structural comparison</div>
+            <h2>Pockets that open in specific states</h2>
+            <p>
+              In a hidden-pocket comparison, opening rates were 0–6% for random states and 100% for the
+              representative coordinated states examined. Bottleneck sizes differed between the two pocket
+              types.
+            </p>
+            <div class="facts">
+              <div>
+                <b>0–6%</b>
+                <span>Random states</span>
+              </div>
+              <div>
+                <b>100%</b>
+                <span>Coordinated states</span>
+              </div>
+              <div>
+                <b>1.71 Å</b>
+                <span>Open pocket</span>
+              </div>
+              <div>
+                <b>0.83 Å</b>
+                <span>Hidden pocket</span>
+              </div>
+            </div>
+          </section>
+          <span class="anchor" id="compounds"></span>
           <article class="module story" id="molecules">
             <div class="narrative">
               <div class="label">03 / Design</div>
@@ -257,7 +366,7 @@
                 <b>Output</b>
                 Candidate list, predicted complexes and property assessments
               </div>
-              <details>
+              <details open>
                 <summary>Small molecules · 25 ranked compounds</summary>
                 <p>
                   For a pancreatic cancer target, we ranked 25 small molecules, completed several rounds of
@@ -284,9 +393,63 @@
                 <button aria-pressed="true">Full complex</button>
                 <button aria-pressed="false">Binding interface</button>
               </div>
+              <div class="structure-score">ipTM 0.919 · pLDDT 0.916 · Cα RMSD 0.110 Å</div>
             </figure>
           </article>
-          <span class="anchor" id="demo"></span>
+          <article class="story restored" id="chirality">
+            <div class="narrative">
+              <div class="label">3IWY / L &amp; D peptides</div>
+              <h2>Mirror peptide clashes fell from 22 to zero</h2>
+              <p>
+                The 3IWY study compared L- and D-peptide geometry. Severe clashes fell from 22 to zero. The
+                round-trip structural deviation was 0.0 Å.
+              </p>
+              <div class="facts">
+                <div>
+                  <b>22 → 0</b>
+                  <span>Severe clashes</span>
+                </div>
+                <div>
+                  <b>0.0 Å</b>
+                  <span>RMSD</span>
+                </div>
+                <div>
+                  <b>0.047</b>
+                  <span>Chirality leakage · nat/residue</span>
+                </div>
+              </div>
+            </div>
+            <figure class="result-image">
+              <a href="../assets/cases/mirror-pair.svg" target="_blank" rel="noopener">
+                <img alt="Illustration of L- and D-peptide geometry" src="../assets/cases/mirror-pair.svg" />
+                <span>Full figure ↗</span>
+              </a>
+              <figcaption>Illustration of L- and D-peptide geometry</figcaption>
+            </figure>
+          </article>
+          <section id="binding" class="collection">
+            <div class="label">PXXD11 / Molecular assessment</div>
+            <h2>227 binding assessments and a property report</h2>
+            <p>
+              The PXXD11 project examined protein states, pockets, candidate molecules and predicted ADMET
+              properties. The binding score and drug-likeness value below describe a single computational
+              candidate.
+            </p>
+            <div class="facts">
+              <div>
+                <b>227</b>
+                <span>Binding assessments</span>
+              </div>
+              <div>
+                <b>−7.250</b>
+                <span>Predicted score · kcal/mol</span>
+              </div>
+              <div>
+                <b>0.799</b>
+                <span>Drug-likeness · QED</span>
+              </div>
+            </div>
+          </section>
           <span class="anchor" id="project-3"></span>
           <article class="module story" id="testing">
             <div class="narrative">
@@ -364,6 +527,123 @@
               </div>
             </figure>
           </article>
+          <section id="demo" class="collection">
+            <div class="label">Public PDB / 4 cases</div>
+            <h2>Four public structure case studies</h2>
+            <p>
+              Across four separate peptide studies, candidates for 1YCR and 3LNZ were recommended for binding
+              tests. The other two studies identified structural questions to resolve.
+            </p>
+            <div class="reports">
+              <div class="pick">
+                <a href="#report-1YCR" aria-controls="report-1YCR">1YCR</a>
+                <a href="#report-3LNZ" aria-controls="report-3LNZ">3LNZ</a>
+                <a href="#report-8ZYP" aria-controls="report-8ZYP">8ZYP</a>
+                <a href="#report-1TTV" aria-controls="report-1TTV">1TTV</a>
+              </div>
+              <article id="report-1YCR">
+                <h3>1YCR · Prioritize binding tests</h3>
+                <p>
+                  The predicted 13-residue peptide retained the key contact positions in the reference
+                  interface.
+                </p>
+                <div class="facts">
+                  <div>
+                    <b>13</b>
+                    <span>Residues</span>
+                  </div>
+                  <div>
+                    <b>0.944</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.898</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>1.000</b>
+                    <span>Hotspot retention</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-3LNZ">
+                <h3>3LNZ · Recommend binding tests</h3>
+                <p>The 12-residue peptide matched the key positions on the reference interface.</p>
+                <div class="facts">
+                  <div>
+                    <b>12</b>
+                    <span>Residues</span>
+                  </div>
+                  <div>
+                    <b>0.925</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.928</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>1.000</b>
+                    <span>Hotspot retention</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-8ZYP">
+                <h3>8ZYP · Review local structure</h3>
+                <p>
+                  The predicted complex for this 10-residue candidate scored 0.460 for local confidence. Local
+                  structure is the focus of further review.
+                </p>
+                <div class="facts">
+                  <div>
+                    <b>10</b>
+                    <span>Residues</span>
+                  </div>
+                  <div>
+                    <b>0.767</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.460</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>310</b>
+                    <span>Contacts</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-1TTV">
+                <h3>1TTV · Review the binding interface</h3>
+                <p>
+                  The 10-residue candidate scored 0.313 for interface confidence. The binding interface is the
+                  focus of further review.
+                </p>
+                <div class="facts">
+                  <div>
+                    <b>10</b>
+                    <span>Residues</span>
+                  </div>
+                  <div>
+                    <b>0.313</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.805</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>128</b>
+                    <span>Contacts</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <p>
+              ipTM measures predicted interface confidence and pLDDT is the normalized local confidence score.
+              The 13-candidate project above is a separate study.
+            </p>
+          </section>
           <article class="module story" id="virtual-cell">
             <div class="narrative">
               <div class="label">Research / Virtual cells</div>
@@ -500,6 +780,89 @@
             </figure>
           </article>
         </div>
+      </section>
+      <section class="wrap">
+        <section id="workbench" class="collection">
+          <div class="label">Virtual Cell Workbench</div>
+          <h2>Virtual Cell Workbench · Six outcomes</h2>
+          <p>Choose a study to see its figures, study population and results.</p>
+          <div class="tiles">
+            <a href="virtual-cell.html#generator">
+              <img src="../assets/cases/response-en.svg" alt="" />
+              <div>
+                <small>01</small>
+                <h3>Single-cell response distributions</h3>
+                <p>THP-1 · 90 reference sets</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#completion">
+              <img src="../assets/cases/probability-en.svg" alt="" />
+              <div>
+                <small>02</small>
+                <h3>Response probabilities</h3>
+                <p>89.92% coverage of 90% intervals</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#mechanism">
+              <img src="../assets/cases/enhancers-en.svg" alt="" />
+              <div>
+                <small>03</small>
+                <h3>Enhancer perturbations</h3>
+                <p>232,570 cells · 96% agreement</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#governance">
+              <img src="../assets/cases/review-en.svg" alt="" />
+              <div>
+                <small>04</small>
+                <h3>Reliability assessment</h3>
+                <p>Study context and follow-up</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#distribution-generation">
+              <img src="../assets/cases/population-en.svg" alt="" />
+              <div>
+                <small>05</small>
+                <h3>Virtual cell populations</h3>
+                <p>K562 · 26.42% lower marginal error</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#quality-retrieval">
+              <img src="../assets/cases/reference-en.svg" alt="" />
+              <div>
+                <small>06</small>
+                <h3>Real-cell references</h3>
+                <p>K562 · Days 7 and 13</p>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section id="domains" class="collection">
+          <div class="label">Applications</div>
+          <h2>Research applications</h2>
+          <p>
+            Our work spans candidate selection in molecular research and assessment of materials and
+            equipment.
+          </p>
+          <div class="minis">
+            <article>
+              <h3>Life sciences</h3>
+              <p>Multi-omics, target discovery, virtual cells, structural assessment and molecular design.</p>
+            </article>
+            <article>
+              <h3>Materials and chemistry</h3>
+              <p>Materials candidates, predicted properties, manufacturability and testing priorities.</p>
+            </article>
+            <article>
+              <h3>Industry and energy</h3>
+              <p>Equipment state prediction, drift alerts, fault analysis and verification plans.</p>
+            </article>
+          </div>
+          <a class="more" href="capabilities.html">
+            Explore molecular engineering and studies
+            <span aria-hidden="true">→</span>
+          </a>
+        </section>
       </section>
       <span class="anchor" id="deliverables"></span>
       <div class="wrap">

@@ -83,6 +83,68 @@
         </div>
       </section>
       <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#generator">
+            Single-cell response distributions
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#completion">
+            Response probabilities
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#mechanism">
+            Enhancer perturbations
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#governance">
+            Reliability assessment
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#distribution-generation">
+            Virtual cell populations
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#quality-retrieval">
+            Real-cell references
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <span id="distribution-reference"></span>
+        <article class="story restored" id="generator">
+          <div class="narrative">
+            <div class="label">01 / THP-1</div>
+            <h2>Single-cell response distributions</h2>
+            <p>
+              In a THP-1 study with reference data for the same target, we generated single-cell count
+              distributions for a defined gene panel to compare individual responses. Smaller distribution
+              distances indicate closer agreement with observed cells.
+            </p>
+            <div class="facts">
+              <div>
+                <b>90</b>
+                <span>Within-experiment references</span>
+              </div>
+              <div>
+                <b>72</b>
+                <span>Cross-batch references</span>
+              </div>
+              <div>
+                <b>0.256 / 0.279</b>
+                <span>Wasserstein · prediction / reference</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/response-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Research illustration · Single-cell response distributions"
+                src="../assets/cases/response-en.svg"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Single-cell response distributions</figcaption>
+          </figure>
+        </article>
         <article class="story" id="thp-1">
           <div class="narrative">
             <div class="label">THP-1</div>
@@ -124,6 +186,116 @@
               <div class="track"><i style="width: 64.5%; background: var(--mint)"></i></div>
             </div>
             <figcaption>A smaller energy distance means closer agreement.</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="completion">
+          <div class="narrative">
+            <div class="label">02 / THP-1</div>
+            <h2>Response probabilities</h2>
+            <p>
+              For targets held out of the study data, we estimated the probability of different responses and
+              reported prediction intervals to guide review. Across eight response programs, the lower-risk
+              75% of conditions had 52.96% lower error risk than the full set.
+            </p>
+            <div class="facts">
+              <div>
+                <b>31.83%</b>
+                <span>CRPS improvement vs. global baseline</span>
+              </div>
+              <div>
+                <b>89.92%</b>
+                <span>Coverage of 90% intervals</span>
+              </div>
+              <div>
+                <b>0.444</b>
+                <span>Mean Pearson correlation</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/probability-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Research illustration · Response probabilities"
+                src="../assets/cases/probability-en.svg"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Response probabilities</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="mechanism">
+          <div class="narrative">
+            <div class="label">03 / TAP-seq</div>
+            <h2>Enhancer perturbations</h2>
+            <p>
+              Across two independent screens totaling 232,570 cells, we compared changes in gene expression
+              after enhancer perturbation. The direction matched the original study for 96% of the published
+              effects assessed. Among assessed enhancer associations, 61.7% of known targets were the closest
+              candidate and 88.9% were among the five closest.
+            </p>
+            <div class="facts">
+              <div>
+                <b>232,570</b>
+                <span>Cells</span>
+              </div>
+              <div>
+                <b>96%</b>
+                <span>Direction agreement</span>
+              </div>
+              <div>
+                <b>0.727</b>
+                <span>Rank correlation</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/enhancers-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Research illustration · Enhancer perturbations"
+                src="../assets/cases/enhancers-en.svg"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Enhancer perturbations</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="governance">
+          <div class="narrative">
+            <div class="label">04 / Research assessment</div>
+            <h2>Reliability assessment</h2>
+            <p>
+              We summarize what the evidence supports for each research task and flag conditions where
+              additional observations would be useful. The report describes the cell system, supporting
+              observations and priorities for further review.
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/review-en.svg" target="_blank" rel="noopener">
+              <img alt="Research illustration · Reliability assessment" src="../assets/cases/review-en.svg" />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Reliability assessment</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="distribution-generation">
+          <div class="narrative">
+            <div class="label">05 / K562</div>
+            <h2>Virtual cell populations</h2>
+            <p>
+              We generated virtual K562 cell populations for a defined gene panel and compared expression
+              distributions, variation and gene correlations with measurements. The chart below shows all four
+              measures on independent day 13 data.
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/population-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Research illustration · Virtual cell populations"
+                src="../assets/cases/population-en.svg"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Virtual cell populations</figcaption>
           </figure>
         </article>
         <article class="story" id="k562">
@@ -169,76 +341,23 @@
             <figcaption>K562 · Fixed gene panel · Independent day 13 data</figcaption>
           </figure>
         </article>
-        <span class="anchor" id="distribution-reference"></span>
-        <div class="rows">
-          <article id="generator">
-            <div class="num">01</div>
-            <h2>Simulating single-cell responses</h2>
-            <div>
-              <p>
-                In a THP-1 study with reference data for the same target, we generated single-cell count
-                distributions for a defined gene panel to compare individual responses.
-              </p>
-              <small>THP-1 · 90 held-out references</small>
-            </div>
-          </article>
-          <article id="completion">
-            <div class="num">02</div>
-            <h2>Estimating response probabilities</h2>
-            <div>
-              <p>
-                For targets held out of the study data, we estimated the probability of different responses
-                and reported prediction intervals to guide review.
-              </p>
-              <small>THP-1 · 8 response programs</small>
-            </div>
-          </article>
-          <article id="mechanism">
-            <div class="num">03</div>
-            <h2>Checking gene expression changes</h2>
-            <div>
-              <p>
-                Across two independent screens totaling 232,570 cells, we compared changes in gene expression
-                after enhancer perturbation. The direction matched the original study for 96% of the published
-                effects assessed.
-              </p>
-              <small>Enhancer study · Two independent screens</small>
-            </div>
-          </article>
-          <article id="governance">
-            <div class="num">04</div>
-            <h2>Assessing prediction reliability</h2>
-            <div>
-              <p>
-                We summarize what the evidence supports for each research task and flag conditions where
-                additional observations would be useful.
-              </p>
-              <small>Research assessment · Use cases and review priorities</small>
-            </div>
-          </article>
-          <article id="distribution-generation">
-            <div class="num">05</div>
-            <h2>Modeling cell populations</h2>
-            <div>
-              <p>
-                We generated virtual K562 cell populations for a defined gene panel and compared expression
-                distributions, variation and gene correlations with measurements.
-              </p>
-              <small>K562 · Independent day 13 assessment</small>
-            </div>
-          </article>
-          <article id="quality-retrieval">
-            <div class="num">06</div>
-            <h2>Selecting reference cells</h2>
-            <div>
-              <p>
-                We selected observed K562 cells of comparable sequencing quality to help researchers compare
-                simulated and observed expression distributions.
-              </p>
-              <small>K562 · Day 7 and day 13 data</small>
-            </div>
-          </article>
-        </div>
+        <article class="story restored" id="quality-retrieval">
+          <div class="narrative">
+            <div class="label">06 / K562</div>
+            <h2>Real-cell references</h2>
+            <p>Observed reference cells supported comparisons on days 7 and 13 in K562.</p>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/reference-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Research illustration · Real-cell references"
+                src="../assets/cases/reference-en.svg"
+              />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>Research illustration · Real-cell references</figcaption>
+          </figure>
+        </article>
         <div class="next">
           <a class="more" href="virtual-cell-transfer.html">
             Responses across conditions

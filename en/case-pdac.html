@@ -121,6 +121,86 @@
             <figcaption>688 samples · Mixed batches and cancer types</figcaption>
           </figure>
         </article>
+        <section id="panels" class="collection">
+          <div class="label">PDAC / 688</div>
+          <h2>Results for both marker panels</h2>
+          <p>
+            Both panels used the same mixed validation set across batches and cancer types. False positives
+            fell by 60%.
+          </p>
+          <div class="scroller" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Panel</th>
+                  <th scope="col">AUC</th>
+                  <th scope="col">Accuracy</th>
+                  <th scope="col">Sensitivity</th>
+                  <th scope="col">Specificity</th>
+                  <th scope="col">False positives</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">12 CpG</th>
+                  <td>0.9876</td>
+                  <td>96.22%</td>
+                  <td>92.94%</td>
+                  <td>96.68%</td>
+                  <td>20</td>
+                </tr>
+                <tr>
+                  <th scope="row">25 CpG</th>
+                  <td>0.9898</td>
+                  <td>98.11%</td>
+                  <td>94.12%</td>
+                  <td>98.67%</td>
+                  <td>8</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section id="map" class="collection">
+          <div class="label">PDAC / Multi-omics</div>
+          <h2>Five disease-associated signals</h2>
+          <p>
+            Each row shows a masked identifier, biological context and the expression–methylation correlation
+            where reported.
+          </p>
+          <div class="hubmap">
+            <div>
+              <b>SFXXA2</b>
+              <i></i>
+              <span>Surfactant-associated signal</span>
+              <strong>—</strong>
+            </div>
+            <div>
+              <b>BXXM</b>
+              <i></i>
+              <span>Antigen presentation</span>
+              <strong>0.679</strong>
+            </div>
+            <div>
+              <b>CXXT1</b>
+              <i></i>
+              <span>Inflammation and macrophages</span>
+              <strong>−0.560</strong>
+            </div>
+            <div>
+              <b>IXXG3</b>
+              <i></i>
+              <span>B cells and plasma cells</span>
+              <strong>0.705</strong>
+            </div>
+            <div>
+              <b>FXXA3</b>
+              <i></i>
+              <span>Vascular and stromal context</span>
+              <strong>—</strong>
+            </div>
+          </div>
+        </section>
         <article class="story" id="survival">
           <div class="narrative">
             <div class="label">TCGA-PAAD</div>
@@ -146,6 +226,46 @@
             </figcaption>
           </figure>
         </article>
+        <article class="story restored" id="stages">
+          <div class="narrative">
+            <div class="label">TCGA-PAAD / I–IV</div>
+            <h2>Expression across tumor stages</h2>
+            <p>
+              Expression of PXXD1 overlapped substantially across the four stages. Its association with
+              survival makes it a candidate for follow-up.
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/pdac-stage-readout.png" target="_blank" rel="noopener">
+              <img alt="PXXD1 expression in stages I–IV" src="../assets/cases/pdac-stage-readout.png" />
+              <span>Full figure ↗</span>
+            </a>
+            <figcaption>PXXD1 expression in stages I–IV</figcaption>
+          </figure>
+        </article>
+        <section id="cohorts" class="collection">
+          <div class="label">PDAC / RNA</div>
+          <h2>Detecting cohort effects</h2>
+          <p>
+            In the companion RNA study, sample source separated the groups. AUC ranged from 0 to 0.313 across
+            held-out cohorts, highlighting a cohort effect. These RNA results are separate from the
+            methylation panel above.
+          </p>
+          <div class="facts">
+            <div>
+              <b>1.000</b>
+              <span>Source-only AUC</span>
+            </div>
+            <div>
+              <b>0–0.313</b>
+              <span>Held-out cohort AUC</span>
+            </div>
+            <div>
+              <b>0.563</b>
+              <span>TXXY15 AUC</span>
+            </div>
+          </div>
+        </section>
         <div class="rows">
           <article id="target">
             <div class="num">01</div>

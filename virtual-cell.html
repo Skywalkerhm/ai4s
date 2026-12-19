@@ -80,6 +80,65 @@
         </div>
       </section>
       <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#generator">
+            单细胞响应分布
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#completion">
+            新靶点的响应概率
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#mechanism">
+            增强子扰动效应复核
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#governance">
+            研究结果可靠性评估
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#distribution-generation">
+            虚拟细胞群体差异
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#quality-retrieval">
+            真实细胞参照
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <span id="distribution-reference"></span>
+        <article class="story restored" id="generator">
+          <div class="narrative">
+            <div class="label">01 / THP-1</div>
+            <h2>单细胞响应分布</h2>
+            <p>
+              在已有同一靶点参考数据的 THP-1
+              研究中，我们生成了指定基因面板上的单细胞计数分布，用于比较不同细胞的反应。
+              比较预测与实测数据时，分布距离越小，二者越接近。
+            </p>
+            <div class="facts">
+              <div>
+                <b>90</b>
+                <span>同实验参考</span>
+              </div>
+              <div>
+                <b>72</b>
+                <span>跨批次参考</span>
+              </div>
+              <div>
+                <b>0.256 / 0.279</b>
+                <span>Wasserstein 距离 · 预测与对照</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/response-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 单细胞响应分布" src="assets/cases/response-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 单细胞响应分布</figcaption>
+          </figure>
+        </article>
         <article class="story" id="thp-1">
           <div class="narrative">
             <div class="label">THP-1</div>
@@ -120,6 +179,104 @@
               <div class="track"><i style="width: 64.5%; background: var(--mint)"></i></div>
             </div>
             <figcaption>Energy 距离越小，分布越接近。</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="completion">
+          <div class="narrative">
+            <div class="label">02 / THP-1</div>
+            <h2>新靶点的响应概率</h2>
+            <p>
+              针对研究中留出的靶点，我们估计细胞出现不同响应的概率，并给出预测区间，帮助研究人员选择优先复核的结果。
+              预测涵盖 8 类响应。在风险较低的 75% 条件中，实际错误风险相对全部条件降低了 52.96%。
+            </p>
+            <div class="facts">
+              <div>
+                <b>31.83%</b>
+                <span>CRPS 相对全局基线改善</span>
+              </div>
+              <div>
+                <b>89.92%</b>
+                <span>90% 预测区间实际覆盖率</span>
+              </div>
+              <div>
+                <b>0.444</b>
+                <span>平均相关系数</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/probability-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 新靶点的响应概率" src="assets/cases/probability-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 新靶点的响应概率</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="mechanism">
+          <div class="narrative">
+            <div class="label">03 / TAP-seq</div>
+            <h2>增强子扰动效应复核</h2>
+            <p>
+              在两项独立筛选的 232,570
+              个细胞中，我们核对了增强子扰动后基因表达变化的方向。所评估的已发表效应中，96%
+              的变化方向与原研究一致。 在所评估的增强子关联中，61.7% 的已知靶点为最近候选，88.9% 位于前五名。
+            </p>
+            <div class="facts">
+              <div>
+                <b>232,570</b>
+                <span>细胞数</span>
+              </div>
+              <div>
+                <b>96%</b>
+                <span>已发表效应方向复现</span>
+              </div>
+              <div>
+                <b>0.727</b>
+                <span>效应大小秩相关</span>
+              </div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/enhancers-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 增强子扰动效应复核" src="assets/cases/enhancers-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 增强子扰动效应复核</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="governance">
+          <div class="narrative">
+            <div class="label">04 / Research assessment</div>
+            <h2>研究结果可靠性评估</h2>
+            <p>
+              我们按研究任务说明已有数据支持哪些判断，标出需要补充观测的条件，帮助团队确定验证优先级。
+              研究报告标明结论对应的细胞体系、已有观测和优先复核的场景。
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/review-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 研究结果可靠性评估" src="assets/cases/review-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 研究结果可靠性评估</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="distribution-generation">
+          <div class="narrative">
+            <div class="label">05 / K562</div>
+            <h2>虚拟细胞群体差异</h2>
+            <p>
+              我们在指定基因面板上生成 K562
+              虚拟细胞群体，对照实测数据比较基因表达的分布、变异程度和基因间相关性。 第 13
+              天独立数据的四项结果见下方对比图。
+            </p>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/population-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 虚拟细胞群体差异" src="assets/cases/population-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 虚拟细胞群体差异</figcaption>
           </figure>
         </article>
         <article class="story" id="k562">
@@ -164,69 +321,20 @@
             <figcaption>K562 固定基因面板 · 第 13 天独立数据</figcaption>
           </figure>
         </article>
-        <span class="anchor" id="distribution-reference"></span>
-        <div class="rows">
-          <article id="generator">
-            <div class="num">01</div>
-            <h2>模拟单细胞响应</h2>
-            <div>
-              <p>
-                在已有同一靶点参考数据的 THP-1
-                研究中，我们生成了指定基因面板上的单细胞计数分布，用于比较不同细胞的反应。
-              </p>
-              <small>THP-1 · 90 组留出参考数据</small>
-            </div>
-          </article>
-          <article id="completion">
-            <div class="num">02</div>
-            <h2>估计新靶点的响应概率</h2>
-            <div>
-              <p>
-                针对研究中留出的靶点，我们估计细胞出现不同响应的概率，并给出预测区间，帮助研究人员选择优先复核的结果。
-              </p>
-              <small>THP-1 · 8 类细胞响应</small>
-            </div>
-          </article>
-          <article id="mechanism">
-            <div class="num">03</div>
-            <h2>复核基因表达变化</h2>
-            <div>
-              <p>
-                在两项独立筛选的 232,570
-                个细胞中，我们核对了增强子扰动后基因表达变化的方向。所评估的已发表效应中，96%
-                的变化方向与原研究一致。
-              </p>
-              <small>增强子研究 · 两项独立筛选</small>
-            </div>
-          </article>
-          <article id="governance">
-            <div class="num">04</div>
-            <h2>评估预测的适用场景</h2>
-            <div>
-              <p>我们按研究任务说明已有数据支持哪些判断，标出需要补充观测的条件，帮助团队确定验证优先级。</p>
-              <small>研究评估 · 适用场景与复核建议</small>
-            </div>
-          </article>
-          <article id="distribution-generation">
-            <div class="num">05</div>
-            <h2>模拟细胞群体差异</h2>
-            <div>
-              <p>
-                我们在指定基因面板上生成 K562
-                虚拟细胞群体，对照实测数据比较基因表达的分布、变异程度和基因间相关性。
-              </p>
-              <small>K562 · 第 13 天独立数据复核</small>
-            </div>
-          </article>
-          <article id="quality-retrieval">
-            <div class="num">06</div>
-            <h2>选择真实细胞作参照</h2>
-            <div>
-              <p>我们为 K562 研究选取测序质量相近的真实细胞，帮助团队比较虚拟细胞与真实细胞的表达分布。</p>
-              <small>K562 · 第 7 天和第 13 天数据</small>
-            </div>
-          </article>
-        </div>
+        <article class="story restored" id="quality-retrieval">
+          <div class="narrative">
+            <div class="label">06 / K562</div>
+            <h2>真实细胞参照</h2>
+            <p>在第 7 天和第 13 天的 K562 研究中，真实参照为评估群体差异提供了比较依据。</p>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/reference-zh.svg" target="_blank" rel="noopener">
+              <img alt="研究示意图 · 真实细胞参照" src="assets/cases/reference-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 真实细胞参照</figcaption>
+          </figure>
+        </article>
         <div class="next">
           <a class="more" href="virtual-cell-transfer.html">
             跨环境响应研究

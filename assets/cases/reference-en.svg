@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Reference cells for comparison</title>
+  <desc id="desc">Study samples, measured cells and reference data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <radialGradient id="cyanBlob"><stop stop-color="#6ddbf5" stop-opacity=".24"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="limeBlob"><stop stop-color="#c7f36b" stop-opacity=".23"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="realCell"><circle r="24" fill="#102d3b" stroke="#6ddbf5" stroke-width="2"/><circle r="8" fill="#6ddbf5" fill-opacity=".7"/><circle cx="-10" cy="-9" r="2.5" fill="#c7f36b"/><circle cx="10" cy="-8" r="2" fill="#ffb86b"/><circle cx="11" cy="9" r="2.5" fill="#6ddbf5"/><circle cx="-9" cy="10" r="2" fill="#c7f36b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="12.46" letter-spacing="2">K562 · REAL-CELL REFERENCE</text>
+  <text x="42" y="84" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23.14" font-weight="600">Reference cells for comparison</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12.46">Study samples, measured cells and reference data.</text>
+  <line x1="42" y1="126" x2="1158" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(52 154)">
+    <text x="0" y="0" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">STUDY GROUP</text>
+    <rect x="0" y="24" width="290" height="212" rx="18" fill="#0b1c26" stroke="#25404d"/>
+    <g transform="translate(68 90)"><circle r="34" fill="url(#cyanBlob)" stroke="#6ddbf5" stroke-width="2"/><circle r="11" fill="#6ddbf5" fill-opacity=".68"/><circle cx="-14" cy="-13" r="3" fill="#c7f36b"/><circle cx="14" cy="-12" r="2.5" fill="#ffb86b"/><circle cx="15" cy="13" r="3" fill="#6ddbf5"/></g>
+    <text x="130" y="70" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15" font-weight="600">Study sample</text>
+    <text x="130" y="91" fill="#758b94" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">K562 cells</text>
+    <g transform="translate(148 108)" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+      <text x="0" y="0" fill="#9db0b4" font-size="12">Expression</text><rect x="74" y="-10" width="54" height="8" rx="4" fill="#163341"/><rect x="74" y="-10" width="43" height="8" rx="4" fill="#6ddbf5"/>
+      <text x="0" y="24" fill="#9db0b4" font-size="12">Variation</text><rect x="74" y="14" width="54" height="8" rx="4" fill="#163341"/><rect x="74" y="14" width="38" height="8" rx="4" fill="#6ddbf5"/>
+      <text x="0" y="48" fill="#9db0b4" font-size="12">Quality</text><rect x="74" y="38" width="54" height="8" rx="4" fill="#163341"/><rect x="74" y="38" width="25" height="8" rx="4" fill="#ffb86b"/>
+      <text x="0" y="72" fill="#9db0b4" font-size="12">Cell states</text><rect x="74" y="62" width="54" height="8" rx="4" fill="#163341"/><rect x="74" y="62" width="31" height="8" rx="4" fill="#c7f36b"/>
+    </g>
+    <text x="0" y="263" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13.35">Sample characteristics</text>
+    <text x="0" y="284" fill="#718891" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11.57">Technical variation</text>
+  </g>
+
+  <g transform="translate(360 242)">
+    <line x1="0" y1="0" x2="54" y2="0" stroke="#6ddbf5" stroke-width="4" stroke-linecap="round"/><path d="M44 -10L58 0L44 10" fill="none" stroke="#6ddbf5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="28" fill="#8499a2" font-family="JetBrains Mono,Consolas,monospace" font-size="11">K562</text>
+  </g>
+
+  <g transform="translate(458 154)">
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12.46" letter-spacing="1.4">OBSERVED POPULATION</text>
+    <rect x="0" y="24" width="356" height="212" rx="18" fill="#0b1c26" stroke="#25404d"/>
+    <g fill="#142a35"><circle cx="54" cy="76" r="38"/><circle cx="134" cy="62" r="38"/><circle cx="218" cy="76" r="38"/><circle cx="296" cy="70" r="38"/><circle cx="86" cy="145" r="38"/><circle cx="174" cy="138" r="38"/><circle cx="258" cy="148" r="38"/></g>
+    <g opacity=".52"><g transform="translate(54 76) scale(.7)"><use href="#realCell"/></g><g transform="translate(134 62) scale(.62)"><use href="#realCell"/></g><g transform="translate(218 76) scale(.74)"><use href="#realCell"/></g><g transform="translate(296 70) scale(.6)"><use href="#realCell"/></g><g transform="translate(86 145) scale(.66)"><use href="#realCell"/></g><g transform="translate(258 148) scale(.68)"><use href="#realCell"/></g></g>
+    <g filter="url(#glow)"><circle cx="174" cy="138" r="47" fill="none" stroke="#c7f36b" stroke-width="3" stroke-dasharray="6 5"/></g>
+    <g transform="translate(174 138)"><use href="#realCell"/></g>
+    <text x="16" y="210" fill="#9db0b4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11.57">Measured cells</text>
+    <text x="0" y="263" fill="#e4f5c7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13.35">Observed cell variation</text>
+    <text x="0" y="284" fill="#718891" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11.57">Study illustration</text>
+  </g>
+
+  <g transform="translate(842 242)">
+    <line x1="0" y1="0" x2="44" y2="0" stroke="#c7f36b" stroke-width="4" stroke-linecap="round"/><path d="M34 -10L48 0L34 10" fill="none" stroke="#c7f36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(910 154)">
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">REFERENCE</text>
+    <rect x="0" y="24" width="248" height="212" rx="18" fill="#10251d" stroke="#3b654d"/>
+    <ellipse cx="124" cy="112" rx="78" ry="61" fill="url(#limeBlob)"/>
+    <g transform="translate(124 112) scale(1.6)"><use href="#realCell"/></g>
+    <rect x="64" y="188" width="120" height="30" rx="15" fill="#c7f36b"/>
+    <text x="124" y="208" text-anchor="middle" fill="#0a1a12" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" font-weight="700">Real cells</text>
+    <text x="0" y="263" fill="#e4f5c7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13.35">Observed counts</text>
+    <text x="0" y="284" fill="#718891" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="11.57">Reference data</text>
+  </g>
+
+  <rect x="42" y="432" width="1116" height="58" rx="14" fill="#071018" fill-opacity=".76" stroke="#cfe7e4" stroke-opacity=".12"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <text x="64" y="456" fill="#c7f36b" font-size="13" font-weight="600">RESEARCH USE</text><text x="64" y="475" fill="#9db0b4" font-size="11.57">Comparison of real and virtual cells</text>
+    <text x="732" y="456" fill="#ffb86b" font-size="13" font-weight="600">STUDY DATA</text><text x="732" y="475" fill="#9db0b4" font-size="11.57">K562 · Days 7 and 13</text>
+  </g>
+</svg>

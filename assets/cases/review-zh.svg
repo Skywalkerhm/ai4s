@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">虚拟细胞研究结果可以支持哪些判断？</title>
+  <desc id="desc">每项研究说明适用场景、主要结果和后续复核建议。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">RESEARCH ASSESSMENT</text>
+  <text x="42" y="85" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" font-weight="600">虚拟细胞研究结果可以支持哪些判断？</text>
+  <text x="42" y="111" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">每项研究说明适用场景、主要结果和后续复核建议。</text>
+  <line x1="42" y1="127" x2="1158" y2="127" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(52 168)">
+    <text x="0" y="0" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">RESEARCH CONTEXT</text>
+    <rect x="0" y="28" width="226" height="174" rx="18" fill="#0b1c26" stroke="#25404d"/>
+    <rect x="26" y="58" width="174" height="34" rx="9" fill="#102b38" stroke="#285270"/>
+    <text x="42" y="80" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">研究场景</text>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" fill="#91a5ad">
+      <circle cx="38" cy="121" r="4" fill="#6ddbf5"/><text x="52" y="126">细胞类型与状态</text>
+      <circle cx="38" cy="148" r="4" fill="#6ddbf5"/><text x="52" y="153">表达数据范围</text>
+      <circle cx="38" cy="175" r="4" fill="#6ddbf5"/><text x="52" y="180">研究目标</text>
+    </g>
+    <text x="0" y="240" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">观测样本概况</text>
+  </g>
+
+  <g transform="translate(310 255)">
+    <line x1="0" y1="0" x2="52" y2="0" stroke="#6ddbf5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M42 -10L58 0L42 10" fill="none" stroke="#c7f36b" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(398 168)">
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">STUDY RESULTS</text>
+    <rect x="0" y="28" width="310" height="174" rx="18" fill="#0b1c26" stroke="#25404d"/>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">
+      <circle cx="42" cy="68" r="14" fill="#16382a" stroke="#c7f36b"/><path d="M35 68l5 5 10-12" fill="none" stroke="#c7f36b" stroke-width="2.5"/><text x="68" y="73" fill="#dce9e7">与实测的差异</text>
+      <circle cx="42" cy="112" r="14" fill="#16382a" stroke="#c7f36b"/><path d="M35 112l5 5 10-12" fill="none" stroke="#c7f36b" stroke-width="2.5"/><text x="68" y="117" fill="#dce9e7">跨条件一致性</text>
+      <circle cx="42" cy="156" r="14" fill="#3a2d18" stroke="#ffb86b"/><path d="M42 148v10M42 164v2" stroke="#ffb86b" stroke-width="2.5"/><text x="68" y="161" fill="#ffcf9c">结果的不确定性</text>
+    </g>
+    <text x="0" y="240" fill="#e4f5c7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">六项研究成果</text>
+  </g>
+
+  <g transform="translate(726 253)">
+    <line x1="0" y1="-43" x2="46" y2="-43" stroke="#c7f36b" stroke-width="3"/>
+    <path d="M38 -51L48 -43L38 -35" fill="none" stroke="#c7f36b" stroke-width="3"/>
+    <line x1="0" y1="0" x2="46" y2="0" stroke="#6ddbf5" stroke-width="3"/>
+    <path d="M38 -8L48 0L38 8" fill="none" stroke="#6ddbf5" stroke-width="3"/>
+    <line x1="0" y1="43" x2="46" y2="43" stroke="#ffb86b" stroke-width="3"/>
+    <path d="M38 35L48 43L38 51" fill="none" stroke="#ffb86b" stroke-width="3"/>
+  </g>
+
+  <g transform="translate(792 158)">
+    <g>
+      <rect x="0" y="0" width="366" height="62" rx="14" fill="#0b1c26" stroke="#c7f36b" stroke-opacity=".55"/>
+      <circle cx="30" cy="31" r="11" fill="#16382a" stroke="#c7f36b"/>
+      <text x="56" y="26" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1">OBSERVED</text>
+      <text x="56" y="45" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">已有观测支持的结论</text>
+    </g>
+    <g transform="translate(0 76)">
+      <rect x="0" y="0" width="366" height="62" rx="14" fill="#0b1c26" stroke="#6ddbf5" stroke-opacity=".55"/>
+      <circle cx="30" cy="31" r="11" fill="#102b38" stroke="#6ddbf5"/>
+      <text x="56" y="26" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1">RESEARCH</text>
+      <text x="56" y="45" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">值得继续验证的假设</text>
+    </g>
+    <g transform="translate(0 152)">
+      <rect x="0" y="0" width="366" height="62" rx="14" fill="#0b1c26" stroke="#ffb86b" stroke-opacity=".55"/>
+      <circle cx="30" cy="31" r="11" fill="#3a2d18" stroke="#ffb86b"/>
+      <text x="56" y="26" fill="#ffb86b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1">FOLLOW-UP</text>
+      <text x="56" y="45" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">优先补充的观测</text>
+    </g>
+  </g>
+
+  <rect x="42" y="432" width="1116" height="58" rx="14" fill="#071018" fill-opacity=".76" stroke="#cfe7e4" stroke-opacity=".12"/>
+  <text x="64" y="456" fill="#c7f36b" font-size="13" font-weight="600" font-family="Segoe UI,Microsoft YaHei,sans-serif">评估内容</text>
+  <text x="64" y="475" fill="#9db0b4" font-size="13" font-family="Segoe UI,Microsoft YaHei,sans-serif">研究场景、结果比较和不确定性</text>
+  <text x="786" y="456" fill="#ffb86b" font-size="13" font-weight="600" font-family="Segoe UI,Microsoft YaHei,sans-serif">交付内容</text>
+  <text x="786" y="475" fill="#9db0b4" font-size="13" font-family="Segoe UI,Microsoft YaHei,sans-serif">研究评估与复核建议</text>
+</svg>

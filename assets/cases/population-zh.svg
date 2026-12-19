@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">虚拟细胞与实测细胞的群体差异</title>
+  <desc id="desc">K562 固定基因面板研究，比较四项群体特征。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <linearGradient id="limeBar" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="cyanBlob"><stop stop-color="#6ddbf5" stop-opacity=".22"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="limeBlob"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <g id="cellCyan"><circle r="22" fill="#102d3b" stroke="#6ddbf5" stroke-width="2"/><circle r="7" fill="#6ddbf5" fill-opacity=".7"/><circle cx="-10" cy="-8" r="2.5" fill="#c7f36b"/><circle cx="9" cy="-7" r="2" fill="#c7f36b"/><circle cx="11" cy="8" r="2.5" fill="#6ddbf5"/><circle cx="-8" cy="10" r="2" fill="#6ddbf5"/></g>
+    <g id="cellLime"><circle r="22" fill="#172c22" stroke="#c7f36b" stroke-width="2"/><circle r="7" fill="#c7f36b" fill-opacity=".78"/><circle cx="-11" cy="-6" r="2.2" fill="#6ddbf5"/><circle cx="8" cy="-10" r="2.8" fill="#ffb86b"/><circle cx="10" cy="8" r="2.2" fill="#c7f36b"/><circle cx="-8" cy="10" r="2.8" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">K562 · CELL POPULATIONS</text>
+  <text x="42" y="84" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" font-weight="600">虚拟细胞与实测细胞的群体差异</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">K562 固定基因面板研究，比较四项群体特征。</text>
+  <line x1="42" y1="126" x2="1158" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(46 152)">
+    <ellipse cx="145" cy="125" rx="142" ry="105" fill="url(#cyanBlob)"/>
+    <text x="0" y="0" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">OBSERVED CELLS</text>
+    <g transform="translate(42 58)"><use href="#cellCyan"/></g><g transform="translate(104 42) scale(.9)"><use href="#cellCyan"/></g><g transform="translate(170 64) scale(1.05)"><use href="#cellCyan"/></g><g transform="translate(226 110) scale(.9)"><use href="#cellCyan"/></g><g transform="translate(55 128) scale(1.03)"><use href="#cellCyan"/></g><g transform="translate(122 126) scale(.86)"><use href="#cellCyan"/></g><g transform="translate(184 144) scale(.95)"><use href="#cellCyan"/></g><g transform="translate(238 172) scale(.82)"><use href="#cellCyan"/></g>
+    <text x="0" y="235" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">实测群体</text>
+    <text x="0" y="258" fill="#718891" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">基因表达与细胞间差异</text>
+  </g>
+
+  <g transform="translate(326 240)">
+    <line x1="0" y1="0" x2="64" y2="0" stroke="url(#limeBar)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 -10L68 0L52 10" fill="none" stroke="#c7f36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="8" y="30" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="12">K562</text>
+  </g>
+
+  <g transform="translate(430 152)">
+    <ellipse cx="151" cy="124" rx="148" ry="108" fill="url(#limeBlob)"/>
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="1.4">VIRTUAL CELLS</text>
+    <g filter="url(#glow)"><circle cx="56" cy="64" r="37" fill="none" stroke="#c7f36b" stroke-opacity=".16"/></g>
+    <g transform="translate(44 60)"><use href="#cellLime"/></g><g transform="translate(103 44) scale(.92)"><use href="#cellLime"/></g><g transform="translate(170 66) scale(1.08)"><use href="#cellLime"/></g><g transform="translate(229 112) scale(.88)"><use href="#cellLime"/></g><g transform="translate(55 128) scale(1.05)"><use href="#cellLime"/></g><g transform="translate(121 132) scale(.86)"><use href="#cellLime"/></g><g transform="translate(186 148) scale(.98)"><use href="#cellLime"/></g><g transform="translate(239 177) scale(.84)"><use href="#cellLime"/></g>
+    <text x="0" y="235" fill="#e4f5c7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">虚拟细胞群体</text>
+    <text x="0" y="258" fill="#7f9584" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">虚拟细胞间的表达差异</text>
+  </g>
+
+  <g transform="translate(738 242)">
+    <line x1="0" y1="0" x2="50" y2="0" stroke="url(#limeBar)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 -10L54 0L40 10" fill="none" stroke="#c7f36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(824 151)">
+    <text x="0" y="0" fill="#91a5ad" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.3">STUDY RESULTS</text>
+    <g transform="translate(0 26)">
+      <rect width="150" height="93" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="24" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">单基因分布</text>
+      <path d="M18 68C36 68 40 43 61 43C84 43 85 66 104 59C119 53 124 48 134 48" fill="none" stroke="#6ddbf5" stroke-width="3"/>
+      <path d="M18 70C39 70 45 49 63 49C85 49 91 61 132 61" fill="none" stroke="#c7f36b" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="16" y="84" fill="#70858e" font-size="11" font-family="Segoe UI,Microsoft YaHei,sans-serif">误差降低 26.42%</text>
+    </g>
+    <g transform="translate(170 26)">
+      <rect width="150" height="93" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="24" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">联合投影</text>
+      <circle cx="44" cy="54" r="4" fill="#6ddbf5"/><circle cx="65" cy="45" r="4" fill="#6ddbf5"/><circle cx="88" cy="60" r="4" fill="#c7f36b"/><circle cx="110" cy="44" r="4" fill="#6ddbf5"/><circle cx="126" cy="66" r="4" fill="#c7f36b"/><circle cx="57" cy="69" r="3" fill="#6ddbf5"/>
+      <text x="16" y="84" fill="#70858e" font-size="11" font-family="Segoe UI,Microsoft YaHei,sans-serif">误差降低 18.77%</text>
+    </g>
+    <g transform="translate(0 137)">
+      <rect width="150" height="93" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="24" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">细胞间方差</text>
+      <line x1="28" y1="61" x2="126" y2="61" stroke="#425b67"/><circle cx="40" cy="61" r="5" fill="#6ddbf5"/><circle cx="66" cy="48" r="5" fill="#6ddbf5"/><circle cx="91" cy="73" r="5" fill="#c7f36b"/><circle cx="117" cy="55" r="5" fill="#ffb86b"/>
+      <text x="16" y="84" fill="#70858e" font-size="11" font-family="Segoe UI,Microsoft YaHei,sans-serif">误差降低 7.89%</text>
+    </g>
+    <g transform="translate(170 137)">
+      <rect width="150" height="93" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="24" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">基因相关</text>
+      <line x1="42" y1="55" x2="76" y2="43" stroke="#c7f36b"/><line x1="76" y1="43" x2="109" y2="62" stroke="#6ddbf5"/><line x1="42" y1="55" x2="109" y2="62" stroke="#ffb86b"/><circle cx="42" cy="55" r="6" fill="#6ddbf5"/><circle cx="76" cy="43" r="6" fill="#c7f36b"/><circle cx="109" cy="62" r="6" fill="#ffb86b"/>
+      <text x="16" y="84" fill="#70858e" font-size="11" font-family="Segoe UI,Microsoft YaHei,sans-serif">误差降低 1.88%</text>
+    </g>
+  </g>
+
+  <rect x="42" y="432" width="1116" height="58" rx="14" fill="#071018" fill-opacity=".76" stroke="#cfe7e4" stroke-opacity=".12"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <text x="64" y="456" fill="#c7f36b" font-size="13" font-weight="600">研究数据</text><text x="64" y="475" fill="#9db0b4" font-size="13">第 13 天独立数据复核 · K562 固定面板</text>
+    <text x="620" y="456" fill="#ffb86b" font-size="13" font-weight="600">比较对象</text><text x="620" y="475" fill="#9db0b4" font-size="13">预设生成基线</text>
+  </g>
+</svg>

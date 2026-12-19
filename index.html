@@ -64,19 +64,86 @@
     <main id="main">
       <section class="overview" id="system">
         <div class="wrap">
-          <span class="anchor" id="domains"></span>
+          <span class="anchor" id="overview"></span>
           <span class="anchor" id="why"></span>
-          <div class="lead">
-            <div class="label">药物发现与设计</div>
-            <h1>
-              从疾病线索
-              <br />
-              <em>到候选分子</em>
-            </h1>
-            <p>
-              从筛选疾病相关靶点到选出首批测试分子，我们帮助研发团队确定下一步实验。选择你所在的阶段，查看案例和交付成果。
-            </p>
-            <img alt="" src="assets/ribbon.webp" width="1800" height="1560" />
+          <div class="lead original-lead">
+            <div class="lead-text">
+              <div class="label">AIScience / 4B · AI for Science</div>
+              <h1>
+                从一个组学信号，
+                <br />
+                <em>到一个可实验的分子。</em>
+              </h1>
+              <p>
+                我们为多组学、靶点发现与分子设计项目提供候选靶点、蛋白结构分析、小分子和多肽候选，以及首轮实验建议。
+              </p>
+              <div class="actions">
+                <a class="primary" href="#cases">查看项目案例 ↓</a>
+                <a class="more" href="docs/capability-atlas.html">
+                  八类交付物
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+              <div class="original-proof">
+                <a class="more" href="#demo">
+                  4 项多肽结构案例
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a class="more" href="#workbench">
+                  6 项虚拟细胞研究
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <div class="orbit-frame">
+              <div class="hero-visual" aria-label="从多组学到分子设计的抽象示意图" aria-hidden="true">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-core">
+                  <div class="peptide-chain discovery-chain" aria-hidden="true">
+                    <span style="--angle: 0deg">TARGETS</span>
+                    <span style="--angle: 28deg">GENES</span>
+                    <span style="--angle: 56deg">PROTEINS</span>
+                    <span style="--angle: 84deg">STATES</span>
+                    <span style="--angle: 112deg">POCKETS</span>
+                    <span style="--angle: 140deg">MOLECULES</span>
+                    <span style="--angle: 168deg">PEPTIDES</span>
+                    <span style="--angle: 196deg">CONTROLS</span>
+                    <span style="--angle: 224deg">MARKERS</span>
+                    <span style="--angle: 252deg">EVIDENCE</span>
+                    <span style="--angle: 280deg">CASES</span>
+                    <span style="--angle: 308deg">BINDING</span>
+                    <span style="--angle: 336deg">TESTS</span>
+                  </div>
+                  <div class="core-label">
+                    <span>CAPABILITY PORTFOLIO</span>
+                    <strong>AI4S</strong>
+                    <small>8 deliverables · 6 studies</small>
+                  </div>
+                </div>
+                <div class="floating-card card-a">
+                  <span class="card-kicker">PDAC</span>
+                  <strong>688 samples</strong>
+                  <div class="mini-bars">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                  </div>
+                </div>
+                <div class="floating-card card-b">
+                  <span class="card-kicker">PROTEIN STATES</span>
+                  <strong>100 states</strong>
+                  <small>45 pocket records</small>
+                </div>
+                <div class="floating-card card-c">
+                  <span class="status-dot"></span>
+                  <span>PEPTIDES</span>
+                  <strong>13 → 3</strong>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="route">
             <a href="#targets">
@@ -106,13 +173,6 @@
               <span>确定首轮测试名单</span>
               <small>多肽 · 13 条中推荐 3 条</small>
               <i aria-hidden="true">↓</i>
-            </a>
-          </div>
-          <div class="branch">
-            研究细胞对扰动的反应？
-            <a class="more" href="#virtual-cell">
-              查看虚拟细胞研究
-              <span aria-hidden="true">↓</span>
             </a>
           </div>
         </div>
@@ -186,6 +246,27 @@
               <figcaption>688 份样本 · 混合批次与癌种验证集</figcaption>
             </figure>
           </article>
+          <article class="story restored" id="hubs">
+            <div class="narrative">
+              <div class="label">Multi-omics / PDAC</div>
+              <h2>五个疾病相关分子，指向哪些生物学问题？</h2>
+              <p>
+                在胰腺癌研究中，我们整理出五个关联分子，分别涉及免疫呈递、炎症、细胞组成与血管间质等研究方向。项目报告还列出了三个分子与
+                DNA 甲基化信号的关联强度。
+              </p>
+              <a class="more" href="case-pdac.html#map">
+                查看五个分子的关联图
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <figure class="result-image">
+              <a href="assets/cases/hero-lattice.svg" target="_blank" rel="noopener">
+                <img alt="多组学信号与关联分子示意" src="assets/cases/hero-lattice.svg" />
+                <span>查看原图 ↗</span>
+              </a>
+              <figcaption>多组学信号与关联分子示意</figcaption>
+            </figure>
+          </article>
           <span class="anchor" id="project-2"></span>
           <article class="module story" id="pockets">
             <div class="narrative">
@@ -220,19 +301,53 @@
                 </div>
               </dl>
             </div>
-            <figure class="result-image">
-              <a href="assets/cases/conformation-states-morph.png" target="_blank" rel="noopener">
-                <img
-                  src="assets/cases/conformation-states-morph.png"
-                  width="782"
-                  height="698"
-                  alt="蛋白质主构象，原子以不同颜色标示"
-                />
-                <span>查看原图 ↗</span>
+            <figure class="motion">
+              <video
+                preload="metadata"
+                playsinline
+                loop
+                muted
+                controls
+                poster="assets/cases/conformation-states-morph.png"
+                aria-label="蛋白质两种构象之间的形态对比"
+              >
+                <source src="assets/cases/conformations.mp4" type="video/mp4" />
+                <source src="assets/cases/conformations.webm" type="video/webm" />
+              </video>
+              <figcaption>PXXD11 · 主构象与代表性状态之间的插值示意</figcaption>
+              <a class="more" href="assets/cases/conformation-states-morph.png">
+                查看主构象原图
+                <span aria-hidden="true">→</span>
               </a>
-              <figcaption>项目结构图 · PXXD11 主构象，蛋白名称已脱敏</figcaption>
             </figure>
           </article>
+          <section id="hidden-pockets" class="collection">
+            <div class="label">Structural comparison</div>
+            <h2>只在特定状态开放的口袋</h2>
+            <p>
+              在原项目的隐藏口袋对照评估中，随机构象的口袋开放率为 0–6%，代表性协同构象的开放率为
+              100%。两类口袋的最窄处尺寸也有明显差异。
+            </p>
+            <div class="facts">
+              <div>
+                <b>0–6%</b>
+                <span>随机构象开放率</span>
+              </div>
+              <div>
+                <b>100%</b>
+                <span>代表性协同构象开放率</span>
+              </div>
+              <div>
+                <b>1.71 Å</b>
+                <span>常开口袋最窄处</span>
+              </div>
+              <div>
+                <b>0.83 Å</b>
+                <span>隐藏口袋最窄处</span>
+              </div>
+            </div>
+          </section>
+          <span class="anchor" id="compounds"></span>
           <article class="module story" id="molecules">
             <div class="narrative">
               <div class="label">03 / 分子设计</div>
@@ -252,7 +367,7 @@
                 <b>交付</b>
                 候选分子清单、预测复合物结构及性质评估
               </div>
-              <details>
+              <details open>
                 <summary>小分子案例 · 25 个候选化合物</summary>
                 <p>
                   在胰腺癌项目中，我们针对一个疾病相关靶点推荐了 25 个小分子候选，对其中 7
@@ -279,9 +394,62 @@
                 <button aria-pressed="true">复合物全貌</button>
                 <button aria-pressed="false">结合界面</button>
               </div>
+              <div class="structure-score">ipTM 0.919 · pLDDT 0.916 · Cα RMSD 0.110 Å</div>
             </figure>
           </article>
-          <span class="anchor" id="demo"></span>
+          <article class="story restored" id="chirality">
+            <div class="narrative">
+              <div class="label">3IWY / L &amp; D peptides</div>
+              <h2>镜像多肽的几何冲突从 22 处降至 0 处</h2>
+              <p>
+                3IWY 镜像多肽项目交付了左右手性结构对比和几何复核结果。候选结构的严重碰撞从 22 处降至 0
+                处，镜像往返后的结构偏差为 0.0 Å。
+              </p>
+              <div class="facts">
+                <div>
+                  <b>22 → 0</b>
+                  <span>严重碰撞</span>
+                </div>
+                <div>
+                  <b>0.0 Å</b>
+                  <span>RMSD</span>
+                </div>
+                <div>
+                  <b>0.047</b>
+                  <span>手性泄漏均值 · nat / 残基</span>
+                </div>
+              </div>
+            </div>
+            <figure class="result-image">
+              <a href="assets/cases/mirror-pair.svg" target="_blank" rel="noopener">
+                <img alt="L 肽与 D 肽的镜像关系示意" src="assets/cases/mirror-pair.svg" />
+                <span>查看原图 ↗</span>
+              </a>
+              <figcaption>L 肽与 D 肽的镜像关系示意</figcaption>
+            </figure>
+          </article>
+          <section id="binding" class="collection">
+            <div class="label">PXXD11 / Molecular assessment</div>
+            <h2>227 次结合评估与候选性质报告</h2>
+            <p>
+              PXXD11 项目涵盖蛋白构象、口袋、候选分子与 ADMET
+              性质评估。下方列出一项候选的预测结合分数与类药性评分。
+            </p>
+            <div class="facts">
+              <div>
+                <b>227</b>
+                <span>结合评估次数</span>
+              </div>
+              <div>
+                <b>−7.250</b>
+                <span>预测结合分数 · kcal/mol</span>
+              </div>
+              <div>
+                <b>0.799</b>
+                <span>类药性 · QED</span>
+              </div>
+            </div>
+          </section>
           <span class="anchor" id="project-3"></span>
           <article class="module story" id="testing">
             <div class="narrative">
@@ -353,6 +521,111 @@
               </div>
             </figure>
           </article>
+          <section id="demo" class="collection">
+            <div class="label">Public PDB / 4 cases</div>
+            <h2>四项公开结构案例的复核结果</h2>
+            <p>
+              在这四项独立的多肽计算案例中，1YCR 和 3LNZ 的候选进入结合实验建议，8ZYP 和 1TTV
+              的结果指明了需要进一步核实的结构问题。
+            </p>
+            <div class="reports">
+              <div class="pick">
+                <a href="#report-1YCR" aria-controls="report-1YCR">1YCR</a>
+                <a href="#report-3LNZ" aria-controls="report-3LNZ">3LNZ</a>
+                <a href="#report-8ZYP" aria-controls="report-8ZYP">8ZYP</a>
+                <a href="#report-1TTV" aria-controls="report-1TTV">1TTV</a>
+              </div>
+              <article id="report-1YCR">
+                <h3>1YCR · 建议优先验证结合</h3>
+                <p>13 个氨基酸的候选肽在预测复合物中保留了参考界面的关键接触位置。</p>
+                <div class="facts">
+                  <div>
+                    <b>13</b>
+                    <span>氨基酸数</span>
+                  </div>
+                  <div>
+                    <b>0.944</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.898</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>1.000</b>
+                    <span>热点保留率</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-3LNZ">
+                <h3>3LNZ · 建议进入结合实验</h3>
+                <p>12 个氨基酸的候选肽与参考界面的关键位置吻合。</p>
+                <div class="facts">
+                  <div>
+                    <b>12</b>
+                    <span>氨基酸数</span>
+                  </div>
+                  <div>
+                    <b>0.925</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.928</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>1.000</b>
+                    <span>热点保留率</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-8ZYP">
+                <h3>8ZYP · 建议进一步确认局部结构</h3>
+                <p>该 10 肽的复合物局部置信度为 0.460。项目将局部结构列为下一项复核重点。</p>
+                <div class="facts">
+                  <div>
+                    <b>10</b>
+                    <span>氨基酸数</span>
+                  </div>
+                  <div>
+                    <b>0.767</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.460</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>310</b>
+                    <span>接触数</span>
+                  </div>
+                </div>
+              </article>
+              <article id="report-1TTV">
+                <h3>1TTV · 建议进一步复核结合界面</h3>
+                <p>该 10 肽的界面置信度为 0.313。项目将结合界面列为下一项复核重点。</p>
+                <div class="facts">
+                  <div>
+                    <b>10</b>
+                    <span>氨基酸数</span>
+                  </div>
+                  <div>
+                    <b>0.313</b>
+                    <span>ipTM</span>
+                  </div>
+                  <div>
+                    <b>0.805</b>
+                    <span>pLDDT</span>
+                  </div>
+                  <div>
+                    <b>128</b>
+                    <span>接触数</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <p>ipTM 为预测界面置信度，pLDDT 为归一化局部结构置信度。上方 13 条候选的筛选项目单独统计。</p>
+          </section>
           <article class="module story" id="virtual-cell">
             <div class="narrative">
               <div class="label">专题 / 虚拟细胞</div>
@@ -485,6 +758,86 @@
             </figure>
           </article>
         </div>
+      </section>
+      <section class="wrap">
+        <section id="workbench" class="collection">
+          <div class="label">Virtual Cell Workbench</div>
+          <h2>虚拟细胞研究台 · 六项成果</h2>
+          <p>选择一项研究，查看图示、研究对象及对应的评估结果。</p>
+          <div class="tiles">
+            <a href="virtual-cell.html#generator">
+              <img src="assets/cases/response-zh.svg" alt="" />
+              <div>
+                <small>01</small>
+                <h3>单细胞响应分布</h3>
+                <p>THP-1 · 90 组同实验参考</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#completion">
+              <img src="assets/cases/probability-zh.svg" alt="" />
+              <div>
+                <small>02</small>
+                <h3>新靶点的响应概率</h3>
+                <p>90% 区间实际覆盖率 89.92%</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#mechanism">
+              <img src="assets/cases/enhancers-zh.svg" alt="" />
+              <div>
+                <small>03</small>
+                <h3>增强子扰动效应复核</h3>
+                <p>232,570 个细胞 · 方向复现 96%</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#governance">
+              <img src="assets/cases/review-zh.svg" alt="" />
+              <div>
+                <small>04</small>
+                <h3>研究结果可靠性评估</h3>
+                <p>研究场景与复核建议</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#distribution-generation">
+              <img src="assets/cases/population-zh.svg" alt="" />
+              <div>
+                <small>05</small>
+                <h3>虚拟细胞群体差异</h3>
+                <p>K562 · 单基因分布误差降低 26.42%</p>
+              </div>
+            </a>
+            <a href="virtual-cell.html#quality-retrieval">
+              <img src="assets/cases/reference-zh.svg" alt="" />
+              <div>
+                <small>06</small>
+                <h3>真实细胞参照</h3>
+                <p>K562 · 第 7 天和第 13 天</p>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section id="domains" class="collection">
+          <div class="label">Applications</div>
+          <h2>研究与应用方向</h2>
+          <p>从分子研究到材料和设备评估，我们帮助团队确定优先验证的对象。</p>
+          <div class="minis">
+            <article>
+              <h3>生命科学</h3>
+              <p>多组学、靶点发现、虚拟细胞、结构评估和候选分子设计。</p>
+            </article>
+            <article>
+              <h3>材料与化学</h3>
+              <p>材料候选清单、性质预测、可制造性评估和验证建议。</p>
+            </article>
+            <article>
+              <h3>工业与能源</h3>
+              <p>设备状态预测、漂移告警、故障原因分析和验证建议。</p>
+            </article>
+          </div>
+          <a class="more" href="capabilities.html">
+            查看分子工程与项目案例
+            <span aria-hidden="true">→</span>
+          </a>
+        </section>
       </section>
       <span class="anchor" id="deliverables"></span>
       <div class="wrap">

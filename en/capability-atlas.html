@@ -86,106 +86,232 @@
         </div>
       </section>
       <section class="wrap list">
-        <span class="anchor" id="capabilities"></span>
-        <span class="anchor" id="cases"></span>
-        <span class="anchor" id="scope"></span>
-        <div class="rows">
-          <section class="deliverable-group">
-            <div class="group-heading">
-              <h2>01 · Target discovery</h2>
-              <a href="index.html#targets" class="more">View project results →</a>
-            </div>
-            <article id="targets">
-              <h3>Target shortlist</h3>
-              <div>
-                <p>
-                  Identify disease-associated genes and proteins and see how each relates to the research
-                  question.
-                </p>
-                <small>Ranked targets, direction of change and supporting studies</small>
+        <div id="capabilities">
+          <div class="filter-bar" role="group" aria-label="Filter capabilities">
+            <button class="filter-button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-button" data-filter="discovery" aria-pressed="false">Discovery</button>
+            <button class="filter-button" data-filter="engineering" aria-pressed="false">
+              Protein engineering
+            </button>
+            <button class="filter-button" data-filter="structure" aria-pressed="false">Structure</button>
+            <button class="filter-button" data-filter="design" aria-pressed="false">Design</button>
+            <button class="filter-button" data-filter="assessment" aria-pressed="false">Assessment</button>
+            <button class="filter-button" data-filter="validation" aria-pressed="false">Validation</button>
+          </div>
+          <p id="filterStatus" aria-live="polite">8 deliverables</p>
+          <div class="capability-grid">
+            <article class="capability-card" data-categories="discovery" id="targets">
+              <div class="card-topline">
+                <span>01 / TARGET DISCOVERY</span>
+                <span>PDAC</span>
               </div>
-            </article>
-            <article id="profile">
-              <h3>Target profile</h3>
-              <div>
-                <p>
-                  Review protein function, available structures and related molecules, with regions of
-                  interest highlighted.
-                </p>
-                <small>Protein profile, functional regions and structural references</small>
+              <h3>Identify disease-associated targets</h3>
+              <p>
+                Turn DNA, RNA, methylation, protein, and clinical information into target hypotheses with
+                direction and confidence.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Candidate targets and molecular entities</li>
+                  <li>Stability, confounding, artifacts, and applicability</li>
+                  <li>Evidence level and validation advice</li>
+                </ul>
               </div>
+              <a class="more" href="index.html#targets">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
             </article>
-          </section>
-          <section class="deliverable-group">
-            <div class="group-heading">
-              <h2>02 · Structural assessment</h2>
-              <a href="index.html#pockets" class="more">View project results →</a>
-            </div>
-            <article id="pockets">
-              <h3>Binding-site report</h3>
-              <div>
-                <p>
-                  Compare pocket geometry and accessibility across conformations and identify states for
-                  molecular design.
-                </p>
-                <small>Representative states, pocket locations and available space</small>
+            <article class="capability-card" data-categories="discovery structure" id="profile">
+              <div class="card-topline">
+                <span>02 / TARGET DOSSIER</span>
+                <span>PXXD1</span>
               </div>
-            </article>
-            <article id="variants">
-              <h3>Protein variants</h3>
-              <div>
-                <p>Select protein variants for testing against a specific functional objective.</p>
-                <small>Variant ranking, sequences and predicted structures</small>
+              <h3>Build a design-ready target dossier</h3>
+              <p>
+                Unify gene, transcript, protein sequence, structure, annotation, and designability
+                information.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Target and sequence dossier</li>
+                  <li>Structural model and annotations</li>
+                  <li>Quality gaps and design conditions</li>
+                </ul>
               </div>
+              <a class="more" href="index.html#hubs">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
             </article>
-          </section>
-          <section class="deliverable-group">
-            <div class="group-heading">
-              <h2>03 · Molecular design</h2>
-              <a href="index.html#molecules" class="more">View project results →</a>
-            </div>
-            <article id="molecules">
-              <h3>Small-molecule shortlist</h3>
-              <div>
-                <p>Rank compounds for a target pocket and identify candidates available for purchase.</p>
-                <small>Chemical structures, predicted binding poses and purchasing details</small>
+            <article class="capability-card" data-categories="engineering" id="variants">
+              <div class="card-topline">
+                <span>03 / PROTEIN ENGINEERING</span>
+                <span>SXXK1</span>
               </div>
-            </article>
-            <article id="peptides">
-              <h3>Peptide shortlist</h3>
-              <div>
-                <p>
-                  Review short, long and mirror-image peptides and their predicted interactions with the
-                  target protein.
-                </p>
-                <small>Sequences, predicted complex structures and synthesis recommendations</small>
+              <h3>Optimize protein function</h3>
+              <p>
+                Prioritize single- and multi-site variants with structural, functional, and pocket-level
+                evidence.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Prioritized variant sequences</li>
+                  <li>Variant structural models</li>
+                  <li>Functional prediction and experiment advice</li>
+                </ul>
               </div>
+              <a class="more" href="index.html#pockets">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
             </article>
-            <article id="properties">
-              <h3>Molecular properties</h3>
-              <div>
-                <p>Compare predicted affinity, metabolism and toxicity to plan synthesis and testing.</p>
-                <small>Property predictions, candidate ranking and review priorities</small>
+            <article class="capability-card" data-categories="structure" id="pockets">
+              <div class="card-topline">
+                <span>04 / CONFORMATION</span>
+                <span>PXXD11</span>
               </div>
-            </article>
-          </section>
-          <section class="deliverable-group">
-            <div class="group-heading">
-              <h2>04 · Test selection</h2>
-              <a href="index.html#testing" class="more">View project results →</a>
-            </div>
-            <article id="testing">
-              <h3>Testing plan</h3>
-              <div>
-                <p>
-                  Specify the first molecules to test, which controls to include and what decision each
-                  experiment informs.
-                </p>
-                <small>Candidates, controls, test order and guidance on interpreting results</small>
+              <h3>Move from static structure to protein states</h3>
+              <p>
+                Compare representative states, state frequencies, structural differences, and pocket
+                accessibility.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Representative state set</li>
+                  <li>Pocket changes across states</li>
+                  <li>Accessibility and design conditions</li>
+                </ul>
               </div>
+              <a class="more" href="index.html#hidden-pockets">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
             </article>
-          </section>
+            <article class="capability-card" data-categories="design" id="molecules">
+              <div class="card-topline">
+                <span>05 / SMALL MOLECULES</span>
+                <span>25</span>
+              </div>
+              <h3>Produce a reviewable compound set</h3>
+              <p>
+                Deliver structures, poses, affinity and safety-related predictions, and experimental
+                priorities.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Candidate structures and poses</li>
+                  <li>Affinity, stability, and risk ranking</li>
+                  <li>Supplier and assay recommendations</li>
+                </ul>
+              </div>
+              <a class="more" href="index.html#molecules">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="capability-card" data-categories="assessment" id="properties">
+              <div class="card-topline">
+                <span>06 / AFFINITY + ADMET</span>
+                <span>ADMET</span>
+              </div>
+              <h3>Assess binding and developability risk</h3>
+              <p>
+                Provide predicted binding strength, ADMET properties, risk summaries, and candidate priority.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Predicted binding and candidate ranking</li>
+                  <li>Absorption, distribution, metabolism, excretion, and toxicity risks</li>
+                  <li>Experimental priority</li>
+                </ul>
+              </div>
+              <a class="more" href="index.html#binding">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="capability-card" data-categories="design engineering" id="peptides">
+              <div class="card-topline">
+                <span>07 / PEPTIDES</span>
+                <span>L / D</span>
+              </div>
+              <h3>Design peptides and mirror peptides</h3>
+              <p>Compare structures, chirality and controls for short, long and mirror-image peptides.</p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Peptide candidates and structural validation</li>
+                  <li>Chirality, round-trip, and collision reports</li>
+                  <li>Candidates, controls, and an experiment panel</li>
+                </ul>
+              </div>
+              <a class="more" href="index.html#chirality">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="capability-card" data-categories="validation" id="testing">
+              <div class="card-topline">
+                <span>08 / EVIDENCE + PANEL</span>
+                <span>3 + 20</span>
+              </div>
+              <h3>Decide what should enter experiments</h3>
+              <p>
+                Review structures, predicted properties and controls alongside the first candidates to test.
+              </p>
+              <div class="deliver-block">
+                <span>YOU RECEIVE</span>
+                <ul>
+                  <li>Assessment summary for each candidate</li>
+                  <li>Candidate and control panel</li>
+                  <li>Next assay, acceptance criteria, and validation path</li>
+                </ul>
+              </div>
+              <a class="more" href="index.html#demo">
+                Related study
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          </div>
         </div>
+        <span id="scope"></span>
+        <span id="cases"></span>
+        <article class="story restored" id="atlas-motion">
+          <div class="narrative">
+            <div class="label">PXXD11</div>
+            <h2>Comparing protein states</h2>
+            <p>
+              Compare two representative states from the study of 100 conformations and 45 pocket
+              observations.
+            </p>
+          </div>
+          <figure class="motion">
+            <video
+              preload="metadata"
+              playsinline
+              loop
+              muted
+              controls
+              poster="../assets/cases/conformation-states-morph.png"
+              aria-label="Comparison of two protein conformations"
+            >
+              <source src="../assets/cases/conformations.mp4" type="video/mp4" />
+              <source src="../assets/cases/conformations.webm" type="video/webm" />
+            </video>
+            <figcaption>PXXD11 · Visual interpolation between two representative states</figcaption>
+            <a class="more" href="../assets/cases/conformation-states-morph.png">
+              View the original structure
+              <span aria-hidden="true">→</span>
+            </a>
+          </figure>
+        </article>
         <div class="next">
           <a class="more" href="why-aiscience.html">
             Research partnerships
