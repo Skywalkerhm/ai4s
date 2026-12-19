@@ -51,11 +51,12 @@
           <img src="../assets/favicon.svg" width="40" height="40" alt="" />
           AIScience
         </a>
-        <nav id="menu" aria-label="主导航">
-          <a href="../capabilities.html" aria-current="page">研究能力</a>
-          <a href="../index.html#cases">项目案例</a>
-          <a href="../virtual-cell.html">虚拟细胞</a>
-          <a href="../why-aiscience.html">合作方式</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="targets" href="../index.html#targets">靶点发现</a>
+          <a data-step="pockets" href="../index.html#pockets">结构评估</a>
+          <a data-step="molecules" href="../index.html#molecules">分子设计</a>
+          <a data-step="testing" href="../index.html#testing">实验优先级</a>
+          <a data-step="virtual-cell" href="../index.html#virtual-cell">虚拟细胞</a>
         </nav>
         <a class="lang" href="../en/capability-atlas.html" lang="en">EN</a>
         <a class="contact" href="#contact">
@@ -71,6 +72,12 @@
     <main id="main">
       <section class="intro">
         <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="../index.html">
+              研发概览
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
           <div class="label">Deliverables</div>
           <h1>项目交付清单</h1>
           <p>按研究任务查看八类交付物，选择适合当前项目的报告、候选清单与实验建议。</p>
@@ -81,79 +88,91 @@
         <span class="anchor" id="cases"></span>
         <span class="anchor" id="scope"></span>
         <div class="rows">
-          <article id="targets">
-            <div class="num">01</div>
-            <h2>候选靶点清单</h2>
-            <div>
-              <p>从多组学研究中识别疾病相关基因和蛋白，说明各候选靶点与研究问题的关系。</p>
-              <small>靶点排名、变化方向、相关文献</small>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>01 · 靶点发现</h2>
+              <a href="../index.html#targets" class="more">查看本阶段案例 →</a>
             </div>
-          </article>
-          <article id="profile">
-            <div class="num">02</div>
-            <h2>靶点档案</h2>
-            <div>
-              <p>汇总目标蛋白的功能、结构信息与相关分子，标注值得进一步研究的区域。</p>
-              <small>蛋白档案、功能区域图、结构资料</small>
+            <article id="targets">
+              <h3>候选靶点清单</h3>
+              <div>
+                <p>从多组学研究中识别疾病相关基因和蛋白，说明各候选靶点与研究问题的关系。</p>
+                <small>靶点排名、变化方向、相关文献</small>
+              </div>
+            </article>
+            <article id="profile">
+              <h3>靶点档案</h3>
+              <div>
+                <p>汇总目标蛋白的功能、结构信息与相关分子，标注值得进一步研究的区域。</p>
+                <small>蛋白档案、功能区域图、结构资料</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>02 · 结构评估</h2>
+              <a href="../index.html#pockets" class="more">查看本阶段案例 →</a>
             </div>
-          </article>
-          <article id="variants">
-            <div class="num">03</div>
-            <h2>蛋白变体建议</h2>
-            <div>
-              <p>面向指定的功能目标，推荐值得优先测试的蛋白变体。</p>
-              <small>变体排名、候选序列、预测结构</small>
+            <article id="pockets">
+              <h3>结合位点报告</h3>
+              <div>
+                <p>比较不同蛋白构象下的口袋形状和开放程度，指出适合开展分子设计的状态。</p>
+                <small>代表性构象、口袋位置、可用空间</small>
+              </div>
+            </article>
+            <article id="variants">
+              <h3>蛋白变体建议</h3>
+              <div>
+                <p>面向指定的功能目标，推荐值得优先测试的蛋白变体。</p>
+                <small>变体排名、候选序列、预测结构</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>03 · 分子设计</h2>
+              <a href="../index.html#molecules" class="more">查看本阶段案例 →</a>
             </div>
-          </article>
-          <article id="pockets">
-            <div class="num">04</div>
-            <h2>结合位点报告</h2>
-            <div>
-              <p>比较不同蛋白构象下的口袋形状和开放程度，指出适合开展分子设计的状态。</p>
-              <small>代表性构象、口袋位置、可用空间</small>
+            <article id="molecules">
+              <h3>小分子候选清单</h3>
+              <div>
+                <p>围绕目标口袋排列化合物的优先级，标出可以采购的候选。</p>
+                <small>化合物结构、预测结合姿态、采购信息</small>
+              </div>
+            </article>
+            <article id="peptides">
+              <h3>多肽候选清单</h3>
+              <div>
+                <p>提供短肽、长肽和镜像多肽候选，说明各候选与目标蛋白的预期结合方式。</p>
+                <small>候选序列、预测复合物结构、合成建议</small>
+              </div>
+            </article>
+            <article id="properties">
+              <h3>分子性质评估</h3>
+              <div>
+                <p>比较候选分子的预测亲和力、代谢与毒性等性质，帮助团队安排合成和测试顺序。</p>
+                <small>性质预测表、候选排序、重点复核项</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>04 · 实验优先级</h2>
+              <a href="../index.html#testing" class="more">查看本阶段案例 →</a>
             </div>
-          </article>
-          <article id="molecules">
-            <div class="num">05</div>
-            <h2>小分子候选清单</h2>
-            <div>
-              <p>围绕目标口袋排列化合物的优先级，标出可以采购的候选。</p>
-              <small>化合物结构、预测结合姿态、采购信息</small>
-            </div>
-          </article>
-          <article id="properties">
-            <div class="num">06</div>
-            <h2>分子性质评估</h2>
-            <div>
-              <p>比较候选分子的预测亲和力、代谢与毒性等性质，帮助团队安排合成和测试顺序。</p>
-              <small>性质预测表、候选排序、重点复核项</small>
-            </div>
-          </article>
-          <article id="peptides">
-            <div class="num">07</div>
-            <h2>多肽候选清单</h2>
-            <div>
-              <p>提供短肽、长肽和镜像多肽候选，说明各候选与目标蛋白的预期结合方式。</p>
-              <small>候选序列、预测复合物结构、合成建议</small>
-            </div>
-          </article>
-          <article id="testing">
-            <div class="num">08</div>
-            <h2>实验建议书</h2>
-            <div>
-              <p>明确首轮推荐测试的分子、需要的对照，以及每项实验能帮助团队做出的判断。</p>
-              <small>候选与对照清单、测试顺序、结果判读建议</small>
-            </div>
-          </article>
+            <article id="testing">
+              <h3>实验建议书</h3>
+              <div>
+                <p>明确首轮推荐测试的分子、需要的对照，以及每项实验能帮助团队做出的判断。</p>
+                <small>候选与对照清单、测试顺序、结果判读建议</small>
+              </div>
+            </article>
+          </section>
         </div>
         <div class="next">
-          <a class="more" href="../capabilities.html">
-            研究能力
-            <span aria-hidden="true">↗</span>
-          </a>
           <a class="more" href="../why-aiscience.html">
-            合作方式
-            <span aria-hidden="true">↗</span>
+            项目合作方式
+            <span aria-hidden="true">→</span>
           </a>
         </div>
       </section>

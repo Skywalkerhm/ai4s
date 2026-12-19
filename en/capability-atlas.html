@@ -51,11 +51,12 @@
           <img src="../assets/favicon.svg" width="40" height="40" alt="" />
           AIScience
         </a>
-        <nav id="menu" aria-label="Main navigation">
-          <a href="../en/capabilities.html" aria-current="page">Capabilities</a>
-          <a href="../en/index.html#cases">Projects</a>
-          <a href="../en/virtual-cell.html">Virtual cells</a>
-          <a href="../en/why-aiscience.html">Partnerships</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="targets" href="index.html#targets">Targets</a>
+          <a data-step="pockets" href="index.html#pockets">Structure</a>
+          <a data-step="molecules" href="index.html#molecules">Design</a>
+          <a data-step="testing" href="index.html#testing">Testing</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
         </nav>
         <a class="lang" href="../docs/capability-atlas.html" lang="zh-CN">中文</a>
         <a class="contact" href="#contact">
@@ -71,6 +72,12 @@
     <main id="main">
       <section class="intro">
         <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="index.html">
+              Overview
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
           <div class="label">Deliverables</div>
           <h1>Project deliverables</h1>
           <p>
@@ -83,94 +90,106 @@
         <span class="anchor" id="cases"></span>
         <span class="anchor" id="scope"></span>
         <div class="rows">
-          <article id="targets">
-            <div class="num">01</div>
-            <h2>Target shortlist</h2>
-            <div>
-              <p>
-                Identify disease-associated genes and proteins and see how each relates to the research
-                question.
-              </p>
-              <small>Ranked targets, direction of change and supporting studies</small>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>01 · Target discovery</h2>
+              <a href="index.html#targets" class="more">View project results →</a>
             </div>
-          </article>
-          <article id="profile">
-            <div class="num">02</div>
-            <h2>Target profile</h2>
-            <div>
-              <p>
-                Review protein function, available structures and related molecules, with regions of interest
-                highlighted.
-              </p>
-              <small>Protein profile, functional regions and structural references</small>
+            <article id="targets">
+              <h3>Target shortlist</h3>
+              <div>
+                <p>
+                  Identify disease-associated genes and proteins and see how each relates to the research
+                  question.
+                </p>
+                <small>Ranked targets, direction of change and supporting studies</small>
+              </div>
+            </article>
+            <article id="profile">
+              <h3>Target profile</h3>
+              <div>
+                <p>
+                  Review protein function, available structures and related molecules, with regions of
+                  interest highlighted.
+                </p>
+                <small>Protein profile, functional regions and structural references</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>02 · Structural assessment</h2>
+              <a href="index.html#pockets" class="more">View project results →</a>
             </div>
-          </article>
-          <article id="variants">
-            <div class="num">03</div>
-            <h2>Protein variants</h2>
-            <div>
-              <p>Select protein variants for testing against a specific functional objective.</p>
-              <small>Variant ranking, sequences and predicted structures</small>
+            <article id="pockets">
+              <h3>Binding-site report</h3>
+              <div>
+                <p>
+                  Compare pocket geometry and accessibility across conformations and identify states for
+                  molecular design.
+                </p>
+                <small>Representative states, pocket locations and available space</small>
+              </div>
+            </article>
+            <article id="variants">
+              <h3>Protein variants</h3>
+              <div>
+                <p>Select protein variants for testing against a specific functional objective.</p>
+                <small>Variant ranking, sequences and predicted structures</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>03 · Molecular design</h2>
+              <a href="index.html#molecules" class="more">View project results →</a>
             </div>
-          </article>
-          <article id="pockets">
-            <div class="num">04</div>
-            <h2>Binding-site report</h2>
-            <div>
-              <p>
-                Compare pocket geometry and accessibility across conformations and identify states for
-                molecular design.
-              </p>
-              <small>Representative states, pocket locations and available space</small>
+            <article id="molecules">
+              <h3>Small-molecule shortlist</h3>
+              <div>
+                <p>Rank compounds for a target pocket and identify candidates available for purchase.</p>
+                <small>Chemical structures, predicted binding poses and purchasing details</small>
+              </div>
+            </article>
+            <article id="peptides">
+              <h3>Peptide shortlist</h3>
+              <div>
+                <p>
+                  Review short, long and mirror-image peptides and their predicted interactions with the
+                  target protein.
+                </p>
+                <small>Sequences, predicted complex structures and synthesis recommendations</small>
+              </div>
+            </article>
+            <article id="properties">
+              <h3>Molecular properties</h3>
+              <div>
+                <p>Compare predicted affinity, metabolism and toxicity to plan synthesis and testing.</p>
+                <small>Property predictions, candidate ranking and review priorities</small>
+              </div>
+            </article>
+          </section>
+          <section class="deliverable-group">
+            <div class="group-heading">
+              <h2>04 · Test selection</h2>
+              <a href="index.html#testing" class="more">View project results →</a>
             </div>
-          </article>
-          <article id="molecules">
-            <div class="num">05</div>
-            <h2>Small-molecule shortlist</h2>
-            <div>
-              <p>Rank compounds for a target pocket and identify candidates available for purchase.</p>
-              <small>Chemical structures, predicted binding poses and purchasing details</small>
-            </div>
-          </article>
-          <article id="properties">
-            <div class="num">06</div>
-            <h2>Molecular properties</h2>
-            <div>
-              <p>Compare predicted affinity, metabolism and toxicity to plan synthesis and testing.</p>
-              <small>Property predictions, candidate ranking and review priorities</small>
-            </div>
-          </article>
-          <article id="peptides">
-            <div class="num">07</div>
-            <h2>Peptide shortlist</h2>
-            <div>
-              <p>
-                Review short, long and mirror-image peptides and their predicted interactions with the target
-                protein.
-              </p>
-              <small>Sequences, predicted complex structures and synthesis recommendations</small>
-            </div>
-          </article>
-          <article id="testing">
-            <div class="num">08</div>
-            <h2>Testing plan</h2>
-            <div>
-              <p>
-                Specify the first molecules to test, which controls to include and what decision each
-                experiment informs.
-              </p>
-              <small>Candidates, controls, test order and guidance on interpreting results</small>
-            </div>
-          </article>
+            <article id="testing">
+              <h3>Testing plan</h3>
+              <div>
+                <p>
+                  Specify the first molecules to test, which controls to include and what decision each
+                  experiment informs.
+                </p>
+                <small>Candidates, controls, test order and guidance on interpreting results</small>
+              </div>
+            </article>
+          </section>
         </div>
         <div class="next">
-          <a class="more" href="../en/capabilities.html">
-            Capabilities
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a class="more" href="../en/why-aiscience.html">
-            Partnerships
-            <span aria-hidden="true">↗</span>
+          <a class="more" href="why-aiscience.html">
+            Research partnerships
+            <span aria-hidden="true">→</span>
           </a>
         </div>
       </section>

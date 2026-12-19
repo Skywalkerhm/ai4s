@@ -43,11 +43,12 @@
           <img src="assets/favicon.svg" width="40" height="40" alt="" />
           AIScience
         </a>
-        <nav id="menu" aria-label="主导航">
-          <a href="capabilities.html">研究能力</a>
-          <a href="index.html#cases">项目案例</a>
-          <a href="virtual-cell.html">虚拟细胞</a>
-          <a href="why-aiscience.html" aria-current="page">合作方式</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="targets" href="index.html#targets">靶点发现</a>
+          <a data-step="pockets" href="index.html#pockets">结构评估</a>
+          <a data-step="molecules" href="index.html#molecules">分子设计</a>
+          <a data-step="testing" href="index.html#testing">实验优先级</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
         </nav>
         <a class="lang" href="en/why-aiscience.html" lang="en">EN</a>
         <a class="contact" href="#contact">
@@ -63,6 +64,12 @@
     <main id="main">
       <section class="intro">
         <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="index.html">
+              研发概览
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
           <div class="label">Partnerships</div>
           <h1>研究项目合作</h1>
           <p>无论你在筛选靶点、评估蛋白结构，还是准备首批候选实验，都可以从当前最需要解决的问题开始。</p>
@@ -76,9 +83,9 @@
             <div>
               <p>介绍疾病方向、样本分组和关心的表型。我们可以提供分子关联图、候选靶点及优先研究的理由。</p>
               <small>
-                <a class="more" href="case-pdac.html">
-                  查看胰腺癌项目
-                  <span aria-hidden="true">↗</span>
+                <a class="more" href="index.html#targets">
+                  查看靶点发现案例
+                  <span aria-hidden="true">→</span>
                 </a>
               </small>
             </div>
@@ -91,9 +98,9 @@
                 告诉我们目标蛋白及希望研究的功能。我们可以评估结合位点，推荐蛋白变体，或设计小分子与多肽候选。
               </p>
               <small>
-                <a class="more" href="capabilities.html#pockets">
-                  查看结构与分子设计能力
-                  <span aria-hidden="true">↗</span>
+                <a class="more" href="index.html#pockets">
+                  查看结构评估案例
+                  <span aria-hidden="true">→</span>
                 </a>
               </small>
             </div>
@@ -106,22 +113,18 @@
                 说明计划开展的实验和可测试的候选数量。我们可以比较候选性质，给出首批测试名单与配套对照建议。
               </p>
               <small>
-                <a class="more" href="docs/capability-atlas.html#testing">
-                  查看实验建议书
-                  <span aria-hidden="true">↗</span>
+                <a class="more" href="index.html#testing">
+                  查看首轮实验案例
+                  <span aria-hidden="true">→</span>
                 </a>
               </small>
             </div>
           </article>
         </div>
         <div class="next">
-          <a class="more" href="docs/capability-atlas.html">
-            全部交付物
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a class="more" href="index.html">
-            返回首页
-            <span aria-hidden="true">↗</span>
+          <a class="more" href="#contact">
+            联系团队
+            <span aria-hidden="true">↓</span>
           </a>
         </div>
       </section>
