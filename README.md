@@ -1,0 +1,15 @@
+# AIScience
+
+[中文网站](https://skywalkerhm.github.io/ai4s/) · [English site](https://skywalkerhm.github.io/ai4s/en/)
+
+我们为生命科学研发团队提供疾病相关靶点清单、蛋白结合位点报告、小分子与多肽候选，以及首轮实验建议。
+
+[项目交付清单](https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html) · [项目案例](https://skywalkerhm.github.io/ai4s/#cases) · [虚拟细胞研究](https://skywalkerhm.github.io/ai4s/virtual-cell.html) · [联系团队](https://skywalkerhm.github.io/ai4s/#contact)
+
+## English
+
+We help life science teams prioritize disease targets, assess binding sites and select small molecules and peptides for testing.
+
+[Deliverables](https://skywalkerhm.github.io/ai4s/en/capability-atlas.html) · [Projects](https://skywalkerhm.github.io/ai4s/en/#cases) · [Virtual cell research](https://skywalkerhm.github.io/ai4s/en/virtual-cell.html) · [Contact](https://skywalkerhm.github.io/ai4s/en/#contact)
+
+Contact the team before commercial reuse of branding, case material or figures.

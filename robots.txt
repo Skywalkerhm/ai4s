@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skywalkerhm.github.io/ai4s/sitemap.xml
