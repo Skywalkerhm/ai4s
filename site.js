@@ -76,7 +76,7 @@ openLinkedCase();
 window.addEventListener("hashchange", openLinkedCase);
 
 // Keep the reader in the current module when viewing the source figure.
-const figures = document.querySelectorAll('a[href$=".png"], a[href$=".svg"]');
+const figures = document.querySelectorAll('a[href$=".png"], a[href$=".svg"], a[href$=".webp"]');
 if (figures.length && typeof HTMLDialogElement !== "undefined") {
   const dialog = document.createElement("dialog");
   const close = document.createElement("button");
@@ -84,7 +84,8 @@ if (figures.length && typeof HTMLDialogElement !== "undefined") {
   const english = document.documentElement.lang === "en";
   close.textContent = english ? "Close ×" : "关闭 ×";
   dialog.setAttribute("aria-label", english ? "Full figure" : "查看原图");
-  dialog.append(close, photo);
+  const caption = document.createElement("p");
+  dialog.append(close, photo, caption);
   document.body.append(dialog);
   close.addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => {
@@ -95,6 +96,15 @@ if (figures.length && typeof HTMLDialogElement !== "undefined") {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
       photo.alt = link.closest("figure").querySelector("img")?.alt || link.textContent.trim();
+      const stage = link.closest(".stage");
+      caption.hidden = !stage;
+      if (stage)
+        caption.textContent =
+          stage.closest("article").getAttribute("aria-label") +
+          " · " +
+          stage.querySelector("figcaption span").textContent +
+          " · " +
+          stage.querySelector("h3").textContent;
       photo.src = link.href;
       dialog.showModal();
     });
@@ -141,6 +151,10 @@ if (replay) {
       step === total - 1 ? (english ? "Next case →" : "下个案例 →") : english ? "Next →" : "下一步 →";
     const stage = report.children[step];
     const id = stage.id || report.id;
+    for (const visible of [stage, stage.nextElementSibling]) {
+      const image = visible?.querySelector("img");
+      if (image) image.loading = "eager";
+    }
     replay.dataset.fragment = id;
     if (interactive) {
       status.textContent =
