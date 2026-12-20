@@ -3,14 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI 制药案例｜多组学靶点发现与分子设计 | AIScience</title>
+    <title>AI 制药与虚拟细胞｜隐藏口袋、镜像多肽与实验优先级 | AIScience</title>
     <meta
       name="description"
-      content="查看 AIScience 的 AI 药物发现（AIDD）案例，了解多组学靶点筛选、蛋白口袋分析、小分子设计和多肽设计成果，回放四条候选肽获推荐或被拒绝的原因。"
+      content="AIScience 评估单细胞扰动响应、动态构象与隐藏口袋，帮助团队筛选多肽与镜像多肽。可回放四个公开结构案例、下载放行报告并参与干湿联合验证。"
     />
     <meta
       name="keywords"
-      content="AI 制药, AI 药物发现, AIDD, 多组学靶点发现, 小分子设计, 多肽设计, 镜像多肽, 虚拟细胞"
+      content="隐藏口袋, 联合验证, AI 制药, AI 药物发现, AIDD, 多组学靶点发现, 小分子设计, 多肽设计, 镜像多肽, 虚拟细胞"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/" />
@@ -21,18 +21,18 @@
     <meta property="og:site_name" content="AIScience" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/" />
-    <meta property="og:title" content="AI 制药案例｜多组学靶点发现与分子设计 | AIScience" />
+    <meta property="og:title" content="AI 制药与虚拟细胞｜隐藏口袋、镜像多肽与实验优先级 | AIScience" />
     <meta
       property="og:description"
-      content="查看 AIScience 的 AI 药物发现（AIDD）案例，了解多组学靶点筛选、蛋白口袋分析、小分子设计和多肽设计成果，回放四条候选肽获推荐或被拒绝的原因。"
+      content="AIScience 评估单细胞扰动响应、动态构象与隐藏口袋，帮助团队筛选多肽与镜像多肽。可回放四个公开结构案例、下载放行报告并参与干湿联合验证。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AI 制药案例｜多组学靶点发现与分子设计 | AIScience" />
+    <meta name="twitter:title" content="AI 制药与虚拟细胞｜隐藏口袋、镜像多肽与实验优先级 | AIScience" />
     <meta
       name="twitter:description"
-      content="查看 AIScience 的 AI 药物发现（AIDD）案例，了解多组学靶点筛选、蛋白口袋分析、小分子设计和多肽设计成果，回放四条候选肽获推荐或被拒绝的原因。"
+      content="AIScience 评估单细胞扰动响应、动态构象与隐藏口袋，帮助团队筛选多肽与镜像多肽。可回放四个公开结构案例、下载放行报告并参与干湿联合验证。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -59,11 +59,13 @@
           {
             "@type": "WebPage",
             "@id": "https://skywalkerhm.github.io/ai4s/#webpage",
-            "name": "AI 制药案例｜多组学靶点发现与分子设计 | AIScience",
+            "name": "AI 制药与虚拟细胞｜隐藏口袋、镜像多肽与实验优先级 | AIScience",
             "url": "https://skywalkerhm.github.io/ai4s/",
-            "description": "查看 AIScience 的 AI 药物发现（AIDD）案例，了解多组学靶点筛选、蛋白口袋分析、小分子设计和多肽设计成果，回放四条候选肽获推荐或被拒绝的原因。",
+            "description": "AIScience 评估单细胞扰动响应、动态构象与隐藏口袋，帮助团队筛选多肽与镜像多肽。可回放四个公开结构案例、下载放行报告并参与干湿联合验证。",
             "inLanguage": "zh-CN",
             "keywords": [
+              "隐藏口袋",
+              "联合验证",
               "AI 制药",
               "AI 药物发现",
               "AIDD",
@@ -73,9 +75,7 @@
               "镜像多肽",
               "虚拟细胞"
             ],
-            "isPartOf": {
-              "@id": "https://skywalkerhm.github.io/ai4s/#website"
-            }
+            "isPartOf": { "@id": "https://skywalkerhm.github.io/ai4s/#website" }
           }
         ]
       }
@@ -112,88 +112,81 @@
         <div class="wrap">
           <span class="anchor" id="overview"></span>
           <span class="anchor" id="why"></span>
-          <div class="lead original-lead">
-            <div class="lead-text">
-              <div class="label">AIScience / 4B · AI 制药与药物发现</div>
+          <div class="decision">
+            <div>
+              <div class="label">AIScience / AI 制药与虚拟细胞</div>
               <h1>
-                筛选疾病相关靶点，
+                首轮实验，
                 <br />
-                <em>选出优先测试的分子。</em>
+                优先测什么？
               </h1>
               <p>
-                HDF 帮你从多组学数据中筛选药物靶点，Centric Tree
-                解释疾病关联。我们评估蛋白结合口袋，设计小分子、多肽和镜像多肽，说明哪些候选值得先测、哪些被拒绝以及原因。
+                我们专注于实验前的计算评估，帮研发团队选出优先验证的细胞群、结合位点和分子候选。合作方主导管线和湿实验，我们根据实测结果更新下一轮建议。
               </p>
               <div class="actions">
-                <a class="primary" href="#capabilities">五项制药能力 ↓</a>
-                <a class="more" href="#deliverables">
-                  七类可核验的交付
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-              <div class="original-proof">
-                <a class="more" href="#demo">
-                  回放 4 个 PDB 多肽案例
-                  <span aria-hidden="true">→</span>
-                </a>
-                <a class="more" href="#workbench">
-                  6 项虚拟细胞研究
-                  <span aria-hidden="true">→</span>
+                <a class="action" href="why-aiscience.html#co-validation">参与联合验证 →</a>
+                <a class="action file" href="docs/peptide-review-zh.pdf" download="">
+                  下载完整交付样板（PDF） ↓
                 </a>
               </div>
             </div>
-            <div class="orbit-frame">
-              <div class="hero-visual" aria-label="从多组学到分子设计的抽象示意图" aria-hidden="true">
-                <div class="visual-orbit orbit-one"></div>
-                <div class="visual-orbit orbit-two"></div>
-                <div class="visual-core">
-                  <div class="peptide-chain discovery-chain" aria-hidden="true">
-                    <span style="--angle: 0deg">TARGETS</span>
-                    <span style="--angle: 28deg">GENES</span>
-                    <span style="--angle: 56deg">PROTEINS</span>
-                    <span style="--angle: 84deg">STATES</span>
-                    <span style="--angle: 112deg">POCKETS</span>
-                    <span style="--angle: 140deg">MOLECULES</span>
-                    <span style="--angle: 168deg">PEPTIDES</span>
-                    <span style="--angle: 196deg">CONTROLS</span>
-                    <span style="--angle: 224deg">MARKERS</span>
-                    <span style="--angle: 252deg">EVIDENCE</span>
-                    <span style="--angle: 280deg">CASES</span>
-                    <span style="--angle: 308deg">BINDING</span>
-                    <span style="--angle: 336deg">TESTS</span>
-                  </div>
-                  <div class="core-label">
-                    <span>CAPABILITY PORTFOLIO</span>
-                    <strong>AI4S</strong>
-                    <small>5 项能力 · 7 类交付</small>
-                  </div>
-                </div>
-                <div class="floating-card card-a">
-                  <span class="card-kicker">标志物验证集</span>
-                  <strong>688 份样本</strong>
-                  <div class="mini-bars">
-                    <i></i>
-                    <i></i>
-                    <i></i>
-                    <i></i>
-                    <i></i>
-                  </div>
-                </div>
-                <div class="floating-card card-b">
-                  <span class="card-kicker">蛋白结构</span>
-                  <strong>100 个构象</strong>
-                  <small>45 条口袋记录</small>
-                </div>
-                <div class="floating-card card-c">
-                  <span class="status-dot"></span>
-                  <span>候选肽</span>
-                  <strong>13 → 3</strong>
-                </div>
-              </div>
+            <div class="decisions">
+              <a href="virtual-cell.html#completion">
+                <b>89.92%</b>
+                <span>
+                  预测区间实际覆盖率
+                  <small>THP-1 留出靶点 · 目标覆盖率 90%</small>
+                </span>
+                <i aria-hidden="true">↗</i>
+              </a>
+              <a href="#testing">
+                <b>77%</b>
+                <span>
+                  候选肽推荐名单缩减
+                  <small>13 条中推荐 3 条，另列 20 条对照</small>
+                </span>
+                <i aria-hidden="true">↗</i>
+              </a>
+              <a href="case-pdac.html#panels">
+                <b>60%</b>
+                <span>
+                  假阳性相对减少
+                  <small>688 份样本中，603 份阴性样本误报 20 → 8</small>
+                </span>
+                <i aria-hidden="true">↗</i>
+              </a>
             </div>
           </div>
-          <div class="capability-overview">
-            <h2 class="route-heading" id="capabilities">AI 制药（AIDD）的五项核心能力</h2>
+          <div class="capability-overview" id="capabilities">
+            <div class="focus-pair">
+              <article>
+                <div class="focus-key">A / VIRTUAL CELL</div>
+                <h2>虚拟细胞工作台</h2>
+                <p>
+                  哪些细胞会响应，预测有多可靠？我们比较单细胞响应分布，核对概率校准和跨细胞系迁移表现，找出患者来源类器官（PDO）中反应不同的细胞群。
+                </p>
+                <div class="text-links">
+                  <a href="virtual-cell.html#benchmarks">查看四组评估 →</a>
+                  <a href="#workbench">六项研究 →</a>
+                </div>
+              </article>
+              <article>
+                <div class="focus-key">B / MOLECULAR DESIGN</div>
+                <h2>隐藏口袋、多肽与镜像多肽放行</h2>
+                <p>
+                  哪些隐藏口袋值得关注，哪些多肽值得合成？我们标出能露出口袋的构象，复核多肽与镜像多肽的结构，交付首测名单、配对对照和暂缓理由。
+                </p>
+                <div class="text-links">
+                  <a href="#demo">回放四个案例 →</a>
+                  <a href="#hidden-pockets">隐藏口袋 →</a>
+                </div>
+              </article>
+            </div>
+            <h2 class="route-heading">从靶点筛选到候选放行</h2>
+            <p class="flow-note">
+              多组学靶点筛选、样本来源与批次复核、小分子设计，为首轮实验补充靶点依据和备选分子。
+              <a href="capabilities.html#benchmarks">查看能力对照 →</a>
+            </p>
             <div class="route">
               <a href="#targets">
                 <b>01</b>
@@ -500,12 +493,12 @@
             </div>
             <figure class="motion">
               <video
-                preload="metadata"
+                preload="none"
                 playsinline
                 loop
                 muted
                 controls
-                poster="assets/cases/conformation-states-morph.png"
+                poster="assets/cases/conformations-poster.webp"
                 aria-label="蛋白质两种构象之间的形态对比"
               >
                 <source src="assets/cases/conformations.mp4" type="video/mp4" />
@@ -662,13 +655,25 @@
               <div class="viewer">
                 <img
                   fetchpriority="high"
-                  src="assets/cases/4zeq-complex-v2.png"
-                  alt="4ZEQ 长肽设计案例，绿色候选肽与受体的预测复合物及结合界面"
+                  src="assets/cases/4zeq-overview.webp"
+                  alt="4ZEQ 预测复合物全貌，绿色为候选肽"
                 />
               </div>
               <div class="switch" role="group" aria-label="结构视图">
-                <button aria-pressed="true">复合物全貌</button>
-                <button aria-pressed="false">结合界面</button>
+                <button
+                  aria-pressed="true"
+                  data-src="assets/cases/4zeq-overview.webp"
+                  data-alt="4ZEQ 预测复合物全貌，绿色为候选肽"
+                >
+                  复合物全貌
+                </button>
+                <button
+                  aria-pressed="false"
+                  data-src="assets/cases/4zeq-interface.webp"
+                  data-alt="4ZEQ 预测结合界面局部放大图"
+                >
+                  结合界面
+                </button>
               </div>
               <div class="structure-score">ipTM 0.919 · pLDDT 0.916 · Cα RMSD 0.110 Å</div>
             </figure>
@@ -2215,28 +2220,17 @@
             </a>
           </div>
         </section>
-        <section id="domains" class="collection">
-          <div class="label">Applications</div>
-          <h2>研究与应用方向</h2>
-          <p>从分子研究到材料和设备评估，我们帮助团队确定优先验证的对象。</p>
-          <div class="minis">
-            <article>
-              <h3>生命科学</h3>
-              <p>多组学、靶点发现、虚拟细胞、结构评估和候选分子设计。</p>
-            </article>
-            <article>
-              <h3>材料与化学</h3>
-              <p>材料候选清单、性质预测、可制造性评估和验证建议。</p>
-            </article>
-            <article>
-              <h3>工业与能源</h3>
-              <p>设备状态预测、漂移告警、故障原因分析和验证建议。</p>
-            </article>
+        <section class="study" id="domains">
+          <div class="label">Co-validation</div>
+          <h2>一起验证下一个靶点或细胞模型</h2>
+          <p>
+            如果你有靶点、类器官或实验平台，我们可以共同约定验证问题、对照和成功标准，先做一轮小规模试点。
+          </p>
+          <div class="actions">
+            <a class="action" href="why-aiscience.html#co-validation">参与联合验证 →</a>
+            <a class="action file" href="docs/peptide-review-zh.pdf" download="">下载完整交付样板（PDF） ↓</a>
           </div>
-          <a class="more" href="capabilities.html">
-            查看靶点筛选与分子设计案例
-            <span aria-hidden="true">→</span>
-          </a>
+          <p class="privacy">项目代号已做保密脱敏，签署 NDA 后可安排在线演示完整复核记录。</p>
         </section>
       </section>
       <div class="wrap">

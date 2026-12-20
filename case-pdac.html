@@ -209,6 +209,39 @@
             </table>
           </div>
         </section>
+        <section class="study" id="benchmarks">
+          <div class="label">PDAC / Evidence</div>
+          <h2>筛选出特征后，哪些关联值得追踪？</h2>
+          <div class="decision-row">
+            <div>
+              <a href="https://scikit-learn.org/stable/modules/feature_selection.html">LASSO / 随机森林</a>
+              <p>筛选特征或评估变量重要性</p>
+            </div>
+            <span aria-hidden="true">→</span>
+            <div>
+              <strong>HDF</strong>
+              <p>哪些疾病相关分子值得优先复核？</p>
+            </div>
+          </div>
+          <div class="decision-row">
+            <div>
+              <a href="https://link.springer.com/article/10.1186/1471-2105-9-559">共表达网络</a>
+              <p>找出表达共同变化的分子群</p>
+            </div>
+            <span aria-hidden="true">→</span>
+            <div>
+              <strong>Centric Tree</strong>
+              <p>围绕候选靶点，哪些关联分子值得一起研究？</p>
+            </div>
+          </div>
+          <p>图中比较的是研究问题。上表 20 → 8 来自两组甲基化标志物的比较，不能归因于算法之间的性能差距。</p>
+          <p class="terms">
+            另一项 RNA 复核发现，仅用样本来源就达到 AUC 1.000，整队列留出时 AUC 仅
+            0–0.313。遇到这种情况，应先复核来源与批次差异，再决定是否推进。
+            <a href="#cohorts">查看队列复核 →</a>
+          </p>
+          <p class="privacy">项目代号已做保密脱敏，签署 NDA 后可安排在线演示完整复核记录。</p>
+        </section>
         <section id="map" class="collection">
           <div class="label">PDAC / Multi-omics</div>
           <h2>胰腺癌多组学分析中的五个关联分子</h2>

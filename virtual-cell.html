@@ -153,6 +153,84 @@
             <span aria-hidden="true">→</span>
           </a>
         </div>
+        <section class="study" id="benchmarks">
+          <div class="label">Virtual cell / Evidence</div>
+          <h2>四组评估分别回答什么问题？</h2>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">体系</th>
+                  <th scope="col">评估数据与参照</th>
+                  <th scope="col">项目结果</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="体系"><a href="#thp-1">THP-1</a></td>
+                  <td data-heading="评估数据与参照">90 组同实验、72 组跨批次。经验对照 → 预测</td>
+                  <td data-heading="项目结果">
+                    分布距离（越低越好）分别为 1.124 → 0.849、1.067 → 0.774。另在留出靶点上，90% 区间覆盖率为
+                    89.92%。
+                  </td>
+                </tr>
+                <tr>
+                  <td data-heading="体系"><a href="#k562">K562</a></td>
+                  <td data-heading="评估数据与参照">第 13 天独立数据，预设生成基线</td>
+                  <td data-heading="项目结果">单基因分布误差降低 26.42%，基因间相关性误差降低 1.88%。</td>
+                </tr>
+                <tr>
+                  <td data-heading="体系"><a href="#mechanism">TAP-seq</a></td>
+                  <td data-heading="评估数据与参照">两项筛选，232,570 个细胞，对照已发表效应</td>
+                  <td data-heading="项目结果">复核效应方向一致率 96%，效应量 Spearman 相关系数 0.727。</td>
+                </tr>
+                <tr>
+                  <td data-heading="体系"><a href="virtual-cell-distribution.html#pdo">PDO</a></td>
+                  <td data-heading="评估数据与参照">3 位患者，44 个标志物。无响应对照 → 预测</td>
+                  <td data-heading="项目结果">
+                    分布距离分别为 0.635 → 0.465、0.994 → 0.689、0.605 →
+                    0.528。第三位患者的改善幅度置信区间跨零。
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>独立文献对照 · Replogle K562</h3>
+          <p>
+            <a href="https://proceedings.mlr.press/v267/wenteler25a.html">PertEval-scFM · ICML 2025</a>
+            表 2 的 S₀.₁ 切分，比较 2,000 个高变基因的扰动效应均方误差（MSE），越低越好。
+          </p>
+          <div class="study-table literature" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">均值基线</th>
+                  <th scope="col">GEARS</th>
+                  <th scope="col">scGPT</th>
+                  <th scope="col">Geneformer</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="均值基线">0.2129</td>
+                  <td data-heading="GEARS">0.0096</td>
+                  <td data-heading="scGPT">0.2107</td>
+                  <td data-heading="Geneformer">0.2274</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            文献的 MSE 与上方第 13
+            天的分布误差属于不同任务，不能直接排名。欢迎合作方保留盲测答案，共同锁定切分、输入和指标，在适用任务上复测均值基线、scGPT、Geneformer
+            或
+            <a href="https://arcinstitute.org/tools/state">State</a>
+            。
+          </p>
+          <div class="actions">
+            <a class="action" href="why-aiscience.html#co-validation">参与联合验证 →</a>
+          </div>
+        </section>
         <span id="distribution-reference"></span>
         <article class="story restored" id="generator">
           <div class="narrative">

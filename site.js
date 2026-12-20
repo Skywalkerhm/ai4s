@@ -18,8 +18,11 @@ document.addEventListener("keydown", (e) => {
 const viewer = document.querySelector(".complex");
 if (viewer) {
   const views = viewer.querySelectorAll("button");
+  const structure = viewer.querySelector(".viewer img");
   views.forEach((button, index) => {
     button.addEventListener("click", () => {
+      structure.src = button.dataset.src;
+      structure.alt = button.dataset.alt;
       viewer.classList.toggle("closeup", index === 1);
       views.forEach((item) => item.setAttribute("aria-pressed", String(button === item)));
     });

@@ -222,6 +222,47 @@
             </table>
           </div>
         </section>
+        <section class="study" id="benchmarks">
+          <div class="label">PDAC / Evidence</div>
+          <h2>After feature selection, which signals warrant follow-up?</h2>
+          <div class="decision-row">
+            <div>
+              <a href="https://scikit-learn.org/stable/modules/feature_selection.html">
+                LASSO / random forest
+              </a>
+              <p>Select features or rank importance</p>
+            </div>
+            <span aria-hidden="true">→</span>
+            <div>
+              <strong>HDF</strong>
+              <p>Which disease-linked molecules merit review?</p>
+            </div>
+          </div>
+          <div class="decision-row">
+            <div>
+              <a href="https://link.springer.com/article/10.1186/1471-2105-9-559">Co-expression network</a>
+              <p>Group molecules with similar expression patterns</p>
+            </div>
+            <span aria-hidden="true">→</span>
+            <div>
+              <strong>Centric Tree</strong>
+              <p>Which associated molecules should we study alongside the target?</p>
+            </div>
+          </div>
+          <p>
+            The diagram compares research questions. The change from 20 to 8 false positives compares two
+            methylation panels, not two algorithms.
+          </p>
+          <p class="terms">
+            In a separate RNA study, sample source alone yielded AUC 1.000. With entire cohorts held out, AUC
+            was only 0–0.313. This calls for checking source and batch differences before advancing.
+            <a href="#cohorts">Review cohorts →</a>
+          </p>
+          <p class="privacy">
+            Project codes are masked for confidentiality. After signing an NDA, you can request a live
+            walkthrough of the full review records.
+          </p>
+        </section>
         <section id="map" class="collection">
           <div class="label">PDAC / Multi-omics</div>
           <h2>Five molecules from the pancreatic cancer multi-omics analysis</h2>
