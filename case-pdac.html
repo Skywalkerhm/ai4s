@@ -3,11 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>胰腺癌标志物、靶点与小分子筛选 | AIScience</title>
+    <title>胰腺癌 DNA 甲基化标志物与靶点筛选案例 | AIScience</title>
     <meta
       name="description"
-      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
+      content="在 688 份验证样本中，比较两组胰腺导管腺癌 DNA 甲基化标志物，假阳性从 20 份降至 8 份。另查看候选靶点与生存时间的关联，以及 25 个小分子候选的评估结果。"
     />
+    <meta name="keywords" content="胰腺导管腺癌, PDAC, DNA 甲基化标志物, CpG 位点, 多组学分析, 小分子筛选" />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/case-pdac.html" />
     <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/case-pdac.html" />
@@ -17,23 +18,67 @@
     <meta property="og:site_name" content="AIScience" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/case-pdac.html" />
-    <meta property="og:title" content="胰腺癌标志物、靶点与小分子筛选 | AIScience" />
+    <meta property="og:title" content="胰腺癌 DNA 甲基化标志物与靶点筛选案例 | AIScience" />
     <meta
       property="og:description"
-      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
+      content="在 688 份验证样本中，比较两组胰腺导管腺癌 DNA 甲基化标志物，假阳性从 20 份降至 8 份。另查看候选靶点与生存时间的关联，以及 25 个小分子候选的评估结果。"
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="胰腺癌标志物、靶点与小分子筛选 | AIScience" />
+    <meta name="twitter:title" content="胰腺癌 DNA 甲基化标志物与靶点筛选案例 | AIScience" />
     <meta
       name="twitter:description"
-      content="在同一验证集中比较两组胰腺癌标志物，假阳性从 20 份降至 8 份。另为候选靶点推荐 25 个化合物，对其中 7 个完成多轮计算复核。"
+      content="在 688 份验证样本中，比较两组胰腺导管腺癌 DNA 甲基化标志物，假阳性从 20 份降至 8 份。另查看候选靶点与生存时间的关联，以及 25 个小分子候选的评估结果。"
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="site.css" />
     <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/case-pdac.html#webpage",
+            "name": "胰腺癌 DNA 甲基化标志物与靶点筛选案例 | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/case-pdac.html",
+            "description": "在 688 份验证样本中，比较两组胰腺导管腺癌 DNA 甲基化标志物，假阳性从 20 份降至 8 份。另查看候选靶点与生存时间的关联，以及 25 个小分子候选的评估结果。",
+            "inLanguage": "zh-CN",
+            "keywords": ["胰腺导管腺癌", "PDAC", "DNA 甲基化标志物", "CpG 位点", "多组学分析", "小分子筛选"],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "胰腺癌标志物验证与小分子筛选",
+                  "item": "https://skywalkerhm.github.io/ai4s/case-pdac.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body id="top">
     <a class="skip" href="#main">跳到正文</a>
@@ -75,9 +120,9 @@
             </a>
           </div>
           <div class="label">Project / PDAC</div>
-          <h1>胰腺癌标志物、靶点与小分子筛选</h1>
+          <h1>胰腺癌标志物验证与小分子筛选</h1>
           <p>
-            这个胰腺导管腺癌（PDAC）项目回答了两个问题。哪组标志物更能区分阳性和阴性样本？围绕候选靶点
+            在胰腺导管腺癌（PDAC）研究中，哪组 DNA 甲基化标志物更能区分阳性和阴性样本？围绕候选靶点
             PXXD1，哪些小分子值得先测？我们比较了两组标志物，并为该靶点推荐了 25 个化合物。
           </p>
         </div>
@@ -125,7 +170,7 @@
         </article>
         <section id="panels" class="collection">
           <div class="label">标志物验证集 · 688 份样本</div>
-          <h2>两组标志物的验证结果</h2>
+          <h2>两组 DNA 甲基化标志物的验证结果</h2>
           <p>
             两组标志物分别包含 12 个和 25 个 DNA 甲基化位点（CpG）。AUC
             衡量标志物区分阳性与阴性样本的能力。敏感性是 85 份阳性样本中正确识别的比例，特异性是 603
@@ -166,7 +211,7 @@
         </section>
         <section id="map" class="collection">
           <div class="label">PDAC / Multi-omics</div>
-          <h2>五个疾病相关分子的研究线索</h2>
+          <h2>胰腺癌多组学分析中的五个关联分子</h2>
           <p>
             每行列出一个分子的脱敏代号、相关研究方向，以及该分子表达水平与相应 DNA
             甲基化信号的相关系数。正值表示两者同向变化，负值表示反向变化。横线表示图中未列出数值。
@@ -219,7 +264,7 @@
             <a href="assets/cases/pdac-survival-readout.png" target="_blank" rel="noopener">
               <img
                 src="assets/cases/pdac-survival-readout.png"
-                alt="原项目生存曲线，高表达组的生存曲线在多数观察期低于低表达组"
+                alt="TCGA-PAAD 胰腺癌队列中 PXXD1 高表达组与低表达组的生存曲线"
               />
               <span>查看原图 ↗</span>
             </a>

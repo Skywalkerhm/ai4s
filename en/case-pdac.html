@@ -3,10 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pancreatic cancer markers, targets and compounds | AIScience</title>
+    <title>Pancreatic Cancer DNA Methylation Biomarkers | AIScience</title>
     <meta
       name="description"
-      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
+      content="Compare two DNA methylation panels for pancreatic cancer in 688 samples. Review the survival association for a candidate target and a shortlist of 25 compounds."
+    />
+    <meta
+      name="keywords"
+      content="pancreatic ductal adenocarcinoma, PDAC, DNA methylation biomarkers, CpG panels, multi-omics analysis, compound screening"
     />
     <meta name="theme-color" content="#071218" />
     <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/case-pdac.html" />
@@ -17,23 +21,74 @@
     <meta property="og:site_name" content="AIScience" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/case-pdac.html" />
-    <meta property="og:title" content="Pancreatic cancer markers, targets and compounds | AIScience" />
+    <meta property="og:title" content="Pancreatic Cancer DNA Methylation Biomarkers | AIScience" />
     <meta
       property="og:description"
-      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
+      content="Compare two DNA methylation panels for pancreatic cancer in 688 samples. Review the survival association for a candidate target and a shortlist of 25 compounds."
     />
     <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Pancreatic cancer markers, targets and compounds | AIScience" />
+    <meta name="twitter:title" content="Pancreatic Cancer DNA Methylation Biomarkers | AIScience" />
     <meta
       name="twitter:description"
-      content="Two marker panels yielded 20 and 8 false positives in the same PDAC validation set. We also prioritized 25 compounds and ran repeated computational checks on 7."
+      content="Compare two DNA methylation panels for pancreatic cancer in 688 samples. Review the survival association for a candidate target and a shortlist of 25 compounds."
     />
     <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../site.css" />
     <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/en/case-pdac.html#webpage",
+            "name": "Pancreatic Cancer DNA Methylation Biomarkers | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/en/case-pdac.html",
+            "description": "Compare two DNA methylation panels for pancreatic cancer in 688 samples. Review the survival association for a candidate target and a shortlist of 25 compounds.",
+            "inLanguage": "en",
+            "keywords": [
+              "pancreatic ductal adenocarcinoma",
+              "PDAC",
+              "DNA methylation biomarkers",
+              "CpG panels",
+              "multi-omics analysis",
+              "compound screening"
+            ],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Pancreatic cancer biomarkers and compound screening",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/case-pdac.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body id="top">
     <a class="skip" href="#main">Skip to content</a>
@@ -75,9 +130,9 @@
             </a>
           </div>
           <div class="label">Project / PDAC</div>
-          <h1>Pancreatic cancer markers, targets and compounds</h1>
+          <h1>Pancreatic cancer biomarkers and compound screening</h1>
           <p>
-            In this pancreatic ductal adenocarcinoma (PDAC) project, we compared two marker panels to see
+            In a pancreatic ductal adenocarcinoma (PDAC) study, we compared two DNA methylation panels to see
             which better distinguished positive from negative samples. We also shortlisted 25 compounds for
             the candidate target PXXD1.
           </p>
@@ -128,7 +183,7 @@
         </article>
         <section id="panels" class="collection">
           <div class="label">Validation set · 688 samples</div>
-          <h2>Results for both marker panels</h2>
+          <h2>Validation of two DNA methylation panels</h2>
           <p>
             The panels cover 12 and 25 DNA methylation sites (CpGs). AUC measures how well a panel separates
             the two groups. Sensitivity is the share of 85 positives identified correctly and specificity is
@@ -169,7 +224,7 @@
         </section>
         <section id="map" class="collection">
           <div class="label">PDAC / Multi-omics</div>
-          <h2>Five disease-associated signals</h2>
+          <h2>Five molecules from the pancreatic cancer multi-omics analysis</h2>
           <p>
             Each row shows a masked molecule ID, a research question and the correlation between expression
             and the corresponding DNA methylation signal. Positive values indicate changes in the same
@@ -223,7 +278,7 @@
             <a href="../assets/cases/pdac-survival-readout.png" target="_blank" rel="noopener">
               <img
                 src="../assets/cases/pdac-survival-readout.png"
-                alt="Original survival curves for the high- and low-expression groups"
+                alt="Survival curves for high and low PXXD1 expression in the TCGA-PAAD pancreatic cancer cohort"
               />
               <span>Full figure ↗</span>
             </a>

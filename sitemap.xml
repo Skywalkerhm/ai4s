@@ -1,34 +1,241 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/hero-lattice.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/4zeq-complex-v2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/mirror-pair.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1YCR-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1YCR-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/3LNZ-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/3LNZ-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/8ZYP-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/8ZYP-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1TTV-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1TTV-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/conformation-states-morph.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/en/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/hero-lattice.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/4zeq-complex-v2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/mirror-pair.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1YCR-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1YCR-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/3LNZ-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/3LNZ-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/8ZYP-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/8ZYP-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1TTV-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/replay/1TTV-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/conformation-states-morph.png</image:loc>
+    </image:image>
   </url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/capabilities.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/capabilities.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/case-pdac.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/case-pdac.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/virtual-cell.html</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell.html</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-distribution.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/why-aiscience.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/why-aiscience.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/capability-atlas.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
-  <url><loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-transfer.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/capabilities.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/capabilities.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/capabilities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/capabilities.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/capabilities.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/capabilities.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/capabilities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/capabilities.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/case-pdac.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/case-pdac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/case-pdac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/case-pdac.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/pdac-survival-readout.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/pdac-stage-readout.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/case-pdac.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/case-pdac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/case-pdac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/case-pdac.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/pdac-survival-readout.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/pdac-stage-readout.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/probability-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/enhancers-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/review-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/population-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/reference-zh.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/probability-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/enhancers-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/review-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/population-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/reference-en.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-transfer.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-distribution.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-distribution.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-distribution.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-distribution.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/capability-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/conformation-states-morph.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/capability-atlas.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/capability-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/conformation-states-morph.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/why-aiscience.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/why-aiscience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/why-aiscience.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/why-aiscience.html"/>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/why-aiscience.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/why-aiscience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/why-aiscience.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/why-aiscience.html"/>
+  </url>
 </urlset>
