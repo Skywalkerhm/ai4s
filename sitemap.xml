@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/"/>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/en/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/"/>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/virtual-cell.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
@@ -150,10 +150,13 @@
     <image:image>
       <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/reference-zh.svg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-scenarios-zh.svg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell.html"/>
@@ -174,6 +177,35 @@
     </image:image>
     <image:image>
       <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/reference-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-scenarios-en.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-scenarios-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-evidence-zh.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-scenarios-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-evidence-en.svg</image:loc>
     </image:image>
   </url>
   <url>

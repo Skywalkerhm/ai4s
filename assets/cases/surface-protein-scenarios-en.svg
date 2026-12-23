@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Three surface-protein phenotype generation scenarios</title>
+  <desc id="desc">Two observed guides can generate a third guide in the same condition, a guide in a new condition, or the response of a known guide in a new condition, producing a 20-protein surface phenotype and a risk radius.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <linearGradient id="gLime" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7f36b" stop-opacity=".26"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".02"/></radialGradient>
+    <radialGradient id="haloCyan"><stop stop-color="#6ddbf5" stop-opacity=".24"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".02"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8fa1a9"/></marker>
+  </defs>
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#grid)"/>
+  <text x="44" y="48" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="15" letter-spacing="2">SURFACE-PROTEIN PHENOTYPE GENERATION</text>
+  <text x="44" y="86" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="600">From two observed guides to an unseen surface-protein phenotype</text>
+  <line x1="44" y1="112" x2="1156" y2="112" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <!-- Scenario 01 -->
+  <g transform="translate(44 142)">
+    <rect width="350" height="298" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".24"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">01 / SAME CONDITION</text>
+    <text x="22" y="65" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">Complete a missing guide</text>
+    <circle cx="74" cy="132" r="34" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="74" y="127" text-anchor="middle" fill="#eef3ed" font-size="12">GUIDE A</text><text x="74" y="143" text-anchor="middle" fill="#6ddbf5" font-size="10">OBSERVED</text>
+    <circle cx="164" cy="132" r="34" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="164" y="127" text-anchor="middle" fill="#eef3ed" font-size="12">GUIDE B</text><text x="164" y="143" text-anchor="middle" fill="#6ddbf5" font-size="10">OBSERVED</text>
+    <path d="M105 132H235" stroke="#8fa1a9" stroke-width="2" marker-end="url(#arrow)"/>
+    <circle cx="282" cy="132" r="38" fill="url(#halo)" stroke="#c7f36b" filter="url(#glow)"/><text x="282" y="127" text-anchor="middle" fill="#eef3ed" font-size="12">GUIDE C</text><text x="282" y="143" text-anchor="middle" fill="#c7f36b" font-size="10">GENERATED</text>
+    <rect x="22" y="205" width="306" height="64" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+    <text x="38" y="230" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="12">OUTPUT</text>
+    <text x="38" y="252" fill="#eef3ed" font-size="14">20-protein phenotype + empirical risk radius</text>
+  </g>
+
+  <!-- Scenario 02 -->
+  <g transform="translate(425 142)">
+    <rect width="350" height="298" rx="18" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".24"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">02 / NEW CONDITION</text>
+    <text x="22" y="65" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">Predict an unseen guide</text>
+    <rect x="22" y="96" width="122" height="72" rx="13" fill="#071018" stroke="#6ddbf5" stroke-opacity=".35"/>
+    <text x="83" y="120" text-anchor="middle" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="11">SOURCE</text>
+    <text x="83" y="141" text-anchor="middle" fill="#eef3ed" font-size="14">CONTROL</text>
+    <path d="M149 132H198" stroke="#8fa1a9" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="206" y="96" width="122" height="72" rx="13" fill="url(#halo)" stroke="#c7f36b"/>
+    <text x="267" y="120" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="11">TARGET</text>
+    <text x="267" y="141" text-anchor="middle" fill="#eef3ed" font-size="13">IFNγ / CO-CULTURE</text>
+    <text x="22" y="201" fill="#93a3aa" font-size="13">Two observed guides + new condition → held-out guide</text>
+    <rect x="22" y="225" width="306" height="44" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+    <text x="38" y="252" fill="#eef3ed" font-size="14">Transfer guide effects across conditions</text>
+  </g>
+
+  <!-- Scenario 03 -->
+  <g transform="translate(806 142)">
+    <rect width="350" height="298" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".24"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">03 / KNOWN GUIDE · NEW CONTEXT</text>
+    <text x="22" y="65" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">Complete a new condition</text>
+    <circle cx="70" cy="122" r="28" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="70" y="127" text-anchor="middle" fill="#eef3ed" font-size="12">STATE 1</text>
+    <circle cx="70" cy="180" r="28" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="70" y="185" text-anchor="middle" fill="#eef3ed" font-size="12">STATE 2</text>
+    <path d="M103 151C145 151 142 151 176 151" fill="none" stroke="#8fa1a9" stroke-width="2" marker-end="url(#arrow)"/>
+    <circle cx="238" cy="151" r="42" fill="url(#halo)" stroke="#c7f36b" filter="url(#glow)"/><text x="238" y="146" text-anchor="middle" fill="#eef3ed" font-size="12">NEW STATE</text><text x="238" y="162" text-anchor="middle" fill="#c7f36b" font-size="10">GENERATED</text>
+    <rect x="22" y="225" width="306" height="44" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+    <text x="38" y="252" fill="#eef3ed" font-size="14">Predict the same guide in another condition</text>
+  </g>
+
+  <rect x="44" y="466" width="1112" height="58" rx="14" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+  <text x="66" y="491" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">COMMON OUTPUT</text>
+  <g transform="translate(238 481)">
+    <circle cx="0" cy="14" r="5" fill="#6ddbf5"/><circle cx="28" cy="5" r="5" fill="#6ddbf5"/><circle cx="55" cy="18" r="5" fill="#c7f36b"/><circle cx="84" cy="8" r="5" fill="#c7f36b"/><circle cx="112" cy="20" r="5" fill="#6ddbf5"/><circle cx="141" cy="7" r="5" fill="#c7f36b"/><circle cx="170" cy="18" r="5" fill="#6ddbf5"/><circle cx="199" cy="9" r="5" fill="#c7f36b"/><circle cx="228" cy="20" r="5" fill="#6ddbf5"/><circle cx="257" cy="8" r="5" fill="#c7f36b"/>
+  </g>
+  <text x="530" y="500" fill="#eef3ed" font-size="15">179 targets · 20 proteins · 3 conditions · queryable phenotypes</text>
+  <circle cx="1078" cy="495" r="19" fill="none" stroke="#c7f36b" stroke-width="4" stroke-dasharray="2 4"/><text x="1078" y="500" text-anchor="middle" fill="#c7f36b" font-size="12">RISK</text>
+</svg>

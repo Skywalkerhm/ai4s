@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Surface-Protein Phenotype Generation from Two Guides | AIScience</title>
+    <meta
+      name="description"
+      content="Given two observed guides, generate a 20-protein surface phenotype for an unseen guide or a new condition. 179 perturbation targets, 3 conditions, 6,444 held-guide validations and 26/30 on-target directional agreement."
+    />
+    <meta
+      name="keywords"
+      content="virtual cell, surface-protein phenotype, single-cell perturbation, guide RNA, CRISPR screen, protein response prediction, immune microenvironment, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link
+      rel="canonical"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:url"
+      content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"
+    />
+    <meta
+      property="og:title"
+      content="Surface-Protein Phenotype Generation from Two Guides | AIScience"
+    />
+    <meta
+      property="og:description"
+      content="Given two observed guides, generate a 20-protein surface phenotype for an unseen guide or a new condition. 179 perturbation targets, 3 conditions, 6,444 held-guide validations and 26/30 on-target directional agreement."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Surface-Protein Phenotype Generation from Two Guides | AIScience"
+    />
+    <meta
+      name="twitter:description"
+      content="Given two observed guides, generate a 20-protein surface phenotype for an unseen guide or a new condition. 179 perturbation targets, 3 conditions, 6,444 held-guide validations and 26/30 on-target directional agreement."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html#webpage",
+            "name": "Surface-Protein Phenotype Generation from Two Guides | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html",
+            "description": "Given two observed guides, generate a 20-protein surface phenotype for an unseen guide or a new condition. 179 perturbation targets, 3 conditions, 6,444 held-guide validations and 26/30 on-target directional agreement.",
+            "inLanguage": "en",
+            "keywords": [
+              "virtual cell",
+              "surface-protein phenotype",
+              "single-cell perturbation",
+              "guide RNA",
+              "CRISPR screen",
+              "protein response prediction",
+              "immune microenvironment"
+            ],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Virtual cells and single-cell perturbation prediction",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Surface-protein phenotype generation",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="../en/index.html#top">
+          <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-protein.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">
+          Contact
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              Back to virtual cell studies
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / Surface-protein phenotypes</div>
+          <h1>From two observed guides, generate a new surface-protein phenotype</h1>
+          <p>
+            In a CRISPR screen, a guide directs the perturbation to one target gene. A surface-protein
+            phenotype is the response of 20 cell-surface proteins — how much each rises or falls. Given two
+            guides measured in the same condition, we can generate that phenotype for a guide that has not
+            been measured, or carry the response into a new culture or stimulation condition.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#scenarios">
+            Three generation scenarios
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#evidence">
+            Scale and validation
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#biology">
+            Biological coherence
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#uses">
+            Research uses
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#scope">
+            Current coverage
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <article class="story restored" id="scenarios">
+          <div class="narrative">
+            <div class="label">01 / Three generation scenarios</div>
+            <h2>One phenotype layer, three practical questions</h2>
+            <p>
+              Experiments rarely cover every guide in every condition. With two observed guides in one
+              condition, we can generate the full phenotype for a third, unmeasured guide. We can also use
+              observed conditions to predict an unseen guide in a new environment, or complete a third
+              condition for a guide already measured in two.
+            </p>
+            <div class="facts">
+              <div>
+                <b>1,611 folds</b>
+                <span>Same condition: two observed guides → the full 20-protein phenotype of a third, unseen guide</span>
+              </div>
+              <div>
+                <b>3,222 folds</b>
+                <span>Cross-condition: two guides in a known condition → an unseen guide in a new condition</span>
+              </div>
+              <div>
+                <b>1,611 folds</b>
+                <span>New condition: a known guide in two states → its phenotype in a third condition</span>
+              </div>
+            </div>
+            <a class="more" href="#evidence">
+              See scale and held-guide validation
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="../assets/cases/surface-protein-scenarios-en.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="Two observed guides can complete a third guide in the same condition, predict an unseen guide in a new condition, or complete a third condition for a known guide, all producing a 20-protein phenotype and a risk radius"
+                src="../assets/cases/surface-protein-scenarios-en.svg"
+              />
+              <span>View full image ↗</span>
+            </a>
+            <figcaption>
+              Research illustration · three generation routes share one 20-protein phenotype and risk radius
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="evidence">
+          <div class="narrative">
+            <div class="label">02 / Scale and validation</div>
+            <h2>6,444 held-guide validations behind the generator</h2>
+            <p>
+              The capability spans 179 perturbation targets, 20 surface proteins and 3 conditions. For every
+              test, we held out the guide whose phenotype we wanted to predict, generated it from the
+              remaining observations, and compared the result with the measurement. Across all three
+              scenarios, we ran 6,444 such validations. Each generation also reports a risk radius for that
+              prediction.
+            </p>
+            <div class="facts">
+              <div>
+                <b>6,444</b>
+                <span>held-guide validations across the three generation scenarios</span>
+              </div>
+              <div>
+                <b>~90%</b>
+                <span>empirical risk coverage, calibrated separately for each scenario</span>
+              </div>
+              <div>
+                <b>3 types</b>
+                <span>all scenarios passed point-prediction and task-isolated validation</span>
+              </div>
+            </div>
+            <a class="more" href="#biology">
+              See the biological coherence of generated phenotypes
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="../assets/cases/surface-protein-evidence-en.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="Evidence graphic showing 179 targets, 20 surface proteins and 3 conditions, 6,444 held-guide validations, about 90 percent empirical coverage, and 26 of 30 directly measured target proteins agreeing in direction"
+                src="../assets/cases/surface-protein-evidence-en.svg"
+              />
+              <span>View full image ↗</span>
+            </a>
+            <figcaption>
+              Research illustration · scale, held-guide validation, risk coverage and on-target directional coherence
+            </figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="biology">
+          <div class="label">03 / Biological coherence</div>
+          <h2>It recovers not only numbers, but the direction of the target protein</h2>
+          <p>
+            A phenotype vector can look close overall and still miss what a perturbation actually does. We
+            therefore checked 10 perturbation targets whose directly corresponding surface protein was
+            measured, across 3 conditions: 30 entries in total. Predicted directions agreed with observations
+            in most entries, and the directly perturbed target protein usually appeared among the proteins
+            that dropped the most.
+          </p>
+          <div class="facts">
+            <div>
+              <b>26 / 30</b>
+              <span>direct target proteins changed in the predicted direction</span>
+            </div>
+            <div>
+              <b>22 / 30</b>
+              <span>direct target proteins ranked among the three strongest predicted decreases</span>
+            </div>
+            <div>
+              <b>0.707</b>
+              <span>observed–predicted Pearson correlation across 10 direct targets × 3 conditions</span>
+            </div>
+            <div>
+              <b>15 / 15</b>
+              <span>immune-stimulation marker directions all agree: 5 pathway targets × 3 surface markers</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / Research uses</div>
+          <h2>How teams can use the surface-protein phenotype generator</h2>
+          <p>
+            It fits before wet-lab work: decide which missing guide to fill first, which condition to compare
+            next, and which perturbation–condition pairs deserve experimental follow-up.
+          </p>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>01 / Fill missing guides</span>
+                <span>Same condition</span>
+              </div>
+              <h3>Generate the guide you have not measured yet</h3>
+              <p>
+                With two guides observed in one condition, generate the full 20-protein phenotype for a third
+                guide and place it directly beside the existing measurements.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>02 / Across conditions</span>
+                <span>New condition</span>
+              </div>
+              <h3>See a new environment before running it</h3>
+              <p>
+                Use observations from known conditions to predict how an unseen guide changes the 20 surface
+                proteins under a new culture or stimulation condition, and decide which condition to test
+                first.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>03 / Complete conditions</span>
+                <span>Known guide</span>
+              </div>
+              <h3>Explore a third condition with a guide you already know</h3>
+              <p>
+                Given one guide measured in two conditions, generate its full phenotype in a third condition
+                to fill in a control or treatment arm.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>04 / Prioritize</span>
+                <span>Before wet lab</span>
+              </div>
+              <h3>Point experimental resources to stronger combinations</h3>
+              <p>
+                Rank perturbations and conditions by the generated phenotype together with its risk radius,
+                putting combinations with clear responses and stronger support first in line.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="scope">
+          <div class="label">05 / Current coverage</div>
+          <h2>What this phenotype layer covers today</h2>
+          <p>
+            The capability focuses on 20 cell-surface proteins across 179 perturbation targets and 3
+            conditions — Control, IFNγ and Co-culture — from one public surface-protein perturbation cohort.
+            All three generation scenarios have been validated with held-out guides and calibrated empirical
+            risk radii.
+          </p>
+          <p>
+            Next, we are extending the same framework to independent cohorts, more surface proteins and more
+            immune microenvironments, so teams can compare perturbation responses across a wider range of
+            cell states.
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">
+            Back to virtual cell studies
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="virtual-cell-transfer.html">
+            Cross-cell-line drug and gene perturbation responses
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="virtual-cell-distribution.html">
+            Single-cell heterogeneity in patient-derived organoids
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss your project</h2>
+            <p>Tell us about your research question, available data and the decision you want to make.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            Overview
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="capability-atlas.html">
+            Deliverables
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            Partnerships
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="../en/index.html#top">
+            <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

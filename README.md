@@ -6,10 +6,14 @@
 
 [项目交付清单](https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html) · [项目案例](https://skywalkerhm.github.io/ai4s/#cases) · [虚拟细胞研究](https://skywalkerhm.github.io/ai4s/virtual-cell.html) · [联系团队](https://skywalkerhm.github.io/ai4s/#contact)
 
+虚拟细胞延伸能力：[表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成 20 个表面蛋白的完整响应。
+
 ## English
 
 We help life science teams prioritize disease targets, assess binding sites and select small molecules and peptides for testing.
 
 [Deliverables](https://skywalkerhm.github.io/ai4s/en/capability-atlas.html) · [Projects](https://skywalkerhm.github.io/ai4s/en/#cases) · [Virtual cell research](https://skywalkerhm.github.io/ai4s/en/virtual-cell.html) · [Contact](https://skywalkerhm.github.io/ai4s/en/#contact)
+
+Virtual-cell extension: [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface response from two observed guides.
 
 Contact the team before commercial reuse of branding, case material or figures.

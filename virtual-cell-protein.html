@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>表面蛋白表型生成｜两条 guide 预测 20 维蛋白响应 | AIScience</title>
+    <meta
+      name="description"
+      content="给定两条已知 guide，生成未见 guide 的 20 维表面蛋白表型。覆盖 179 个扰动靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向一致 26/30。"
+    />
+    <meta
+      name="keywords"
+      content="虚拟细胞, 表面蛋白表型, 单细胞扰动, guide RNA, CRISPR 筛选, 蛋白响应预测, 免疫微环境, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html" />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html" />
+    <meta property="og:title" content="表面蛋白表型生成｜两条 guide 预测 20 维蛋白响应 | AIScience" />
+    <meta
+      property="og:description"
+      content="给定两条已知 guide，生成未见 guide 的 20 维表面蛋白表型。覆盖 179 个扰动靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向一致 26/30。"
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="表面蛋白表型生成｜两条 guide 预测 20 维蛋白响应 | AIScience" />
+    <meta
+      name="twitter:description"
+      content="给定两条已知 guide，生成未见 guide 的 20 维表面蛋白表型。覆盖 179 个扰动靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向一致 26/30。"
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html#webpage",
+            "name": "表面蛋白表型生成｜两条 guide 预测 20 维蛋白响应 | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html",
+            "description": "给定两条已知 guide，生成未见 guide 的 20 维表面蛋白表型。覆盖 179 个扰动靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向一致 26/30。",
+            "inLanguage": "zh-CN",
+            "keywords": [
+              "虚拟细胞",
+              "表面蛋白表型",
+              "单细胞扰动",
+              "guide RNA",
+              "CRISPR 筛选",
+              "蛋白响应预测",
+              "免疫微环境"
+            ],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "虚拟细胞与单细胞扰动响应预测",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "表面蛋白表型生成",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top">
+          <img src="assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-protein.html" lang="en">EN</a>
+        <a class="contact" href="#contact">
+          联系我们
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              返回虚拟细胞研究
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / Surface-protein phenotypes</div>
+          <h1>
+            从两条已知 guide，<br /><span class="nowrap">生成新的</span><wbr /><span class="nowrap"
+              >表面蛋白表型</span
+            >
+          </h1>
+          <p>
+            在 CRISPR 筛选中，guide 用来定位一个目标基因；表面蛋白表型是 20
+            个细胞表面蛋白各自升高或降低的幅度。同一条件下已经测过两条 guide 时，我们可以为一条还没有测过的
+            guide 生成完整表型，也能把结果迁移到新的培养或刺激条件。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#scenarios">
+            三种生成场景
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#evidence">
+            规模与验证
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#biology">
+            生物学一致性
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#uses">
+            研究用途
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#scope">
+            当前覆盖
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <article class="story restored" id="scenarios">
+          <div class="narrative">
+            <div class="label">01 / 三种生成场景</div>
+            <h2>一套表型，回答三类真实问题</h2>
+            <p>
+              实验通常只覆盖一部分组合：同一条件只测了两条 guide，或者某个 guide
+              只在一个环境下测过。我们的生成器从已有观测出发，补全缺失的那一格。
+            </p>
+            <div class="facts">
+              <div>
+                <b>1,611 折</b>
+                <span>同条件补齐：两条已知 guide → 第三条未见 guide 的完整 20 维表型</span>
+              </div>
+              <div>
+                <b>3,222 折</b>
+                <span>跨条件预测：已知条件的两条 guide → 新条件下未见 guide 的表型</span>
+              </div>
+              <div>
+                <b>1,611 折</b>
+                <span>补全新条件：同一 guide 的两种状态 → 第三种条件下的表型</span>
+              </div>
+            </div>
+            <a class="more" href="#evidence">
+              看规模与留出验证
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="assets/cases/surface-protein-scenarios-zh.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="两条可见 guide 可以补齐同条件的第三条 guide、预测未见 guide 在新条件下的表型，或从一个已知 guide 的两种状态补全第三种条件，统一输出 20 维表面蛋白表型和风险半径"
+                src="assets/cases/surface-protein-scenarios-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 三种生成入口共享同一套 20 维表型与风险半径</figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="evidence">
+          <div class="narrative">
+            <div class="label">02 / 规模与验证</div>
+            <h2>不是概念演示，是 6,444 次留出验证</h2>
+            <p>
+              能力覆盖 179 个扰动靶点、20 个表面蛋白和 3
+              种条件。每一次验证，我们都把真正要预测的那条 guide
+              留出来，只用其余观测生成它的表型，再与实测数据核对。三类场景合计完成 6,444
+              次这样的留出验证；每次生成还会同时给出本次预测的风险半径。
+            </p>
+            <div class="facts">
+              <div>
+                <b>6,444</b>
+                <span>三类生成场景合计的留出 guide 验证次数</span>
+              </div>
+              <div>
+                <b>约 90%</b>
+                <span>经验风险覆盖，三类场景分别校准</span>
+              </div>
+              <div>
+                <b>3 类</b>
+                <span>生成场景全部完成点预测与任务隔离验证</span>
+              </div>
+            </div>
+            <a class="more" href="#biology">
+              看生成结果的生物学一致性
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="assets/cases/surface-protein-evidence-zh.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="证据图显示 179 个靶点、20 个表面蛋白、3 种条件，三类任务共 6,444 次留出验证，经验覆盖约 90%，30 个直接靶蛋白条目中 26 个方向一致"
+                src="assets/cases/surface-protein-evidence-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 规模、留出验证、风险覆盖与直接靶蛋白方向一致性</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="biology">
+          <div class="label">03 / 生物学一致性</div>
+          <h2>生成的不只是数字向量，也保留靶蛋白的作用方向</h2>
+          <p>
+            一组数字整体接近实测，仍可能错过扰动真正作用在哪里。我们专门检查了可以直接测量对应表面蛋白的
+            10 个扰动靶点、3 种条件，共 30
+            个条目。模型预测的变化方向与实测多数一致，也通常把被扰动的靶蛋白本身排到下降最明显的位置。
+          </p>
+          <div class="facts">
+            <div>
+              <b>26 / 30</b>
+              <span>直接靶蛋白的预测方向与观测方向一致</span>
+            </div>
+            <div>
+              <b>22 / 30</b>
+              <span>直接靶蛋白进入预测下降最明显的前三项</span>
+            </div>
+            <div>
+              <b>0.707</b>
+              <span>10 个直接靶蛋白 × 3 种条件的观测—预测 Pearson 相关</span>
+            </div>
+            <div>
+              <b>15 / 15</b>
+              <span>免疫刺激标记程序方向全部一致：5 个通路靶点 × 3 个表面标记</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / 研究用途</div>
+          <h2>可以怎样用这套表面蛋白表型生成器？</h2>
+          <p>
+            它适合放在湿实验之前，帮助团队决定先补哪条 guide、先比较哪个条件，以及哪些组合值得进入实验。
+          </p>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>01 / 补齐缺失 guide</span>
+                <span>同条件</span>
+              </div>
+              <h3>把没做的那条 guide 先补出来</h3>
+              <p>
+                同一条件下已有两条 guide
+                的实测表型时，为第三条 guide 生成完整的 20 维表面蛋白响应，直接放进同一张比较表。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>02 / 跨环境预测</span>
+                <span>新条件</span>
+              </div>
+              <h3>先看换一个环境会怎样</h3>
+              <p>
+                根据已有条件下的观测，预测未见 guide
+                在新的培养或刺激条件下的表面蛋白变化，帮助决定先做哪一个条件。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>03 / 补全新条件</span>
+                <span>已知 guide</span>
+              </div>
+              <h3>用一个已知 guide 探索第三种条件</h3>
+              <p>
+                已知同一 guide
+                在两种条件下的状态，生成第三种条件下的完整表型，补齐对照或处理条件。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>04 / 候选优先级</span>
+                <span>湿实验前</span>
+              </div>
+              <h3>把实验资源投向更值得验证的组合</h3>
+              <p>
+                把生成的表面表型与风险半径一起排序，优先选择响应明确、证据更充分的扰动和条件组合进入湿实验。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="scope">
+          <div class="label">05 / 当前覆盖</div>
+          <h2>这套表型层现在覆盖什么？</h2>
+          <p>
+            目前能力聚焦细胞表面的 20 个蛋白，基于同一公开表面蛋白扰动队列的 179 个扰动靶点和 3
+            种条件：Control、IFNγ 与 Co-culture。三类生成场景都已完成留出 guide 验证，并分别校准经验风险半径。
+          </p>
+          <p>
+            下一步，我们会把同一套生成框架扩展到新的独立队列、更多表面蛋白和更多免疫微环境，让研究者在更广的细胞状态空间中比较扰动响应。
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">
+            返回虚拟细胞研究
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="virtual-cell-transfer.html">
+            跨细胞系的药物响应与基因扰动
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="virtual-cell-distribution.html">
+            患者来源类器官的细胞异质性分析
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>聊聊你的研究项目</h2>
+            <p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p>
+          </div>
+          <address>
+            <strong>刘先生</strong>
+            <small>联合创始人 / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>黄先生</strong>
+            <small>联合创始人</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            研发概览
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="docs/capability-atlas.html">
+            交付清单
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            合作方式
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top">
+            <img src="assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

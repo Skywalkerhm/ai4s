@@ -2203,6 +2203,34 @@ dialog img[src$=".svg"] {
   }
 }
 
+/* Surface-protein phenotype extension: a distinct capability layer below the six core studies. */
+.story.extension {
+  margin: 18px 0 8px;
+  padding: clamp(30px, 3.6vw, 54px);
+  border: 1px solid #2a4a4c;
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 88% 16%, rgba(199, 243, 107, 0.1), transparent 42%),
+    linear-gradient(135deg, #0b2027, #08161d 65%);
+}
+.story.extension .label {
+  color: var(--lime);
+}
+.story.extension .result-image a {
+  border: 1px solid #26444a;
+}
+.quick .extension-link {
+  color: var(--mint);
+}
+.nowrap {
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .story.extension {
+    padding: 28px 22px;
+  }
+}
+
 /* Capabilities and the quality questions behind each deliverable. */
 .route-heading {
   padding: 24px 0;
