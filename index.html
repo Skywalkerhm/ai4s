@@ -163,12 +163,12 @@
                 <div class="focus-key">A / VIRTUAL CELL</div>
                 <h2>虚拟细胞工作台</h2>
                 <p>
-                  哪些细胞会响应，预测有多可靠？我们比较单细胞响应分布，核对概率校准和跨细胞系迁移表现，找出患者来源类器官（PDO）中反应不同的细胞群，并生成带三类可信半径、覆盖 230 个扰动靶点的 20 维表面蛋白虚拟细胞；进一步从 RNA 扰动程序预测 13 个表面蛋白，返回分队列风险半径与稳定通路线索。
+                  给定一种扰动，生成一群各有差异的细胞响应；为未见靶点补齐概率与区间；从增强子扰动定位顺式候选；再用两条已知 guide 生成 20 维表面蛋白表型与虚拟细胞群体。给定 RNA 扰动程序，还可生成 13 个表面蛋白响应，并返回风险半径与通路线索。
                 </p>
                 <div class="text-links">
-                  <a href="virtual-cell.html#benchmarks">查看四组评估 →</a>
-                  <a href="#workbench">六项研究 →</a>
-                  <a href="virtual-cell-rna-protein.html">RNA → 13 蛋白 →</a>
+                  <a href="#workbench">六项能力 →</a>
+                  <a href="virtual-cell.html#capabilities">能力总览 →</a>
+                  <a href="virtual-cell-rna-protein.html">RNA → 表面蛋白 →</a>
                   <a href="virtual-cell-protein-population.html">表面蛋白虚拟细胞 →</a>
                 </div>
               </article>
@@ -2169,62 +2169,62 @@
       <section class="wrap">
         <section id="workbench" class="collection">
           <div class="label">Virtual Cell Workbench</div>
-          <h2>六项虚拟细胞与单细胞扰动研究</h2>
-          <p>从预测细胞反应到核对实测结果，选择一项研究，查看图示、对照和研究结论。</p>
+          <h2>虚拟细胞现在能做什么</h2>
+          <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
           <div class="tiles">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
                 <small>01</small>
-                <h3>单细胞响应分布</h3>
-                <p>THP-1 · 90 组同实验参考、72 项跨批次任务</p>
+                <h3>连续单细胞扰动生成</h3>
+                <p>给定一种扰动，生成细胞群体的完整响应和个体差异</p>
               </div>
             </a>
             <a href="virtual-cell.html#completion">
               <img src="assets/cases/probability-zh.svg" alt="" />
               <div>
                 <small>02</small>
-                <h3>新靶点的响应概率</h3>
-                <p>90% 区间实际覆盖率 89.92%</p>
+                <h3>未见靶点的概率响应补全</h3>
+                <p>补齐响应概率、预测区间与优先复核条件</p>
               </div>
             </a>
             <a href="virtual-cell.html#mechanism">
               <img src="assets/cases/enhancers-zh.svg" alt="" />
               <div>
                 <small>03</small>
-                <h3>增强子扰动效应复核</h3>
-                <p>已复核效应中，96% 的变化方向一致</p>
+                <h3>增强子扰动与顺式候选定位</h3>
+                <p>读出基因变化方向与效应量，排序距离增强子更近的候选</p>
               </div>
             </a>
-            <a href="virtual-cell.html#governance">
-              <img src="assets/cases/review-zh.svg" alt="" />
+            <a href="virtual-cell-protein.html">
+              <img src="assets/cases/surface-protein-scenarios-zh.svg" alt="" />
               <div>
                 <small>04</small>
-                <h3>研究结果可靠性评估</h3>
-                <p>哪些结论已有数据支持，哪些需要补测？</p>
+                <h3>未见 guide 的表面蛋白表型生成</h3>
+                <p>两条已知 guide，生成第三条未见 guide 的 20 维响应</p>
               </div>
             </a>
-            <a href="virtual-cell.html#distribution-generation">
-              <img src="assets/cases/population-zh.svg" alt="" />
+            <a href="virtual-cell-protein-population.html">
+              <img src="assets/cases/surface-protein-population-zh.svg" alt="" />
               <div>
                 <small>05</small>
-                <h3>虚拟细胞群体差异</h3>
-                <p>K562 第 13 天 · 单基因分布误差较基线降低 26.42%</p>
+                <h3>表面蛋白虚拟细胞群体</h3>
+                <p>从两条 guide 生成各有差异的细胞群，附带三类可信半径</p>
               </div>
             </a>
-            <a href="virtual-cell.html#quality-retrieval">
-              <img src="assets/cases/reference-zh.svg" alt="" />
+            <a href="virtual-cell-rna-protein.html">
+              <img src="assets/cases/rna-protein-triple-zh.svg" alt="" />
               <div>
                 <small>06</small>
-                <h3>真实细胞参照</h3>
-                <p>对照 K562 第 7 天和第 13 天的实测数据</p>
+                <h3>RNA 到表面蛋白响应</h3>
+                <p>从 RNA 扰动程序生成 13 个蛋白响应、风险半径与通路线索</p>
               </div>
             </a>
           </div>
         </section>
         <article class="story restored extension" id="rna-protein">
           <div class="narrative">
-            <div class="label">Extension / RNA-to-protein response</div>
+            <div class="label">RNA-to-protein response</div>
             <h2>一份 RNA 扰动程序，预测 13 个表面蛋白，并给出风险半径与通路线索</h2>
             <p>
               给定靶点的 RNA
@@ -2233,7 +2233,7 @@
             </p>
             <div class="facts">
               <div><b>1,132 任务</b><span>1,090 个靶点 · 13 个表面蛋白</span></div>
-              <div><b>−11.4%</b><span>留出任务 RMSE · 中位蛋白 Pearson 0.410</span></div>
+              <div><b>−11.4%</b><span>蛋白响应误差 · 中位蛋白 Pearson 0.410</span></div>
               <div><b>89.4%</b><span>13 蛋白联合风险半径的经验覆盖</span></div>
             </div>
             <a class="more" href="virtual-cell-rna-protein.html">
@@ -2254,7 +2254,7 @@
         </article>
         <article class="story restored extension" id="surface-protein-phenotype">
           <div class="narrative">
-            <div class="label">Extension / Surface-protein phenotype generation</div>
+            <div class="label">Surface-protein phenotype generation</div>
             <h2>两条已知 guide，生成一条未见 guide 的 20 维表面蛋白表型</h2>
             <p>
               同一条件已测两条 guide，就能为第三条未见 guide 生成 20
@@ -2284,11 +2284,11 @@
         </article>
         <article class="story restored extension" id="rna-surface-population">
           <div class="narrative">
-            <div class="label">Extension / RNA-conditioned surface-protein population</div>
+            <div class="label">RNA-conditioned surface-protein population</div>
             <h2>从 RNA 扰动程序，生成 RNA 条件化的 61 维表面蛋白虚拟群体</h2>
             <p>
               给定 RNA 扰动程序与真实配对 NTC 表面蛋白参照，生成同时包含均值、单细胞边际、蛋白关联和 61
-              维联合形状的虚拟群体。887 个 held-guide 任务中，均值 RMSE 降低 13.1%，边际 W1 降低
+              维联合形状的虚拟群体。887 个验证任务中，均值 RMSE 降低 13.1%，边际 W1 降低
               7.2%，联合投影降低 11.2%，协方差误差降低 23.6%；81.0% 的靶点四项指标同时改善。
             </p>
             <div class="facts">
@@ -2308,12 +2308,12 @@
         </article>
         <article class="story restored extension" id="thermodynamic-transport">
           <div class="narrative">
-            <div class="label">Extension / Physically consistent reference transport</div>
-            <h2>不重造每个细胞，把真实参照细胞温和移向预测状态</h2>
+            <div class="label">Physically consistent reference transport</div>
+            <h2>把真实参照细胞温和移向预测状态</h2>
             <p>
               给定 RNA 扰动程序，从真实 NTC 单细胞参照池中温和选择更接近目标状态的真实细胞。887
-              个 held-guide 任务中，均值 RMSE 降低 8.62%，单细胞边际 W1 降低 7.69%，中位有效样本量仍保持
-              97.6%；预测投影与 held-guide 真实投影相关 0.568。
+              个验证任务中，均值 RMSE 降低 8.62%，单细胞边际 W1 降低 7.69%，中位有效样本量仍保持
+              97.6%；预测投影与真实投影相关 0.568。
             </p>
             <div class="facts">
               <div><b>0.914×</b><span>均值 RMSE 相对均匀 NTC</span></div>
@@ -2332,7 +2332,7 @@
         </article>
         <article class="story restored extension" id="protein-phenotypes">
           <div class="narrative">
-            <div class="label">Extension / Surface-protein virtual cells</div>
+            <div class="label">Surface-protein virtual cells</div>
             <h2>
               两条已知 guide，<span class="nowrap">生成一群</span>各有差异的表面蛋白虚拟细胞
             </h2>

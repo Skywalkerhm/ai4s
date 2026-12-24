@@ -170,16 +170,15 @@
                 <div class="focus-key">A / VIRTUAL CELL</div>
                 <h2>Virtual cell workbench</h2>
                 <p>
-                  Which cells respond, and how certain is the prediction? We assess response distributions,
-                  calibration and transfer across cell lines, then examine how responses vary within
-                  patient-derived organoids (PDOs), and generate 20-protein surface virtual-cell populations
-                  with three calibrated confidence radii across a catalog of 230 perturbation targets. We also
-                  turn an RNA perturbation program into a 13-protein surface response with cohort-matched risk
-                  radii and stable pathway signals.
+                  Turn one perturbation into a population of diverse single-cell responses; complete
+                  probability and interval estimates for unseen targets; localize cis candidates from
+                  enhancer perturbations; and generate 20-protein surface phenotypes and virtual populations
+                  from two observed guides. Given an RNA perturbation program, generate 13 surface-protein
+                  responses with risk radii and pathway signals.
                 </p>
                 <div class="text-links">
-                  <a href="virtual-cell.html#benchmarks">Compare four studies →</a>
-                  <a href="#workbench">Six studies →</a>
+                  <a href="#workbench">Six capabilities →</a>
+                  <a href="virtual-cell.html#capabilities">Capability overview →</a>
                   <a href="virtual-cell-rna-protein.html">RNA → 13 proteins →</a>
                   <a href="virtual-cell-protein-population.html">Surface-protein virtual cells →</a>
                 </div>
@@ -2225,65 +2224,62 @@
       <section class="wrap">
         <section id="workbench" class="collection">
           <div class="label">Virtual Cell Workbench</div>
-          <h2>Six virtual cell and perturbation studies</h2>
-          <p>
-            Choose a study to see what we predicted, how it compared with observations and what the results
-            support.
-          </p>
+          <h2>What virtual cells can do now</h2>
+          <p>From a single response to a complete cell population, choose a task to open the capability and example.</p>
           <div class="tiles">
             <a href="virtual-cell.html#generator">
               <img src="../assets/cases/response-en.svg" alt="" />
               <div>
                 <small>01</small>
-                <h3>Single-cell response distributions</h3>
-                <p>THP-1 · 90 reference sets and 72 cross-batch tasks</p>
+                <h3>Continuous single-cell perturbation generation</h3>
+                <p>Generate a complete response distribution and cell-to-cell variation from one perturbation</p>
               </div>
             </a>
             <a href="virtual-cell.html#completion">
               <img src="../assets/cases/probability-en.svg" alt="" />
               <div>
                 <small>02</small>
-                <h3>Response probabilities</h3>
-                <p>89.92% coverage of 90% intervals</p>
+                <h3>Probability completion for unseen targets</h3>
+                <p>Fill in response probabilities, prediction intervals and conditions to review first</p>
               </div>
             </a>
             <a href="virtual-cell.html#mechanism">
               <img src="../assets/cases/enhancers-en.svg" alt="" />
               <div>
                 <small>03</small>
-                <h3>Enhancer perturbations</h3>
-                <p>96% directional agreement for reviewed effects</p>
+                <h3>Enhancer perturbations and cis-candidate localization</h3>
+                <p>Read response direction and effect size, then rank nearby cis candidates</p>
               </div>
             </a>
-            <a href="virtual-cell.html#governance">
-              <img src="../assets/cases/review-en.svg" alt="" />
+            <a href="virtual-cell-protein.html">
+              <img src="../assets/cases/surface-protein-scenarios-en.svg" alt="" />
               <div>
                 <small>04</small>
-                <h3>Reliability assessment</h3>
-                <p>Which findings need more observations?</p>
+                <h3>Surface-protein phenotype generation for an unseen guide</h3>
+                <p>Use two observed guides to generate a third guide's full 20-protein response</p>
               </div>
             </a>
-            <a href="virtual-cell.html#distribution-generation">
-              <img src="../assets/cases/population-en.svg" alt="" />
+            <a href="virtual-cell-protein-population.html">
+              <img src="../assets/cases/surface-protein-population-en.svg" alt="" />
               <div>
                 <small>05</small>
-                <h3>Virtual cell populations</h3>
-                <p>K562 day 13 · 26.42% less single-gene distribution error vs. baseline</p>
+                <h3>Surface-protein virtual cell populations</h3>
+                <p>Generate diverse virtual cells from two guides with three confidence radii</p>
               </div>
             </a>
-            <a href="virtual-cell.html#quality-retrieval">
-              <img src="../assets/cases/reference-en.svg" alt="" />
+            <a href="virtual-cell-rna-protein.html">
+              <img src="../assets/cases/rna-protein-triple-en.svg" alt="" />
               <div>
                 <small>06</small>
-                <h3>Real-cell references</h3>
-                <p>K562 observations on days 7 and 13</p>
+                <h3>RNA-to-surface-protein response</h3>
+                <p>Generate 13 protein responses, risk radii and pathway signals from one RNA program</p>
               </div>
             </a>
           </div>
         </section>
         <article class="story restored extension" id="rna-protein">
           <div class="narrative">
-            <div class="label">Extension / RNA-to-protein response</div>
+            <div class="label">RNA-to-protein response</div>
             <h2>One RNA perturbation program predicts 13 surface proteins, with risk and pathway signals</h2>
             <p>
               Turn one target's RNA perturbation program into a complete response across 13 surface
@@ -2293,7 +2289,7 @@
             </p>
             <div class="facts">
               <div><b>1,132 tasks</b><span>1,090 targets · 13 surface proteins</span></div>
-              <div><b>−11.4%</b><span>held-task RMSE · median protein Pearson 0.410</span></div>
+              <div><b>−11.4%</b><span>protein-response error · median protein Pearson 0.410</span></div>
               <div><b>89.4%</b><span>joint empirical coverage across all 13 proteins</span></div>
             </div>
             <a class="more" href="virtual-cell-rna-protein.html">
@@ -2314,12 +2310,12 @@
         </article>
         <article class="story restored extension" id="surface-protein-phenotype">
           <div class="narrative">
-            <div class="label">Extension / Surface-protein phenotype generation</div>
+            <div class="label">Surface-protein phenotype generation</div>
             <h2>Two observed guides generate a 20-protein surface phenotype for an unseen guide</h2>
             <p>
               With two guides measured in one condition, generate the complete response of 20 surface
               proteins for a third, unseen guide, or carry the response into a new culture or stimulation
-              condition. The three scenarios cover 6,444 held-guide validations, with 26/30 direct target
+              condition. The three scenarios cover 6,444 leave-guide-out validations, with 26/30 direct target
               proteins agreeing in direction. Every generation returns an empirical risk radius for candidate
               comparison, follow-up measurement and wet-lab prioritization.
             </p>
@@ -2348,12 +2344,12 @@
         </article>
         <article class="story restored extension" id="rna-surface-population">
           <div class="narrative">
-            <div class="label">Extension / RNA-conditioned surface-protein population</div>
+            <div class="label">RNA-conditioned surface-protein population</div>
             <h2>From an RNA perturbation program to an RNA-conditioned 61-marker surface-protein virtual population</h2>
             <p>
               Given an RNA perturbation program and real paired NTC surface-protein references, generate a
               population containing mean, marginal spread, protein coupling and 61-dimensional joint shape.
-              Across 887 held-guide tasks, mean RMSE improves by 13.1%, marginal W1 by 7.2%, joint
+              Across 887 validation tasks, mean RMSE improves by 13.1%, marginal W1 by 7.2%, joint
               projections by 11.2% and covariance error by 23.6%; 81.0% of targets improve all four.
             </p>
             <div class="facts">
@@ -2373,12 +2369,12 @@
         </article>
         <article class="story restored extension" id="thermodynamic-transport">
           <div class="narrative">
-            <div class="label">Extension / Physically consistent reference transport</div>
-            <h2>Keep real cells and gently move the population toward a predicted state</h2>
+            <div class="label">Physically consistent reference transport</div>
+            <h2>Gently move real reference cells toward a predicted state</h2>
             <p>
               Given an RNA perturbation program, favor real NTC reference cells aligned with the target state.
-              Across 887 held-guide tasks, mean RMSE improves by 8.62% and marginal single-cell W1 by 7.69%,
-              while median effective sample size remains 97.6%. Predicted and held-guide projected shifts
+              Across 887 validation tasks, mean RMSE improves by 8.62% and marginal single-cell W1 by 7.69%,
+              while median effective sample size remains 97.6%. Predicted and observed projected shifts
               correlate at 0.568.
             </p>
             <div class="facts">
@@ -2398,7 +2394,7 @@
         </article>
         <article class="story restored extension" id="protein-phenotypes">
           <div class="narrative">
-            <div class="label">Extension / Surface-protein virtual cells</div>
+            <div class="label">Surface-protein virtual cells</div>
             <h2>Two observed guides, a population of surface-protein virtual cells</h2>
             <p>
               With two guides measured in one condition, generate a population of virtual cells that each
