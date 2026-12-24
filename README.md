@@ -9,7 +9,7 @@
 虚拟细胞延伸能力：
 
 - [表面蛋白虚拟细胞](https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html) —— 生成一群各有差异的 20 维表面蛋白虚拟细胞，附带单蛋白分布、联合分布和蛋白关联三类可信半径，能力目录覆盖 230 个扰动靶点。
-- [表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成 20 个表面蛋白的完整响应。
+- [表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成未见 guide 的 20 维表面蛋白表型，支持同条件补齐、跨条件预测与已知 guide 的新条件补全；覆盖 179 个靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向 26/30 一致，并为每次生成返回经验风险半径。
 - [热力学一致的真实参照迁移](https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html) —— 在真实 NTC 单细胞参照池上进行温和状态迁移；887 个 held-guide 任务中，均值 RMSE 与单细胞边际 W1 同时改善，中位有效样本量保持 97.6%，并满足可检查的涨落–耗散关系。
 - [RNA 条件化的 61 维表面蛋白虚拟群体](https://skywalkerhm.github.io/ai4s/virtual-cell-rna-surface-population.html) —— 给定 RNA 扰动程序与真实配对 NTC 表面蛋白参照，生成同时包含均值、单细胞边际、联合投影和 61 维协方差的虚拟群体；四项误差分别降低 13.1%、7.2%、11.2% 与 23.6%，81.0% 的靶点四项同时改善，并提供约 90% 目标经验风险上界与 90.5% 四项联合经验覆盖。
 
@@ -22,7 +22,7 @@ We help life science teams prioritize disease targets, assess binding sites and 
 Virtual-cell extensions:
 
 - [Surface-protein virtual cells](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html) — generate a population of cells across 20 surface proteins, with confidence radii for single-protein spread, joint shape and protein coupling, and a catalog of 230 perturbation targets.
-- [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface response from two observed guides.
+- [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface phenotype for an unseen guide from two observed guides, covering same-condition completion, cross-condition prediction and a new condition for a known guide; 179 targets, 3 conditions, 6,444 held-guide validations, 26/30 on-target direction agreement and an empirical risk radius for every generation.
 - [Physically consistent reference transport](https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html) — gently reweight real NTC single-cell references; across 887 held-guide tasks, mean RMSE and marginal W1 both improve, median effective sample size stays at 97.6%, and a checkable fluctuation–dissipation relation is satisfied.
 - [RNA-conditioned 61-marker surface-protein virtual population](https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-surface-population.html) — generate a virtual population with mean, marginal spread, joint projections and 61D covariance from an RNA perturbation program and paired NTC surface-protein references; the four errors improve by 13.1%, 7.2%, 11.2% and 23.6%, with 81.0% of targets improving all four and empirical risk bounds at about 90% target coverage plus 90.5% simultaneous coverage.
 

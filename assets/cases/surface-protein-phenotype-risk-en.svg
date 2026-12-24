@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Surface-protein phenotype prediction with an empirical risk scale</title>
+  <desc id="desc">Each generation returns a 20-protein surface phenotype together with an empirical risk radius, helping researchers compare candidates, plan follow-up measurements and set the next experiment priorities.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7f36b" stop-opacity=".23"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="haloCyan"><stop stop-color="#6ddbf5" stop-opacity=".2"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="15" letter-spacing="2">PHENOTYPE + EXPERIENCE SCALE</text>
+  <text x="42" y="84" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">A generated phenotype comes with a practical confidence scale</text>
+  <line x1="42" y1="108" x2="1158" y2="108" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 132)">
+    <rect width="366" height="310" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".22"/>
+    <text x="24" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">01 / GENERATED PHENOTYPE</text>
+    <text x="24" y="68" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">20 surface proteins, one response map</text>
+    <line x1="172" y1="94" x2="172" y2="270" stroke="#cfe7e4" stroke-opacity=".18" stroke-dasharray="4 5"/>
+    <g font-family="JetBrains Mono,Consolas,monospace" font-size="11" fill="#93a3aa">
+      <text x="24" y="117">P01</text><text x="24" y="149">P02</text><text x="24" y="181">P03</text><text x="24" y="213">P04</text><text x="24" y="245">P05</text><text x="24" y="277">P06</text>
+    </g>
+    <rect x="192" y="104" width="118" height="18" rx="9" fill="url(#signal)"/>
+    <rect x="136" y="136" width="24" height="18" rx="9" fill="#ef8e86"/>
+    <rect x="195" y="168" width="104" height="18" rx="9" fill="url(#signal)"/>
+    <rect x="128" y="200" width="34" height="18" rx="9" fill="#ef8e86"/>
+    <rect x="178" y="232" width="134" height="18" rx="9" fill="url(#signal)"/>
+    <rect x="118" y="264" width="42" height="18" rx="9" fill="#ef8e86"/>
+    <text x="336" y="278" text-anchor="end" fill="#63737b" font-size="11">…20 dimensions</text>
+  </g>
+
+  <g transform="translate(428 132)">
+    <rect width="326" height="310" rx="18" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".24"/>
+    <text x="24" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">02 / EXPERIENCE SCALE</text>
+    <text x="24" y="68" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">A risk radius with every prediction</text>
+    <g transform="translate(163 174)">
+      <circle r="84" fill="url(#halo)" stroke="#6ddbf5" stroke-opacity=".22" stroke-width="13"/>
+      <circle r="84" fill="none" stroke="url(#signal)" stroke-width="13" stroke-linecap="round" stroke-dasharray="475 528" transform="rotate(-90)"/>
+      <text y="-4" text-anchor="middle" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700">~90%</text>
+      <text y="23" text-anchor="middle" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="11">EMPIRICAL COVERAGE</text>
+    </g>
+    <text x="163" y="292" text-anchor="middle" fill="#eef3ed" font-size="12.5">Three scenarios · one risk radius per result</text>
+  </g>
+
+  <g transform="translate(776 132)">
+    <rect width="382" height="310" rx="18" fill="#0a1721" stroke="#cfe7e4" stroke-opacity=".12"/>
+    <text x="24" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">03 / NEXT EXPERIMENT</text>
+    <text x="24" y="68" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Make the next experiment decision</text>
+    <g transform="translate(24 96)">
+      <rect width="334" height="52" rx="13" fill="#071018" stroke="#6ddbf5" stroke-opacity=".28"/>
+      <circle cx="28" cy="26" r="13" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="28" y="30" text-anchor="middle" fill="#6ddbf5" font-size="12">1</text>
+      <text x="54" y="23" fill="#eef3ed" font-size="13" font-weight="600">Compare candidate responses</text><text x="54" y="41" fill="#93a3aa" font-size="11">Find clear responses worth following</text>
+    </g>
+    <g transform="translate(24 158)">
+      <rect width="334" height="52" rx="13" fill="#071018" stroke="#c7f36b" stroke-opacity=".28"/>
+      <circle cx="28" cy="26" r="13" fill="url(#halo)" stroke="#c7f36b"/><text x="28" y="30" text-anchor="middle" fill="#c7f36b" font-size="12">2</text>
+      <text x="54" y="23" fill="#eef3ed" font-size="13" font-weight="600">Plan follow-up combinations</text><text x="54" y="41" fill="#93a3aa" font-size="11">Fill the guide or condition that matters most</text>
+    </g>
+    <g transform="translate(24 220)">
+      <rect width="334" height="52" rx="13" fill="#071018" stroke="#6ddbf5" stroke-opacity=".28"/>
+      <circle cx="28" cy="26" r="13" fill="url(#haloCyan)" stroke="#6ddbf5"/><text x="28" y="30" text-anchor="middle" fill="#6ddbf5" font-size="12">3</text>
+      <text x="54" y="23" fill="#eef3ed" font-size="13" font-weight="600">Move into the wet lab</text><text x="54" y="41" fill="#93a3aa" font-size="11">Hand the result to experimental design</text>
+    </g>
+  </g>
+
+  <rect x="42" y="464" width="1116" height="34" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".08"/>
+  <text x="600" y="486" text-anchor="middle" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">179 TARGETS × 20 PROTEINS × 3 CONDITIONS · 6,444 HELD-GUIDE VALIDATIONS</text>
+</svg>

@@ -175,6 +175,10 @@
             生物学一致性
             <span aria-hidden="true">→</span>
           </a>
+          <a class="more" href="#risk">
+            风险刻度与实验优先级
+            <span aria-hidden="true">→</span>
+          </a>
           <a class="more" href="#uses">
             研究用途
             <span aria-hidden="true">→</span>
@@ -301,6 +305,48 @@
           </div>
         </section>
 
+        <article class="story restored" id="risk">
+          <div class="narrative">
+            <div class="label">04 / 风险刻度与实验优先级</div>
+            <h2>每次生成，同时带回一把可行动的可信刻度</h2>
+            <p>
+              虚拟细胞不只回答“20 个表面蛋白会怎样变化”，也回答“这次生成的结果该留多少判断余量”。模型为每次生成返回一条经验风险半径，研究团队可以把响应幅度与可信刻度放在一起比较：方向清楚、风险较小的组合优先进入湿实验；差异仍不明确的组合先补一条 guide 或一个条件。
+            </p>
+            <div class="facts">
+              <div>
+                <b>约 90%</b>
+                <span>三类生成场景分别校准的经验覆盖</span>
+              </div>
+              <div>
+                <b>逐次返回</b>
+                <span>一条表型结果与一条对应风险半径一起交付</span>
+              </div>
+              <div>
+                <b>3 类决策</b>
+                <span>候选比较、补测安排与湿实验优先级</span>
+              </div>
+            </div>
+            <a class="more" href="#uses">
+              看它怎样进入研究流程
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="assets/cases/surface-protein-phenotype-risk-zh.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="每次生成返回 20 维表面蛋白表型和经验风险半径，帮助研究者比较候选、安排补测并确定下一轮实验优先级"
+                src="assets/cases/surface-protein-phenotype-risk-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 从一条生成表型到风险刻度，再到下一轮实验优先级</figcaption>
+          </figure>
+        </article>
+
         <section class="study" id="virtual-population">
           <div class="label">Virtual population / Next layer</div>
           <h2>从一条表型，继续走进一群各有差异的虚拟细胞</h2>
@@ -329,7 +375,7 @@
         </section>
 
         <section class="collection" id="uses">
-          <div class="label">04 / 研究用途</div>
+          <div class="label">05 / 研究用途</div>
           <h2>可以怎样用这套表面蛋白表型生成器？</h2>
           <p>
             它适合放在湿实验之前，帮助团队决定先补哪条 guide、先比较哪个条件，以及哪些组合值得进入实验。
@@ -382,7 +428,7 @@
         </section>
 
         <section class="study" id="scope">
-          <div class="label">05 / 当前覆盖</div>
+          <div class="label">06 / 当前覆盖</div>
           <h2>这套表型层现在覆盖什么？</h2>
           <p>
             目前能力聚焦细胞表面的 20 个蛋白，基于同一公开表面蛋白扰动队列的 179 个扰动靶点和 3
