@@ -302,4 +302,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/why-aiscience.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/why-aiscience.html"/>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.86</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/thermodynamic-transport-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/thermodynamic-evidence-zh.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.84</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/thermodynamic-transport-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/thermodynamic-evidence-en.svg</image:loc>
+    </image:image>
+  </url>
 </urlset>

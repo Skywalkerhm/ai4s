@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" fill="#071827"/>
+  <text x="58" y="72" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">物理一致的参照迁移：关键证据</text>
+  <text x="58" y="110" fill="#a9c8d8" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="19">887 个 held-guide 任务 · 真实 NTC 参照池 · 冻结权重跨任务验证</text>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="62" y="185" fill="#d6e8ef" font-size="20">均值 RMSE</text><rect x="310" y="160" width="500" height="28" rx="14" fill="#23465a"/><rect x="310" y="160" width="457" height="28" rx="14" fill="#36d6c4"/><text x="840" y="181" fill="#fff" font-size="22" font-weight="700">0.914×</text>
+    <text x="62" y="255" fill="#d6e8ef" font-size="20">单细胞边际 W1</text><rect x="310" y="230" width="500" height="28" rx="14" fill="#23465a"/><rect x="310" y="230" width="462" height="28" rx="14" fill="#36d6c4"/><text x="840" y="251" fill="#fff" font-size="22" font-weight="700">0.923×</text>
+    <text x="62" y="325" fill="#d6e8ef" font-size="20">有效样本量</text><rect x="310" y="300" width="500" height="28" rx="14" fill="#23465a"/><rect x="310" y="300" width="488" height="28" rx="14" fill="#f4c95d"/><text x="840" y="321" fill="#fff" font-size="22" font-weight="700">97.6%</text>
+    <text x="62" y="395" fill="#d6e8ef" font-size="20">held-guide 正向投影</text><rect x="310" y="370" width="500" height="28" rx="14" fill="#23465a"/><rect x="310" y="370" width="422" height="28" rx="14" fill="#f4c95d"/><text x="840" y="391" fill="#fff" font-size="22" font-weight="700">84.3%</text>
+  </g>
+  <rect x="58" y="465" width="1080" height="145" rx="24" fill="#0c293a" stroke="#2f657b" stroke-width="2"/>
+  <text x="100" y="510" fill="#9fc0d1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="18">可以检查的物理关系</text>
+  <text x="100" y="553" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="26" font-weight="700">响应强度与细胞起伏严格对应</text>
+  <text x="100" y="588" fill="#f7df91" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="19">数值检查误差约 10⁻⁹ · 预测投影与真实投影 ρ = 0.568 · 有效场 ρ = 0.549</text>
+</svg>

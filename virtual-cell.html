@@ -519,7 +519,40 @@
             <figcaption>延伸能力 · 生成表面蛋白虚拟细胞群体、三类可信半径与 230 靶点目录</figcaption>
           </figure>
         </article>
+        <article class="story restored extension" id="thermodynamic-transport">
+          <div class="narrative">
+            <div class="label">Extension / Physically consistent reference transport</div>
+            <h2>不重造每个细胞，把真实参照细胞温和移向预测状态</h2>
+            <p>
+              给定 RNA 扰动程序，从真实 NTC 单细胞参照池中温和选择更接近目标状态的真实细胞。参照池保留细胞间差异，同时让整群细胞沿预测方向移动。887
+              个 held-guide 任务中，均值 RMSE 与单细胞边际 W1 同时改善，中位有效样本量仍保持 97.6%。
+            </p>
+            <div class="facts">
+              <div><b>887 任务</b><span>295 个扰动靶点 · 15 个 library</span></div>
+              <div><b>0.914× / 0.923×</b><span>均值 RMSE 与单细胞边际 W1 相对均匀参照</span></div>
+              <div><b>0.568</b><span>预测投影与 held-guide 真实投影的相关</span></div>
+            </div>
+            <a class="more" href="virtual-cell-thermodynamic.html">
+              进入热力学一致的参照迁移
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="virtual-cell-thermodynamic.html">
+              <img
+                alt="真实 NTC 单细胞参照池沿 RNA 扰动程序方向进行温和状态迁移，84.3% 的 held guide 正向移动"
+                src="assets/cases/thermodynamic-transport-zh.svg"
+              />
+              <span>查看能力详情 ↗</span>
+            </a>
+            <figcaption>延伸能力 · 真实参照状态迁移、有效样本量与物理一致性</figcaption>
+          </figure>
+        </article>
         <div class="next">
+          <a class="more" href="virtual-cell-thermodynamic.html">
+            热力学一致的参照迁移：均值、边际分布与物理响应
+            <span aria-hidden="true">→</span>
+          </a>
           <a class="more" href="virtual-cell-protein-population.html">
             表面蛋白虚拟细胞：细胞群体、可信半径与 230 靶点
             <span aria-hidden="true">→</span>

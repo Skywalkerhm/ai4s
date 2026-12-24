@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071827"/><stop offset="1" stop-color="#10384a"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#36d6c4"/><stop offset="1" stop-color="#f4c95d"/></linearGradient>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <text x="58" y="70" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">把真实参照细胞，温和地移向预测状态</text>
+  <text x="58" y="108" fill="#a9c8d8" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="19">不重造每个表达值，而是读懂哪些真实细胞更接近目标响应</text>
+  <g>
+    <rect x="50" y="172" width="290" height="290" rx="28" fill="#0c293a" stroke="#2f657b" stroke-width="2"/>
+    <text x="195" y="216" text-anchor="middle" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="23" font-weight="700">真实 NTC 单细胞池</text>
+    <text x="195" y="248" text-anchor="middle" fill="#9fc0d1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">保留真实细胞差异</text>
+    <g fill="#48d7c5"><circle cx="110" cy="322" r="12"/><circle cx="153" cy="295" r="8"/><circle cx="194" cy="342" r="13"/><circle cx="235" cy="302" r="9"/><circle cx="274" cy="350" r="11"/><circle cx="139" cy="384" r="10"/><circle cx="190" cy="397" r="8"/><circle cx="244" cy="390" r="12"/></g>
+    <text x="195" y="435" text-anchor="middle" fill="#c7dfe9" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">同一 library · 同一细胞状态空间</text>
+  </g>
+  <path d="M355 317 H505" stroke="url(#flow)" stroke-width="9" stroke-linecap="round"/><polygon points="505,317 476,298 476,336" fill="#f4c95d"/>
+  <g>
+    <rect x="525" y="160" width="300" height="310" rx="30" fill="#0c3341" stroke="#3bbbad" stroke-width="2"/>
+    <text x="675" y="205" text-anchor="middle" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="23" font-weight="700">RNA 扰动程序给方向</text>
+    <text x="675" y="237" text-anchor="middle" fill="#9fc0d1" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">只轻推状态权重，不创造新细胞</text>
+    <circle cx="675" cy="322" r="62" fill="none" stroke="#36d6c4" stroke-width="4"/>
+    <path d="M675 260 A62 62 0 0 1 730 350" fill="none" stroke="#f4c95d" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="727" cy="343" r="9" fill="#f4c95d"/>
+    <text x="675" y="410" text-anchor="middle" fill="#f7df91" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20">有效状态倾斜</text>
+    <text x="675" y="442" text-anchor="middle" fill="#b7d6e3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">有效样本量仍保持 97.6%</text>
+  </g>
+  <path d="M850 317 H1005" stroke="url(#flow)" stroke-width="9" stroke-linecap="round"/><polygon points="1005,317 976,298 976,336" fill="#f4c95d"/>
+  <g>
+    <rect x="1025" y="172" width="125" height="290" rx="26" fill="#0d293a" stroke="#2f657b" stroke-width="2"/>
+    <text x="1087" y="216" text-anchor="middle" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="700">新群体</text>
+    <path d="M1055 358 L1120 284" stroke="#f4c95d" stroke-width="11" stroke-linecap="round"/>
+    <text x="1087" y="403" text-anchor="middle" fill="#f7df91" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17">84.3%</text>
+    <text x="1087" y="430" text-anchor="middle" fill="#c7dfe9" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15">沿预测方向</text>
+  </g>
+  <rect x="150" y="518" width="900" height="112" rx="24" fill="#0a2231" stroke="#31566a" stroke-width="2"/>
+  <text x="600" y="559" text-anchor="middle" fill="#fff" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">真实细胞 + 明确方向 + 可检查的物理一致性</text>
+  <text x="600" y="599" text-anchor="middle" fill="#bfd9e4" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="18">预测方向与 held-guide 真实投影相关 ρ = 0.568 · 涨落–耗散检查误差约 10⁻⁹</text>
+</svg>

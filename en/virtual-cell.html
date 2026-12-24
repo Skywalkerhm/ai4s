@@ -558,7 +558,42 @@
             </figcaption>
           </figure>
         </article>
+        <article class="story restored extension" id="thermodynamic-transport">
+          <div class="narrative">
+            <div class="label">Extension / Physically consistent reference transport</div>
+            <h2>Keep real cells and gently move the population toward a predicted state</h2>
+            <p>
+              Given an RNA perturbation program, favor real NTC reference cells aligned with the target state.
+              The pool keeps real heterogeneity while the whole population moves along the predicted direction.
+              Across 887 held-guide tasks, mean RMSE and marginal single-cell W1 both improve while median
+              effective sample size remains 97.6%.
+            </p>
+            <div class="facts">
+              <div><b>887 tasks</b><span>295 perturbation targets · 15 libraries</span></div>
+              <div><b>0.914× / 0.923×</b><span>mean RMSE and marginal W1 versus uniform references</span></div>
+              <div><b>0.568</b><span>predicted versus held-guide projected-shift correlation</span></div>
+            </div>
+            <a class="more" href="virtual-cell-thermodynamic.html">
+              Explore physically consistent reference transport
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="virtual-cell-thermodynamic.html">
+              <img
+                alt="A real NTC single-cell pool moves gently along a predicted RNA-program direction, with 84.3% positive held-guide shifts"
+                src="../assets/cases/thermodynamic-transport-en.svg"
+              />
+              <span>Explore the capability ↗</span>
+            </a>
+            <figcaption>Extension · real-reference state transport, effective sample size and physical consistency</figcaption>
+          </figure>
+        </article>
         <div class="next">
+          <a class="more" href="virtual-cell-thermodynamic.html">
+            Physically consistent reference transport: mean, marginal and response evidence
+            <span aria-hidden="true">→</span>
+          </a>
           <a class="more" href="virtual-cell-protein-population.html">
             Surface-protein virtual cells: populations, confidence and 230 targets
             <span aria-hidden="true">→</span>

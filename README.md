@@ -10,6 +10,7 @@
 
 - [表面蛋白虚拟细胞](https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html) —— 生成一群各有差异的 20 维表面蛋白虚拟细胞，附带单蛋白分布、联合分布和蛋白关联三类可信半径，能力目录覆盖 230 个扰动靶点。
 - [表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成 20 个表面蛋白的完整响应。
+- [热力学一致的真实参照迁移](https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html) —— 在真实 NTC 单细胞参照池上进行温和状态迁移；887 个 held-guide 任务中，均值 RMSE 与单细胞边际 W1 同时改善，中位有效样本量保持 97.6%，并满足可检查的涨落–耗散关系。
 
 ## English
 
@@ -21,5 +22,6 @@ Virtual-cell extensions:
 
 - [Surface-protein virtual cells](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html) — generate a population of cells across 20 surface proteins, with confidence radii for single-protein spread, joint shape and protein coupling, and a catalog of 230 perturbation targets.
 - [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface response from two observed guides.
+- [Physically consistent reference transport](https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html) — gently reweight real NTC single-cell references; across 887 held-guide tasks, mean RMSE and marginal W1 both improve, median effective sample size stays at 97.6%, and a checkable fluctuation–dissipation relation is satisfied.
 
 Contact the team before commercial reuse of branding, case material or figures.
