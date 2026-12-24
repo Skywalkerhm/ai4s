@@ -6,7 +6,10 @@
 
 [项目交付清单](https://skywalkerhm.github.io/ai4s/docs/capability-atlas.html) · [项目案例](https://skywalkerhm.github.io/ai4s/#cases) · [虚拟细胞研究](https://skywalkerhm.github.io/ai4s/virtual-cell.html) · [联系团队](https://skywalkerhm.github.io/ai4s/#contact)
 
-虚拟细胞延伸能力：[表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成 20 个表面蛋白的完整响应。
+虚拟细胞延伸能力：
+
+- [表面蛋白虚拟细胞](https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html) —— 生成一群各有差异的 20 维表面蛋白虚拟细胞，附带单蛋白分布、联合分布和蛋白关联三类可信半径，能力目录覆盖 230 个扰动靶点。
+- [表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成 20 个表面蛋白的完整响应。
 
 ## English
 
@@ -14,6 +17,9 @@ We help life science teams prioritize disease targets, assess binding sites and 
 
 [Deliverables](https://skywalkerhm.github.io/ai4s/en/capability-atlas.html) · [Projects](https://skywalkerhm.github.io/ai4s/en/#cases) · [Virtual cell research](https://skywalkerhm.github.io/ai4s/en/virtual-cell.html) · [Contact](https://skywalkerhm.github.io/ai4s/en/#contact)
 
-Virtual-cell extension: [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface response from two observed guides.
+Virtual-cell extensions:
+
+- [Surface-protein virtual cells](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html) — generate a population of cells across 20 surface proteins, with confidence radii for single-protein spread, joint shape and protein coupling, and a catalog of 230 perturbation targets.
+- [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface response from two observed guides.
 
 Contact the team before commercial reuse of branding, case material or figures.

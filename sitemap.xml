@@ -209,6 +209,38 @@
     </image:image>
   </url>
   <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-population-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-risk-zh.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-catalog-zh.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"/>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-population-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-risk-en.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/surface-protein-catalog-en.svg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html</loc>
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-transfer.html"/>

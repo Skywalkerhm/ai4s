@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>表面蛋白虚拟细胞｜生成细胞群体、可信半径与 230 靶点目录 | AIScience</title>
+    <meta
+      name="description"
+      content="从已有 guide 观测生成 20 维表面蛋白虚拟细胞群体，同时给出单细胞差异、蛋白间关联和约 90% 经验可信半径，并按三层能力目录调用 230 个扰动靶点。"
+    />
+    <meta
+      name="keywords"
+      content="虚拟细胞, 表面蛋白, 单细胞群体, 扰动响应, 细胞异质性, 可信半径, 230 靶点, CRISPR 筛选, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link
+      rel="canonical"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta
+      property="og:url"
+      content="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <meta
+      property="og:title"
+      content="表面蛋白虚拟细胞｜生成细胞群体、可信半径与 230 靶点目录 | AIScience"
+    />
+    <meta
+      property="og:description"
+      content="生成一群各有差异的 20 维表面蛋白虚拟细胞，附带三类约 90% 可信半径，并通过三层能力目录覆盖 230 个扰动靶点。"
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="表面蛋白虚拟细胞｜生成细胞群体、可信半径与 230 靶点目录 | AIScience"
+    />
+    <meta
+      name="twitter:description"
+      content="生成一群各有差异的 20 维表面蛋白虚拟细胞，附带三类约 90% 可信半径，并通过三层能力目录覆盖 230 个扰动靶点。"
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html#webpage",
+            "name": "表面蛋白虚拟细胞｜生成细胞群体、可信半径与 230 靶点目录 | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html",
+            "description": "从已有 guide 观测生成 20 维表面蛋白虚拟细胞群体，同时给出单细胞差异、蛋白间关联和约 90% 经验可信半径，并按三层能力目录调用 230 个扰动靶点。",
+            "inLanguage": "zh-CN",
+            "keywords": [
+              "虚拟细胞",
+              "表面蛋白",
+              "单细胞群体",
+              "扰动响应",
+              "细胞异质性",
+              "可信半径",
+              "230 靶点"
+            ],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "虚拟细胞与单细胞扰动响应预测",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "表面蛋白虚拟细胞",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top">
+          <img src="assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-protein-population.html" lang="en">EN</a>
+        <a class="contact" href="#contact">
+          联系我们
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              返回虚拟细胞研究
+              <span aria-hidden="true">←</span>
+            </a>
+            <a class="more" href="virtual-cell-protein.html">
+              单条表型生成
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / Surface-protein populations</div>
+          <h1>
+            生成一群虚拟细胞，<br /><span class="nowrap">看见平均值背后的差异</span>
+          </h1>
+          <p>
+            从两条已知 guide 的观测出发，生成一组各有差异的虚拟细胞。每个细胞都有 20
+            个表面蛋白的完整响应，整群细胞还能读出单蛋白分布、蛋白之间的共同变化和整体群体形状；每个结果同时附带校准后的可信半径，可按能力目录调用
+            230 个扰动靶点。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#population">
+            生成虚拟细胞群体
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#risk">
+            三类可信半径
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#catalog">
+            230 靶点能力目录
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#uses">
+            研究用途
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#evidence">
+            可运行证据
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <article class="story restored" id="population">
+          <div class="narrative">
+            <div class="label">01 / Generate a virtual population</div>
+            <h2>从已有观测，生成会各自动起来的细胞群体</h2>
+            <p>
+              同一个扰动下，有的细胞反应很强，有的几乎不变。我们从已有 guide
+              的表型出发，为尚未观测的 guide 或条件生成一群虚拟细胞，让每个细胞都带有 20
+              个表面蛋白的响应值。团队既能看平均变化，也能看细胞之间的差异，以及哪些蛋白总是一起升高或降低。
+            </p>
+            <div class="facts">
+              <div>
+                <b>20 维 × 群体</b>
+                <span>每个虚拟细胞都有完整的表面蛋白响应</span>
+              </div>
+              <div>
+                <b>24.85% ↓</b>
+                <span>相对经验对照基线，平均单蛋白分布误差下降</span>
+              </div>
+              <div>
+                <b>20 / 20</b>
+                <span>全部表面蛋白的平均分布保真度均得到改善</span>
+              </div>
+            </div>
+            <a class="more" href="#risk">
+              看每次生成如何给出可信半径
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="assets/cases/surface-protein-population-zh.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="两条已知 guide 生成一群各有差异的虚拟细胞，每个细胞包含 20 个表面蛋白响应，并可读出单蛋白分布、蛋白关联和 20 维群体形状"
+                src="assets/cases/surface-protein-population-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 从已有观测到虚拟细胞群体，再到单蛋白、蛋白关联与联合分布读出</figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="risk">
+          <div class="narrative">
+            <div class="label">02 / Distribution-scale confidence</div>
+            <h2>每一群虚拟细胞，都附带三类可信半径</h2>
+            <p>
+              一组虚拟细胞的价值不只在平均响应，还在波动、关联和整体形状。我们为单蛋白分布、20
+              维联合分布与蛋白间关联结构分别校准可信半径。团队可以据此判断这次生成的群体在哪些方面更稳定，并把可信半径更宽的条目优先安排复核。
+            </p>
+            <div class="facts">
+              <div>
+                <b>约 90%</b>
+                <span>核心队列的经验覆盖，三类结果分别校准</span>
+              </div>
+              <div>
+                <b>9 组</b>
+                <span>3 类生成场景 × 3 类群体结果分别给出半径</span>
+              </div>
+              <div>
+                <b>22,365</b>
+                <span>230 靶点运行时输出的分布级风险半径</span>
+              </div>
+            </div>
+            <a class="more" href="#catalog">
+              看能力目录如何覆盖 230 个靶点
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/surface-protein-risk-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="一群虚拟细胞同时输出单蛋白分布、20 维联合分布和蛋白间关联三类可信半径，核心队列经验覆盖约 90%"
+                src="assets/cases/surface-protein-risk-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 每次生成同时输出单蛋白分布、联合分布和蛋白耦合三类可信半径</figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="catalog">
+          <div class="narrative">
+            <div class="label">03 / Capability catalog</div>
+            <h2>230 个扰动靶点，编排成三层能力目录</h2>
+            <p>
+              不同靶点拥有的观测数量不同。我们把它们编排为标准层、稀疏观测层和已知 guide
+              层：标准层与稀疏观测层都开放三种生成场景，稀疏观测层使用重新校准后的可信半径；已知 guide
+              层用于补全该 guide
+              的新培养或刺激条件。调用时只需选择靶点、输入和场景，结果格式保持一致。
+            </p>
+            <div class="facts">
+              <div>
+                <b>230 靶点</b>
+                <span>覆盖 248 个候选基因中的 92.74%</span>
+              </div>
+              <div>
+                <b>99.34%</b>
+                <span>有效单-guide 细胞进入能力目录</span>
+              </div>
+              <div>
+                <b>7,455 次</b>
+                <span>运行时调用回归，逐次生成群体与可信半径</span>
+              </div>
+            </div>
+            <a class="more" href="#catalog-detail">
+              查看三层能力分别适合什么问题
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/surface-protein-catalog-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="230 个扰动靶点分为标准层 179 个、稀疏观测层 25 个和已知 guide 层 26 个，并分别开放对应生成场景"
+                src="assets/cases/surface-protein-catalog-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究示意图 · 230 个扰动靶点按观测结构编排成三层能力目录</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="catalog-detail">
+          <div class="label">Capability map</div>
+          <h2>三层能力，直接对应三类实验补全任务</h2>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">能力层</th>
+                  <th scope="col">输入 → 生成结果</th>
+                  <th scope="col">适合解决什么</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="能力层">标准层 · 179 靶点</td>
+                  <td data-heading="输入 → 生成结果">
+                    两条可见 guide、已知条件或已知 guide → 虚拟细胞群体 + 三类可信半径
+                  </td>
+                  <td data-heading="适合解决什么">
+                    补齐缺失 guide、比较新环境、补全第三种条件
+                  </td>
+                </tr>
+                <tr>
+                  <td data-heading="能力层">稀疏观测层 · 25 靶点</td>
+                  <td data-heading="输入 → 生成结果">
+                    三种生成场景 → 虚拟细胞群体 + 按稀疏队列重新校准的可信半径
+                  </td>
+                  <td data-heading="适合解决什么">
+                    为观测较少的靶点先建立可比较的群体预测，并明确哪些结果需要补测
+                  </td>
+                </tr>
+                <tr>
+                  <td data-heading="能力层">已知 guide 层 · 26 靶点</td>
+                  <td data-heading="输入 → 生成结果">
+                    已知 guide + 新培养或刺激条件 → 虚拟细胞群体 + 对应可信半径
+                  </td>
+                  <td data-heading="适合解决什么">
+                    在已有扰动上探索新的免疫微环境或处理条件
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            三个阶段分别完成独立验收：核心队列 6,444
+            次留出验证；稀疏观测队列 900 次扩展验证；已知 guide
+            队列 111 次新条件验证。三层最终汇入同一份研究运行时，形成 7,455 次调用与 22,365
+            个可信半径。
+          </p>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / Research uses</div>
+          <h2>这套能力可以直接帮助哪些研究决策？</h2>
+          <p>
+            它把“平均会怎么变”推进到“这一群细胞可能怎样分布”，适合放在湿实验前的研究设计、候选排序和补测决策中。
+          </p>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>01 / 看群体差异</span>
+                <span>细胞异质性</span>
+              </div>
+              <h3>提前看到哪些蛋白会稳定变化，哪些在细胞间分化</h3>
+              <p>
+                比较平均响应、单细胞波动和蛋白之间的共同变化，优先研究那些既出现明显变化、又具有清晰群体结构的扰动。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>02 / 排补测顺序</span>
+                <span>可信半径</span>
+              </div>
+              <h3>把实验资源投向结果更稳、信息量更高的条目</h3>
+              <p>
+                同时查看分布结果和可信半径：半径较紧的条目可以先进入比较，半径较宽的条目可安排针对性补测，让下一轮数据补在最需要的位置。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>03 / 扩大候选范围</span>
+                <span>230 靶点</span>
+              </div>
+              <h3>在进入湿实验前，先建立大规模的候选群体图谱</h3>
+              <p>
+                用统一格式为 230 个扰动靶点生成可比较的表面蛋白群体画像，帮助团队从大批候选中缩小到最值得测试的 guide
+                与条件组合。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>04 / 设计联合验证</span>
+                <span>干湿闭环</span>
+              </div>
+              <h3>让每一轮实验更有针对性地更新下一轮生成</h3>
+              <p>
+                把生成的群体分布、可信半径与实测单细胞表面蛋白数据逐项对照，优先复核差异最大的蛋白和条件，再把新观测用于更新下一轮预测。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="evidence">
+          <div class="label">05 / Runtime evidence</div>
+          <h2>从生成结果到可调用能力，已经有完整运行证据</h2>
+          <p>
+            关键阶段分别完成独立验收，最终三层能力已经汇入同一份可运行的研究制品。它能稳定输出虚拟细胞群体、单蛋白与联合分布统计、三类可信半径，并支持
+            179 个标准靶点、25 个稀疏观测靶点和 26 个已知 guide 靶点。
+          </p>
+          <div class="facts">
+            <div>
+              <b>6,444</b>
+              <span>核心三场景留出 guide 验证</span>
+            </div>
+            <div>
+              <b>900</b>
+              <span>稀疏观测靶点扩展验证</span>
+            </div>
+            <div>
+              <b>111</b>
+              <span>已知 guide 新条件验证</span>
+            </div>
+            <div>
+              <b>7,455</b>
+              <span>最终运行时调用回归</span>
+            </div>
+            <div>
+              <b>22,365</b>
+              <span>最终运行时输出可信半径</span>
+            </div>
+            <div>
+              <b>230 / 248</b>
+              <span>候选基因进入能力目录</span>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="action" href="why-aiscience.html#co-validation">一起验证下一个细胞模型 →</a>
+            <a class="action" href="virtual-cell-protein.html">查看单条 guide 表型生成 →</a>
+          </div>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">
+            返回虚拟细胞研究
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="virtual-cell-protein.html">
+            表面蛋白表型生成：两条 guide 到 20 维响应
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="virtual-cell-distribution.html">
+            患者来源类器官的细胞异质性分析
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>聊聊你的研究项目</h2>
+            <p>欢迎来信介绍细胞模型、已有观测和希望优先回答的扰动问题。</p>
+          </div>
+          <address>
+            <strong>刘先生</strong>
+            <small>联合创始人 / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>黄先生</strong>
+            <small>联合创始人</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            研发概览
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="docs/capability-atlas.html">
+            交付清单
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            合作方式
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top">
+            <img src="assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

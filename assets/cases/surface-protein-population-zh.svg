@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">从已有观测生成表面蛋白虚拟细胞群体</title>
+  <desc id="desc">从两条已知 guide 的观测出发，生成一组各细胞携带 20 个表面蛋白响应值的虚拟细胞群体，并比较单蛋白分布、蛋白间关联和整体群体形状。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".24"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="limeHalo"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8fa1a9"/></marker>
+    <g id="cell"><circle r="21" fill="#102b36" stroke="#6ddbf5" stroke-width="1.8"/><circle r="6" fill="#6ddbf5" fill-opacity=".72"/><circle cx="-10" cy="-8" r="2.4" fill="#c7f36b"/><circle cx="9" cy="-8" r="2.1" fill="#c7f36b"/><circle cx="11" cy="8" r="2.3" fill="#ffb86b"/><circle cx="-9" cy="10" r="2.2" fill="#6ddbf5"/></g>
+    <g id="cellLime"><circle r="21" fill="#172c22" stroke="#c7f36b" stroke-width="1.8"/><circle r="6" fill="#c7f36b" fill-opacity=".76"/><circle cx="-10" cy="-7" r="2.3" fill="#6ddbf5"/><circle cx="8" cy="-9" r="2.5" fill="#ffb86b"/><circle cx="10" cy="8" r="2.2" fill="#c7f36b"/><circle cx="-8" cy="10" r="2.4" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#grid)"/>
+  <text x="44" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">SURFACE-PROTEIN VIRTUAL POPULATIONS</text>
+  <text x="44" y="84" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" font-weight="600">从已有观测，生成一群各有差异的虚拟细胞</text>
+  <text x="44" y="108" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">每个虚拟细胞携带完整的 20 个表面蛋白响应；整群细胞还可读出分布宽度和蛋白之间的共同变化。</text>
+  <line x1="44" y1="126" x2="1156" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(44 150)">
+    <text x="0" y="0" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">OBSERVED INPUTS</text>
+    <rect x="0" y="24" width="232" height="204" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".24"/>
+    <circle cx="60" cy="82" r="34" fill="url(#cyanHalo)" stroke="#6ddbf5"/><text x="60" y="87" text-anchor="middle" fill="#eef3ed" font-size="12">GUIDE A</text>
+    <circle cx="164" cy="82" r="34" fill="url(#cyanHalo)" stroke="#6ddbf5"/><text x="164" y="87" text-anchor="middle" fill="#eef3ed" font-size="12">GUIDE B</text>
+    <text x="116" y="145" text-anchor="middle" fill="#93a3aa" font-size="13">两条可见 guide</text>
+    <text x="116" y="169" text-anchor="middle" fill="#eef3ed" font-size="15">同一条件 / 已有条件</text>
+    <rect x="28" y="187" width="176" height="26" rx="13" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+    <text x="116" y="205" text-anchor="middle" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="11">OBSERVED 20-PROTEIN RESPONSES</text>
+  </g>
+
+  <g transform="translate(302 310)">
+    <line x1="0" y1="0" x2="72" y2="0" stroke="url(#flow)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M60 -10L76 0L60 10" fill="none" stroke="#c7f36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="38" y="28" text-anchor="middle" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="11">GENERATE</text>
+  </g>
+
+  <g transform="translate(405 150)">
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">VIRTUAL CELL POPULATION</text>
+    <rect x="0" y="24" width="302" height="332" rx="18" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".28"/>
+    <ellipse cx="151" cy="160" rx="126" ry="112" fill="url(#limeHalo)"/>
+    <g transform="translate(54 85)"><use href="#cellLime"/></g>
+    <g transform="translate(116 67) scale(.93)"><use href="#cell"/></g>
+    <g transform="translate(177 76) scale(1.04)"><use href="#cellLime"/></g>
+    <g transform="translate(235 106) scale(.9)"><use href="#cell"/></g>
+    <g transform="translate(53 151) scale(1.02)"><use href="#cell"/></g>
+    <g transform="translate(116 137) scale(.92)"><use href="#cellLime"/></g>
+    <g transform="translate(180 147) scale(1.04)"><use href="#cell"/></g>
+    <g transform="translate(238 181) scale(.92)"><use href="#cellLime"/></g>
+    <g transform="translate(83 215) scale(.96)"><use href="#cellLime"/></g>
+    <g transform="translate(151 207) scale(1.02)"><use href="#cell"/></g>
+    <g transform="translate(214 224) scale(.88)"><use href="#cell"/></g>
+    <text x="151" y="292" text-anchor="middle" fill="#eef3ed" font-size="17" font-weight="600">一群虚拟细胞</text>
+    <text x="151" y="316" text-anchor="middle" fill="#93a3aa" font-size="13">每个细胞 × 20 个表面蛋白响应</text>
+    <rect x="75" y="329" width="152" height="20" rx="10" fill="#071018" stroke="#c7f36b" stroke-opacity=".28"/>
+    <text x="151" y="343" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="10">CELL-TO-CELL VARIATION</text>
+  </g>
+
+  <g transform="translate(738 310)">
+    <line x1="0" y1="0" x2="68" y2="0" stroke="url(#flow)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 -10L72 0L56 10" fill="none" stroke="#c7f36b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="36" y="28" text-anchor="middle" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="11">READ OUT</text>
+  </g>
+
+  <g transform="translate(824 150)">
+    <text x="0" y="0" fill="#91a5ad" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">POPULATION READOUTS</text>
+    <g transform="translate(0 24)">
+      <rect width="150" height="103" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="25" fill="#dce9e7" font-size="14">单蛋白分布宽度</text>
+      <circle cx="34" cy="65" r="5" fill="#6ddbf5"/><circle cx="55" cy="56" r="5" fill="#6ddbf5"/><circle cx="76" cy="61" r="5" fill="#c7f36b"/><circle cx="97" cy="49" r="5" fill="#c7f36b"/><circle cx="119" cy="67" r="5" fill="#6ddbf5"/>
+      <line x1="25" y1="81" x2="127" y2="81" stroke="#425b67"/><line x1="44" y1="77" x2="44" y2="85" stroke="#6ddbf5"/><line x1="76" y1="77" x2="76" y2="85" stroke="#c7f36b"/><line x1="107" y1="77" x2="107" y2="85" stroke="#6ddbf5"/>
+      <text x="16" y="97" fill="#70858e" font-size="11">每个蛋白的细胞间波动</text>
+    </g>
+    <g transform="translate(170 24)">
+      <rect width="150" height="103" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="25" fill="#dce9e7" font-size="14">蛋白之间的关联</text>
+      <line x1="35" y1="68" x2="70" y2="48" stroke="#c7f36b"/><line x1="70" y1="48" x2="103" y2="59" stroke="#6ddbf5"/><line x1="35" y1="68" x2="103" y2="59" stroke="#ffb86b" stroke-dasharray="4 3"/>
+      <circle cx="35" cy="68" r="6" fill="#6ddbf5"/><circle cx="70" cy="48" r="6" fill="#c7f36b"/><circle cx="103" cy="59" r="6" fill="#ffb86b"/>
+      <text x="16" y="97" fill="#70858e" font-size="11">哪些蛋白一起升或降</text>
+    </g>
+    <g transform="translate(0 145)">
+      <rect width="320" height="113" rx="14" fill="#0b1c26" stroke="#25404d"/>
+      <text x="16" y="27" fill="#dce9e7" font-size="14">20 维群体形状</text>
+      <g transform="translate(18 46)">
+        <g fill="#6ddbf5" fill-opacity=".62"><rect width="10" height="10" rx="2"/><rect x="16" width="10" height="10" rx="2"/><rect x="64" width="10" height="10" rx="2"/><rect x="96" width="10" height="10" rx="2"/><rect x="128" width="10" height="10" rx="2"/><rect x="176" width="10" height="10" rx="2"/><rect x="208" width="10" height="10" rx="2"/><rect x="240" width="10" height="10" rx="2"/></g>
+        <g transform="translate(0 17)" fill="#c7f36b" fill-opacity=".68"><rect x="16" width="10" height="10" rx="2"/><rect x="48" width="10" height="10" rx="2"/><rect x="80" width="10" height="10" rx="2"/><rect x="112" width="10" height="10" rx="2"/><rect x="160" width="10" height="10" rx="2"/><rect x="192" width="10" height="10" rx="2"/><rect x="224" width="10" height="10" rx="2"/><rect x="256" width="10" height="10" rx="2"/></g>
+        <g transform="translate(0 34)" fill="#6ddbf5" fill-opacity=".46"><rect width="10" height="10" rx="2"/><rect x="32" width="10" height="10" rx="2"/><rect x="64" width="10" height="10" rx="2"/><rect x="96" width="10" height="10" rx="2"/><rect x="144" width="10" height="10" rx="2"/><rect x="176" width="10" height="10" rx="2"/><rect x="208" width="10" height="10" rx="2"/><rect x="240" width="10" height="10" rx="2"/></g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="44" y="506" width="1112" height="34" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+  <text x="64" y="528" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="11" letter-spacing="1.1">OUTPUT</text>
+  <text x="142" y="528" fill="#eef3ed" font-size="14">20 蛋白 × 细胞群体 × 分布形状 × 可信半径</text>
+  <text x="1136" y="528" text-anchor="end" fill="#c7f36b" font-size="14">6,444 次验证 · 20/20 蛋白平均改善</text>
+</svg>

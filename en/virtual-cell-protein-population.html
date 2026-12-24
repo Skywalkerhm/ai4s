@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Surface-Protein Virtual Cells | Populations, Confidence Radii and 230 Targets | AIScience</title>
+    <meta
+      name="description"
+      content="Generate a 20-protein virtual cell population from existing guide observations, with single-cell variation, protein relationships, calibrated confidence radii and a three-tier catalog of 230 perturbation targets."
+    />
+    <meta
+      name="keywords"
+      content="virtual cell, surface protein, single-cell population, perturbation response, cell heterogeneity, confidence radius, 230 targets, CRISPR screen, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link
+      rel="canonical"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:url"
+      content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"
+    />
+    <meta
+      property="og:title"
+      content="Surface-Protein Virtual Cells | Populations, Confidence Radii and 230 Targets | AIScience"
+    />
+    <meta
+      property="og:description"
+      content="Generate a population of virtual cells across 20 surface proteins, with three calibrated confidence radii and a three-tier catalog covering 230 perturbation targets."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Surface-Protein Virtual Cells | Populations, Confidence Radii and 230 Targets | AIScience"
+    />
+    <meta
+      name="twitter:description"
+      content="Generate a population of virtual cells across 20 surface proteins, with three calibrated confidence radii and a three-tier catalog covering 230 perturbation targets."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html#webpage",
+            "name": "Surface-Protein Virtual Cells | Populations, Confidence Radii and 230 Targets | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html",
+            "description": "Generate a 20-protein virtual cell population from existing guide observations, with single-cell variation, protein relationships, calibrated confidence radii and a three-tier catalog of 230 perturbation targets.",
+            "inLanguage": "en",
+            "keywords": [
+              "virtual cell",
+              "surface protein",
+              "single-cell population",
+              "perturbation response",
+              "cell heterogeneity",
+              "confidence radius",
+              "230 targets"
+            ],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Virtual cells and single-cell perturbation prediction",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Surface-protein virtual cells",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="../en/index.html#top">
+          <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-protein-population.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">
+          Contact
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              Back to virtual cell studies
+              <span aria-hidden="true">←</span>
+            </a>
+            <a class="more" href="virtual-cell-protein.html">
+              Single-phenotype generation
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / Surface-protein populations</div>
+          <h1>Generate a population of virtual cells and see what the average hides</h1>
+          <p>
+            Starting from two observed guides, we generate a group of virtual cells that respond differently.
+            Every cell carries a complete profile across 20 surface proteins. The population reveals
+            single-protein spread, protein-to-protein relationships and the joint population shape, with
+            calibrated confidence radii for each result and a capability catalog spanning 230 perturbation
+            targets.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#population">
+            Generate a population
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#risk">
+            Three confidence radii
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#catalog">
+            230-target catalog
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#uses">
+            Research uses
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#evidence">
+            Runtime evidence
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <article class="story restored" id="population">
+          <div class="narrative">
+            <div class="label">01 / Generate a virtual population</div>
+            <h2>Start from existing observations and generate a population of responsive cells</h2>
+            <p>
+              Under the same perturbation, some cells respond strongly while others barely move. We start
+              from observed guide phenotypes and generate a population of virtual cells for a guide or
+              condition that has not been measured. Each cell has a response across 20 surface proteins, so
+              teams can inspect the average change, variation between cells and the proteins that rise or
+              fall together.
+            </p>
+            <div class="facts">
+              <div>
+                <b>20 dimensions × population</b>
+                <span>a complete surface-protein profile for every virtual cell</span>
+              </div>
+              <div>
+                <b>24.85% ↓</b>
+                <span>average single-protein distribution error versus the empirical control baseline</span>
+              </div>
+              <div>
+                <b>20 / 20</b>
+                <span>surface proteins improved on average in marginal fidelity</span>
+              </div>
+            </div>
+            <a class="more" href="#risk">
+              See the confidence radii returned with every result
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="../assets/cases/surface-protein-population-en.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="Two observed guides generate a population of diverse virtual cells, each with 20 surface-protein responses, revealing single-protein spread, protein relationships and the joint population shape"
+                src="../assets/cases/surface-protein-population-en.svg"
+              />
+              <span>View full image ↗</span>
+            </a>
+            <figcaption>
+              Research illustration · existing observations become a virtual population with spread, coupling and joint-shape readouts
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="risk">
+          <div class="narrative">
+            <div class="label">02 / Distribution-scale confidence</div>
+            <h2>Every virtual population comes with three calibrated confidence radii</h2>
+            <p>
+              A virtual population is more than an average response: it has spread, relationships and a
+              joint shape. We calibrate confidence radii separately for single-protein distributions, the
+              joint 20-dimensional distribution and protein-to-protein structure. Teams can see which parts
+              of the generated population are more stable and give wider-radius entries an earlier place in
+              experimental follow-up.
+            </p>
+            <div class="facts">
+              <div>
+                <b>About 90%</b>
+                <span>empirical coverage in the core cohort, calibrated across three result types</span>
+              </div>
+              <div>
+                <b>9 combinations</b>
+                <span>3 generation scenarios × 3 population result types</span>
+              </div>
+              <div>
+                <b>22,365</b>
+                <span>distribution-scale risk radii emitted by the 230-target runtime</span>
+              </div>
+            </div>
+            <a class="more" href="#catalog">
+              See how the capability catalog covers 230 targets
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/surface-protein-risk-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="A generated virtual population returns three calibrated confidence radii for single-protein spread, the joint 20-dimensional shape and protein coupling, at about 90 percent empirical coverage"
+                src="../assets/cases/surface-protein-risk-en.svg"
+              />
+              <span>View full image ↗</span>
+            </a>
+            <figcaption>
+              Research illustration · each generation reports confidence radii for single-protein spread, joint shape and protein coupling
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="story restored" id="catalog">
+          <div class="narrative">
+            <div class="label">03 / Capability catalog</div>
+            <h2>230 perturbation targets, organized into three evidence tiers</h2>
+            <p>
+              Targets differ in how much experimental observation is available. We organize them into a
+              standard tier, a sparse-observation tier and a known-guide tier. The standard and sparse
+              tiers both support three generation scenarios, with separately recalibrated radii for the
+              sparse tier. The known-guide tier completes a new culture or stimulation condition for an
+              observed guide. One interface returns a consistent result across all three.
+            </p>
+            <div class="facts">
+              <div>
+                <b>230 targets</b>
+                <span>covering 92.74% of the 248 candidate genes</span>
+              </div>
+              <div>
+                <b>99.34%</b>
+                <span>of valid single-guide cells enter the capability catalog</span>
+              </div>
+              <div>
+                <b>7,455 calls</b>
+                <span>runtime regression checks, each returning a population and confidence radii</span>
+              </div>
+            </div>
+            <a class="more" href="#catalog-detail">
+              See which questions each tier can answer
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/surface-protein-catalog-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="230 perturbation targets form three tiers: 179 standard targets, 25 sparse-observation targets and 26 known-guide targets, each mapped to supported generation scenarios"
+                src="../assets/cases/surface-protein-catalog-en.svg"
+              />
+              <span>View full image ↗</span>
+            </a>
+            <figcaption>
+              Research illustration · 230 perturbation targets organized by observation structure into three capability tiers
+            </figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="catalog-detail">
+          <div class="label">Capability map</div>
+          <h2>Three tiers map directly to three ways of completing an experiment</h2>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Tier</th>
+                  <th scope="col">Input → generated result</th>
+                  <th scope="col">Research question</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Tier">Standard · 179 targets</td>
+                  <td data-heading="Input → generated result">
+                    Two observed guides, known conditions or a known guide → virtual population + three confidence radii
+                  </td>
+                  <td data-heading="Research question">
+                    Complete a missing guide, compare a new environment or fill a third condition
+                  </td>
+                </tr>
+                <tr>
+                  <td data-heading="Tier">Sparse observation · 25 targets</td>
+                  <td data-heading="Input → generated result">
+                    All three generation scenarios → virtual population + radii recalibrated for the sparse cohort
+                  </td>
+                  <td data-heading="Research question">
+                    Build an initial comparable population prediction and identify which measurements to add
+                  </td>
+                </tr>
+                <tr>
+                  <td data-heading="Tier">Known guide · 26 targets</td>
+                  <td data-heading="Input → generated result">
+                    An observed guide + a new culture or stimulation condition → virtual population + matching radii
+                  </td>
+                  <td data-heading="Research question">
+                    Explore a new immune microenvironment or treatment condition on an existing perturbation
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Each stage completed independent acceptance: 6,444 held-guide checks in the core cohort, 900
+            validation folds in the sparse-observation cohort and 111 new-condition checks in the
+            known-guide cohort. The three tiers now run through one research runtime, with 7,455 call
+            regressions and 22,365 returned confidence radii.
+          </p>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / Research uses</div>
+          <h2>What decisions can this capability support?</h2>
+          <p>
+            It moves the question from “what happens on average?” to “how might this population be
+            distributed?”, fitting research design, candidate prioritization and follow-up planning before
+            the wet lab.
+          </p>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>01 / See population differences</span>
+                <span>Cell heterogeneity</span>
+              </div>
+              <h3>Separate consistent protein shifts from responses that split across cells</h3>
+              <p>
+                Compare the average response, single-cell spread and protein coupling to prioritize
+                perturbations with both a clear directional change and a distinct population structure.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>02 / Order follow-up work</span>
+                <span>Confidence radii</span>
+              </div>
+              <h3>Send experimental resources to results that are more stable and informative</h3>
+              <p>
+                Read the distribution together with its confidence radius. Tight-radius entries can enter
+                comparison earlier, while wider-radius entries can receive targeted measurements that add
+                information where it matters.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>03 / Broaden the candidate set</span>
+                <span>230 targets</span>
+              </div>
+              <h3>Build a large, comparable population atlas before the wet lab</h3>
+              <p>
+                Generate surface-protein population profiles for 230 perturbation targets in one format,
+                helping teams narrow a broad candidate set to the guide–condition combinations worth testing
+                first.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">
+                <span>04 / Design joint validation</span>
+                <span>Dry–wet loop</span>
+              </div>
+              <h3>Make every experimental round sharpen the next generation</h3>
+              <p>
+                Compare generated distributions and confidence radii with measured single-cell surface
+                protein data, inspect the proteins and conditions with the largest differences, then use
+                those observations to update the next prediction round.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="evidence">
+          <div class="label">05 / Runtime evidence</div>
+          <h2>The capability from generation to callable runtime now has end-to-end evidence</h2>
+          <p>
+            Key stages passed independent acceptance, and all three tiers now feed one runnable research
+            artifact. It returns virtual cell populations, single-protein and joint-distribution summaries
+            and three confidence radii across 179 standard targets, 25 sparse-observation targets and 26
+            known-guide targets.
+          </p>
+          <div class="facts">
+            <div>
+              <b>6,444</b>
+              <span>held-guide validations across the core scenarios</span>
+            </div>
+            <div>
+              <b>900</b>
+              <span>validation folds in the sparse-observation cohort</span>
+            </div>
+            <div>
+              <b>111</b>
+              <span>new-condition validations for known guides</span>
+            </div>
+            <div>
+              <b>7,455</b>
+              <span>final runtime call regressions</span>
+            </div>
+            <div>
+              <b>22,365</b>
+              <span>confidence radii returned by the final runtime</span>
+            </div>
+            <div>
+              <b>230 / 248</b>
+              <span>candidate genes included in the capability catalog</span>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="action" href="why-aiscience.html#co-validation">Validate the next cell model with us →</a>
+            <a class="action" href="virtual-cell-protein.html">Explore single-guide phenotype generation →</a>
+          </div>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">
+            Back to virtual cell studies
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="virtual-cell-protein.html">
+            Surface-protein phenotype generation
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="virtual-cell-distribution.html">
+            Single-cell heterogeneity in patient-derived organoids
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss your research project</h2>
+            <p>Tell us about your cell model, existing observations and the perturbation questions you want to answer first.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            Overview
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="capability-atlas.html">
+            Deliverables
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            Partnerships
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="../en/index.html#top">
+            <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

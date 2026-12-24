@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">A three-tier surface-protein capability catalog of 230 perturbation targets</title>
+  <desc id="desc">The catalog covers 230 perturbation targets: 179 standard targets support all three generation scenarios, 25 sparsely observed targets support all three scenarios with recalibrated radii, and 26 known-guide targets support new-condition completion.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".2"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="44" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">SURFACE-PROTEIN CAPABILITY CATALOG</text>
+  <text x="44" y="84" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="600">230 perturbation targets, organized into three evidence tiers</text>
+  <text x="44" y="108" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="14">Each target enters the tier it can serve reliably. The same input interface returns a virtual population and confidence radii.</text>
+  <line x1="44" y1="126" x2="1156" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(44 150)">
+    <rect width="430" height="320" rx="18" fill="#0a1721" stroke="#cfe7e4" stroke-opacity=".12"/>
+    <ellipse cx="215" cy="156" rx="180" ry="140" fill="url(#cyanHalo)"/>
+    <text x="24" y="34" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">230 TARGETS · ONE CATALOG</text>
+    <text x="24" y="69" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">230</text>
+    <text x="100" y="69" fill="#93a3aa" font-size="14">perturbation targets</text>
+    <g stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 18">
+      <line x1="62" y1="100" x2="458" y2="100" stroke="#6ddbf5"/><line x1="62" y1="118" x2="458" y2="118" stroke="#6ddbf5"/><line x1="62" y1="136" x2="458" y2="136" stroke="#6ddbf5"/><line x1="62" y1="154" x2="458" y2="154" stroke="#6ddbf5"/><line x1="62" y1="172" x2="458" y2="172" stroke="#6ddbf5"/><line x1="62" y1="190" x2="458" y2="190" stroke="#6ddbf5"/><line x1="62" y1="208" x2="458" y2="208" stroke="#6ddbf5"/>
+      <line x1="62" y1="226" x2="368" y2="226" stroke="#6ddbf5"/><line x1="386" y1="226" x2="458" y2="226" stroke="#c7f36b"/>
+      <line x1="62" y1="244" x2="404" y2="244" stroke="#c7f36b"/><line x1="422" y1="244" x2="458" y2="244" stroke="#ffb86b"/>
+      <line x1="62" y1="262" x2="458" y2="262" stroke="#ffb86b"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="13">
+      <circle cx="36" cy="290" r="5" fill="#6ddbf5"/><text x="50" y="295" fill="#b9d7e4">Standard 179</text>
+      <circle cx="164" cy="290" r="5" fill="#c7f36b"/><text x="178" y="295" fill="#dce9c2">Sparse 25</text>
+      <circle cx="288" cy="290" r="5" fill="#ffb86b"/><text x="302" y="295" fill="#f0d0a5">Known-guide 26</text>
+    </g>
+  </g>
+
+  <g transform="translate(504 150)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">STANDARD · 179 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">All three generation scenarios</text>
+    <text x="22" y="78" fill="#93a3aa" font-size="12">third guide, same condition · unseen guide, new condition · known guide, new condition</text>
+  </g>
+
+  <g transform="translate(504 254)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">RECALIBRATED · 25 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">All three scenarios, with recalibrated radii</text>
+    <text x="22" y="78" fill="#c7f36b" font-size="12">same / across / new condition → virtual population + recalibrated confidence radii</text>
+  </g>
+
+  <g transform="translate(504 358)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#ffb86b" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#ffb86b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">KNOWN-GUIDE · 26 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">Complete a new condition from an observed guide</text>
+    <text x="22" y="78" fill="#ffb86b" font-size="12">known guide + new culture or stimulation condition → virtual population + confidence radii</text>
+  </g>
+
+  <rect x="44" y="482" width="1112" height="22" rx="8" fill="#071018"/>
+  <text x="600" y="498" text-anchor="middle" fill="#7d9198" font-family="JetBrains Mono,Consolas,monospace" font-size="11" letter-spacing="1">230 / 248 GENES · 99.34% VALID SINGLE-GUIDE CELLS · 7,455 RUNTIME CALLS · 22,365 RADII</text>
+</svg>

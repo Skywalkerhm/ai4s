@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">230 个扰动靶点的三层表面蛋白能力目录</title>
+  <desc id="desc">能力目录覆盖 230 个扰动靶点：179 个标准靶点支持三种生成场景，25 个稀疏观测靶点支持三种场景并重新校准半径，26 个已知 guide 靶点支持新条件补全。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".2"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#8fa1a9"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="44" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">SURFACE-PROTEIN CAPABILITY CATALOG</text>
+  <text x="44" y="84" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="26" font-weight="600">230 个扰动靶点，按证据结构编排成三层能力目录</text>
+  <text x="44" y="108" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">每个靶点进入其能够稳定调用的能力层；同一套输入接口，统一输出虚拟细胞群体与可信半径。</text>
+  <line x1="44" y1="126" x2="1156" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(44 150)">
+    <rect width="430" height="320" rx="18" fill="#0a1721" stroke="#cfe7e4" stroke-opacity=".12"/>
+    <ellipse cx="215" cy="156" rx="180" ry="140" fill="url(#cyanHalo)"/>
+    <text x="24" y="34" fill="#93a3aa" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">230 TARGETS · ONE CATALOG</text>
+    <text x="24" y="69" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">230</text>
+    <text x="100" y="69" fill="#93a3aa" font-size="14">个扰动靶点</text>
+    <g stroke-width="10" stroke-linecap="round" stroke-dasharray="0.1 18">
+      <line x1="62" y1="100" x2="458" y2="100" stroke="#6ddbf5"/><line x1="62" y1="118" x2="458" y2="118" stroke="#6ddbf5"/><line x1="62" y1="136" x2="458" y2="136" stroke="#6ddbf5"/><line x1="62" y1="154" x2="458" y2="154" stroke="#6ddbf5"/><line x1="62" y1="172" x2="458" y2="172" stroke="#6ddbf5"/><line x1="62" y1="190" x2="458" y2="190" stroke="#6ddbf5"/><line x1="62" y1="208" x2="458" y2="208" stroke="#6ddbf5"/>
+      <line x1="62" y1="226" x2="368" y2="226" stroke="#6ddbf5"/><line x1="386" y1="226" x2="458" y2="226" stroke="#c7f36b"/>
+      <line x1="62" y1="244" x2="404" y2="244" stroke="#c7f36b"/><line x1="422" y1="244" x2="458" y2="244" stroke="#ffb86b"/>
+      <line x1="62" y1="262" x2="458" y2="262" stroke="#ffb86b"/>
+    </g>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">
+      <circle cx="36" cy="290" r="5" fill="#6ddbf5"/><text x="50" y="295" fill="#b9d7e4">标准层 179</text>
+      <circle cx="164" cy="290" r="5" fill="#c7f36b"/><text x="178" y="295" fill="#dce9c2">稀疏观测层 25</text>
+      <circle cx="308" cy="290" r="5" fill="#ffb86b"/><text x="322" y="295" fill="#f0d0a5">已知 guide 层 26</text>
+    </g>
+  </g>
+
+  <g transform="translate(504 150)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">STANDARD · 179 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="19" font-weight="600">三种生成场景全部开放</text>
+    <text x="22" y="78" fill="#93a3aa" font-size="12">同条件补第三条 guide · 新条件补未见 guide · 已知 guide 补新条件</text>
+  </g>
+
+  <g transform="translate(504 254)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">RECALIBRATED · 25 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="19" font-weight="600">三类场景继续开放，半径按稀疏观测重校准</text>
+    <text x="22" y="78" fill="#c7f36b" font-size="12">同条件 / 跨条件 / 新条件 → 虚拟细胞群体 + 重校准可信半径</text>
+  </g>
+
+  <g transform="translate(504 358)">
+    <rect width="652" height="92" rx="16" fill="#0a1721" stroke="#ffb86b" stroke-opacity=".24"/>
+    <text x="22" y="30" fill="#ffb86b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">KNOWN-GUIDE · 26 TARGETS</text>
+    <text x="22" y="54" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="19" font-weight="600">从已知 guide 出发，补全它的新培养或刺激条件</text>
+    <text x="22" y="78" fill="#ffb86b" font-size="12">已知 guide + 新条件 → 虚拟细胞群体 + 对应可信半径</text>
+  </g>
+
+  <rect x="44" y="482" width="1112" height="22" rx="8" fill="#071018"/>
+  <text x="600" y="498" text-anchor="middle" fill="#7d9198" font-family="JetBrains Mono,Consolas,monospace" font-size="11" letter-spacing="1">230 / 248 GENES · 99.34% VALID SINGLE-GUIDE CELLS · 7,455 RUNTIME CALLS · 22,365 RADII</text>
+</svg>

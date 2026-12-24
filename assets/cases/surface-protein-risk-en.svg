@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Three confidence radii for a generated virtual population</title>
+  <desc id="desc">Every generated virtual population reports calibrated radii for single-protein spread, the joint 20-dimensional population shape, and protein-to-protein relationships, at about ninety percent empirical coverage.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0d1a24"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="limeHalo"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".18"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfe7e4" stroke-opacity=".045"/></pattern>
+    <g id="cell"><circle r="18" fill="#102b36" stroke="#6ddbf5" stroke-width="1.6"/><circle r="5" fill="#6ddbf5" fill-opacity=".72"/><circle cx="-8" cy="-6" r="2" fill="#c7f36b"/><circle cx="8" cy="-6" r="2" fill="#c7f36b"/><circle cx="9" cy="7" r="2" fill="#ffb86b"/><circle cx="-8" cy="8" r="2" fill="#6ddbf5"/></g>
+    <g id="cellLime"><circle r="18" fill="#172c22" stroke="#c7f36b" stroke-width="1.6"/><circle r="5" fill="#c7f36b" fill-opacity=".76"/><circle cx="-8" cy="-6" r="2" fill="#6ddbf5"/><circle cx="8" cy="-7" r="2" fill="#ffb86b"/><circle cx="8" cy="7" r="2" fill="#c7f36b"/><circle cx="-8" cy="8" r="2" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="44" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">DISTRIBUTION-SCALE CONFIDENCE</text>
+  <text x="44" y="84" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="600">Every virtual population comes with three confidence radii</text>
+  <text x="44" y="108" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="14">Confidence now applies to the population itself: single-protein spread, the joint 20-dimensional shape and protein coupling.</text>
+  <line x1="44" y1="126" x2="1156" y2="126" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(44 152)">
+    <text x="0" y="0" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.4">GENERATED POPULATION</text>
+    <rect x="0" y="24" width="264" height="278" rx="18" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".25"/>
+    <ellipse cx="132" cy="137" rx="108" ry="100" fill="url(#limeHalo)"/>
+    <g transform="translate(58 77)"><use href="#cellLime"/></g>
+    <g transform="translate(105 60) scale(.92)"><use href="#cell"/></g>
+    <g transform="translate(158 70) scale(1.04)"><use href="#cellLime"/></g>
+    <g transform="translate(204 100) scale(.88)"><use href="#cell"/></g>
+    <g transform="translate(55 132) scale(1.04)"><use href="#cell"/></g>
+    <g transform="translate(106 119) scale(.9)"><use href="#cellLime"/></g>
+    <g transform="translate(158 126) scale(1.02)"><use href="#cell"/></g>
+    <g transform="translate(207 157) scale(.9)"><use href="#cellLime"/></g>
+    <g transform="translate(80 184) scale(.94)"><use href="#cellLime"/></g>
+    <g transform="translate(133 178) scale(1.02)"><use href="#cell"/></g>
+    <g transform="translate(183 191) scale(.88)"><use href="#cell"/></g>
+    <text x="132" y="250" text-anchor="middle" fill="#eef3ed" font-size="16" font-weight="600">One generated result</text>
+    <text x="132" y="273" text-anchor="middle" fill="#93a3aa" font-size="13">population + three confidence radii</text>
+  </g>
+
+  <g transform="translate(340 152)">
+    <rect width="242" height="278" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".22"/>
+    <text x="20" y="31" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">01 / PROTEIN SPREAD</text>
+    <text x="20" y="61" fill="#eef3ed" font-size="18" font-weight="600">Single-protein spread</text>
+    <text x="20" y="84" fill="#93a3aa" font-size="13">how widely each protein varies</text>
+    <line x1="34" y1="137" x2="208" y2="137" stroke="#425b67"/>
+    <rect x="68" y="112" width="106" height="50" rx="25" fill="url(#cyanHalo)" stroke="#6ddbf5" stroke-opacity=".56" stroke-dasharray="5 4"/>
+    <circle cx="102" cy="133" r="7" fill="#6ddbf5"/><circle cx="125" cy="151" r="7" fill="#c7f36b"/><circle cx="147" cy="122" r="7" fill="#ffb86b"/><circle cx="164" cy="143" r="6" fill="#6ddbf5"/>
+    <path d="M68 184H174" stroke="url(#bar)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M68 176V192M174 176V192" stroke="#c7f36b" stroke-width="3"/>
+    <text x="121" y="212" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="11">CALIBRATED RADIUS</text>
+    <text x="20" y="247" fill="#93a3aa" font-size="13">see the error boundary</text>
+  </g>
+
+  <g transform="translate(598 152)">
+    <rect width="242" height="278" rx="18" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".22"/>
+    <text x="20" y="31" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">02 / JOINT SHAPE</text>
+    <text x="20" y="61" fill="#eef3ed" font-size="18" font-weight="600">Joint 20-D distribution</text>
+    <text x="20" y="84" fill="#93a3aa" font-size="13">shape of the whole population</text>
+    <ellipse cx="121" cy="141" rx="86" ry="48" fill="url(#limeHalo)" stroke="#c7f36b" stroke-opacity=".5" stroke-dasharray="6 4"/>
+    <circle cx="68" cy="135" r="6" fill="#6ddbf5"/><circle cx="94" cy="119" r="6" fill="#6ddbf5"/><circle cx="112" cy="151" r="6" fill="#c7f36b"/><circle cx="140" cy="128" r="6" fill="#c7f36b"/><circle cx="158" cy="160" r="6" fill="#ffb86b"/><circle cx="176" cy="139" r="6" fill="#6ddbf5"/><circle cx="131" cy="169" r="5" fill="#6ddbf5"/>
+    <path d="M54 184H188" stroke="url(#bar)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M54 176V192M188 176V192" stroke="#c7f36b" stroke-width="3"/>
+    <text x="121" y="212" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="11">CALIBRATED RADIUS</text>
+    <text x="20" y="247" fill="#93a3aa" font-size="13">see the joint-shape boundary</text>
+  </g>
+
+  <g transform="translate(856 152)">
+    <rect width="300" height="278" rx="18" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".22"/>
+    <text x="20" y="31" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.1">03 / PROTEIN COUPLING</text>
+    <text x="20" y="61" fill="#eef3ed" font-size="18" font-weight="600">Protein relationships</text>
+    <text x="20" y="84" fill="#93a3aa" font-size="13">proteins that rise or fall together</text>
+    <g transform="translate(81 94)">
+      <rect width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".26"/><rect x="36" width="30" height="30" rx="5" fill="#c7f36b" fill-opacity=".68"/><rect x="72" width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".42"/><rect x="108" width="30" height="30" rx="5" fill="#ffb86b" fill-opacity=".52"/>
+      <rect y="36" width="30" height="30" rx="5" fill="#c7f36b" fill-opacity=".68"/><rect x="36" y="36" width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".22"/><rect x="72" y="36" width="30" height="30" rx="5" fill="#c7f36b" fill-opacity=".58"/><rect x="108" y="36" width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".38"/>
+      <rect y="72" width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".42"/><rect x="36" y="72" width="30" height="30" rx="5" fill="#c7f36b" fill-opacity=".58"/><rect x="72" y="72" width="30" height="30" rx="5" fill="#6ddbf5" fill-opacity=".2"/><rect x="108" y="72" width="30" height="30" rx="5" fill="#ffb86b" fill-opacity=".46"/>
+    </g>
+    <path d="M78 216H222" stroke="url(#bar)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M78 208V224M222 208V224" stroke="#c7f36b" stroke-width="3"/>
+    <text x="150" y="238" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="11">CALIBRATED RADIUS</text>
+    <text x="20" y="264" fill="#93a3aa" font-size="13">see the coupling-error boundary</text>
+  </g>
+
+  <rect x="44" y="454" width="1112" height="36" rx="12" fill="#071018" stroke="#cfe7e4" stroke-opacity=".1"/>
+  <text x="66" y="477" fill="#eef3ed" font-size="14">9 scenario × metric calibrations</text>
+  <text x="342" y="477" fill="#c7f36b" font-size="14">about 90% empirical coverage in the core cohort</text>
+  <text x="738" y="477" fill="#eef3ed" font-size="14">22,365 risk radii emitted by the 230-target runtime</text>
+</svg>
