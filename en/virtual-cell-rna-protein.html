@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RNA to Surface Protein | 13-Protein Response, Risk and Pathways | AIScience</title>
+    <meta
+      name="description"
+      content="Predict a 13-protein surface response from an RNA perturbation program, return a cohort-matched joint risk radius and read stable pathway signals. Across 1,132 target-by-condition tasks, held-task RMSE improves by 11.4% and median protein Pearson is 0.410."
+    />
+    <meta
+      name="keywords"
+      content="virtual cell, RNA perturbation, surface protein, protein response prediction, risk radius, pathway analysis, Perturb-ME, A375, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html" />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html" />
+    <meta property="og:title" content="RNA to Surface Protein | 13-Protein Response, Risk and Pathways | AIScience" />
+    <meta
+      property="og:description"
+      content="Turn one RNA perturbation program into a 13-protein surface response, a cohort-matched joint risk radius and stable pathway signals."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RNA to Surface Protein | 13-Protein Response, Risk and Pathways | AIScience" />
+    <meta
+      name="twitter:description"
+      content="Turn one RNA perturbation program into a 13-protein surface response, a cohort-matched joint risk radius and stable pathway signals."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html#webpage",
+            "name": "RNA to Surface Protein | 13-Protein Response, Risk and Pathways | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html",
+            "description": "Predict a 13-protein surface response from an RNA perturbation program, return a cohort-matched joint risk radius and read stable pathway signals.",
+            "inLanguage": "en",
+            "keywords": ["virtual cell", "RNA perturbation", "surface protein", "risk radius", "pathway analysis", "Perturb-ME"],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Virtual cells and single-cell perturbation",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "RNA to surface protein",
+                  "item": "https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top">
+          <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Therapeutics</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-rna-protein.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">
+          Contact
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              Back to virtual-cell studies
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / RNA-to-protein response</div>
+          <h1>From an RNA perturbation, read surface-protein response, risk and pathway signals</h1>
+          <p>
+            Given a target's RNA perturbation program, generate its response across 13 surface
+            proteins, return a risk radius covering the full response vector, and read stable pathway
+            signals linked to that response. RNA-level measurements become protein phenotypes, review
+            priorities and mechanism hypotheses that experimental teams can use.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#response">13-protein response <span aria-hidden="true">→</span></a>
+          <a class="more" href="#risk">Cohort-matched risk <span aria-hidden="true">→</span></a>
+          <a class="more" href="#pathways">Pathway signals <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">What teams can do <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">Evidence <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="response">
+          <div class="narrative">
+            <div class="label">01 / Surface-protein response</div>
+            <h2>Predict how 13 surface proteins change from the full RNA program</h2>
+            <p>
+              In the Low and High conditions of A375 Perturb-CITE-seq, we generate a held target's
+              response across 13 surface proteins relative to control. The model reads the target's RNA
+              perturbation program and returns a complete protein-response profile, so teams can compare
+              proteins moving together or in opposite directions.
+            </p>
+            <div class="facts">
+              <div><b>−11.4%</b><span>held-task RMSE versus the training-mean baseline</span></div>
+              <div><b>0.410</b><span>median Pearson across 13 proteins</span></div>
+              <div><b>13 / 13</b><span>proteins passing response-permutation and multiple-testing checks</span></div>
+            </div>
+            <a class="more" href="#evidence">
+              See all three cohorts
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="../assets/cases/rna-protein-triple-en.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="One RNA perturbation program generates a 13-protein surface response, a cohort-matched risk radius and interpretable pathway signals"
+                src="../assets/cases/rna-protein-triple-en.svg"
+              />
+              <span>Open figure ↗</span>
+            </a>
+            <figcaption>Capability schematic · RNA program → protein response, risk radius and pathway signals</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="wrap">
+        <section class="study" id="risk">
+          <div class="label">02 / Risk-aware review</div>
+          <h2>Each prediction returns a risk radius matched to its known cohort</h2>
+          <p>
+            Every generation returns not only a 13-protein point prediction, but also one joint risk
+            radius covering the full vector and a marginal radius for each protein. Teams can review
+            wider-radius tasks first and advance tasks with tighter, well-supported predictions.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Cohort</th>
+                  <th scope="col">Tasks / targets</th>
+                  <th scope="col">13-protein joint coverage</th>
+                  <th scope="col">Risk scale</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Cohort"><strong>All study tasks</strong></td>
+                  <td data-heading="Tasks / targets">1,132 / 1,090</td>
+                  <td data-heading="13-protein joint coverage"><strong>89.4%</strong></td>
+                  <td data-heading="Risk scale">Low 88.8% · High 90.3%</td>
+                </tr>
+                <tr>
+                  <td data-heading="Cohort"><strong>Published high-support cohort</strong></td>
+                  <td data-heading="Tasks / targets">235 / 221</td>
+                  <td data-heading="13-protein joint coverage"><strong>91.5%</strong></td>
+                  <td data-heading="Risk scale">Wider than the global scale and covers joint error across all 13 proteins</td>
+                </tr>
+                <tr>
+                  <td data-heading="Cohort"><strong>Expanded cohort</strong></td>
+                  <td data-heading="Tasks / targets">897 / 869</td>
+                  <td data-heading="13-protein joint coverage"><strong>88.9%</strong></td>
+                  <td data-heading="Risk scale">Median joint radius is 7.1% narrower than the global scale</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Risk follows the known cohort. The published high-support cohort receives a wider empirical
+            scale, while the expanded cohort receives a radius 7.1% narrower than the global scale. Each
+            prediction therefore enters review with risk information matched to its cohort.
+          </p>
+          <div class="facts">
+            <div><b>89.4%</b><span>joint empirical coverage across 1,132 tasks</span></div>
+            <div><b>91.5%</b><span>joint coverage in the 221-target published cohort</span></div>
+            <div><b>−7.1%</b><span>median radius change in the 869-target expanded cohort</span></div>
+          </div>
+        </section>
+
+        <section class="study" id="pathways">
+          <div class="label">03 / Mechanism hypotheses</div>
+          <h2>Beyond protein direction: the RNA signals that recur most reliably</h2>
+          <p>
+            We group RNA signals that recur across every target grouping into pathways and read them by
+            condition. Low and High contain 30 and 12 Hallmark pathways significant after multiple
+            testing; 413 stable RNA signals appear in both conditions. This gives teams a ranked entry
+            point for mechanism review.
+          </p>
+          <h3>Low condition: apoptosis, interferon, MYC and unfolded-protein response</h3>
+          <div class="facts">
+            <div><b>10.94×</b><span>apoptosis fold enrichment</span></div>
+            <div><b>9.49×</b><span>gamma-interferon response enrichment</span></div>
+            <div><b>9.72×</b><span>alpha-interferon response enrichment</span></div>
+            <div><b>9.60×</b><span>unfolded-protein response enrichment</span></div>
+          </div>
+          <h3>High condition: oxidative phosphorylation, MYC and interferon response</h3>
+          <div class="facts">
+            <div><b>6.53×</b><span>oxidative phosphorylation enrichment</span></div>
+            <div><b>4.79×</b><span>MYC-target enrichment</span></div>
+            <div><b>6.81×</b><span>alpha-interferon response enrichment</span></div>
+            <div><b>4.75×</b><span>gamma-interferon response enrichment</span></div>
+          </div>
+          <p>
+            These results connect protein processing, interferon and apoptosis in the Low condition with
+            mitochondrial metabolism and cell-state signals in High. They provide candidates for the next
+            independent perturbation, protein-measurement or mechanism experiment.
+          </p>
+        </section>
+
+        <section class="study" id="uses">
+          <div class="label">04 / What teams can do</div>
+          <h2>Three actions available as soon as a prediction is generated</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">01 / SEE</div>
+              <h3>See how the surface changes</h3>
+              <p>
+                Turn one target's RNA program into a 13-protein response before selecting antibodies or
+                scheduling flow-cytometry follow-up.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">02 / PRIORITIZE</div>
+              <h3>Order the next review batch</h3>
+              <p>
+                Read the joint and per-protein radii to move wide-risk tasks to the front and advance
+                well-supported predictions.
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">03 / EXPLAIN</div>
+              <h3>Choose mechanism hypotheses</h3>
+              <p>
+                Use stable pathways to narrow the discussion: apoptosis, interferon and protein
+                processing in Low; oxidative phosphorylation and MYC-related state in High.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="evidence">
+          <div class="label">05 / Evidence</div>
+          <h2>1,132 held tasks, compared across three cohorts</h2>
+          <p>
+            Targets are split by gene. The table compares the model with a training-mean baseline;
+            improvement is the drop in response error. The direction is consistent across all cohorts.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Cohort</th>
+                  <th scope="col">Tasks / targets</th>
+                  <th scope="col">Model RMSE / baseline</th>
+                  <th scope="col">Error reduction</th>
+                  <th scope="col">Median protein Pearson</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Cohort"><strong>All</strong></td>
+                  <td data-heading="Tasks / targets">1,132 / 1,090</td>
+                  <td data-heading="Model RMSE / baseline">0.1702 / 0.1921</td>
+                  <td data-heading="Error reduction"><strong>11.4%</strong></td>
+                  <td data-heading="Median protein Pearson"><strong>0.410</strong></td>
+                </tr>
+                <tr>
+                  <td data-heading="Cohort"><strong>Published high-support cohort</strong></td>
+                  <td data-heading="Tasks / targets">235 / 221</td>
+                  <td data-heading="Model RMSE / baseline">—</td>
+                  <td data-heading="Error reduction"><strong>17.4%</strong></td>
+                  <td data-heading="Median protein Pearson"><strong>0.492</strong></td>
+                </tr>
+                <tr>
+                  <td data-heading="Cohort"><strong>Expanded cohort</strong></td>
+                  <td data-heading="Tasks / targets">897 / 869</td>
+                  <td data-heading="Model RMSE / baseline">—</td>
+                  <td data-heading="Error reduction"><strong>7.8%</strong></td>
+                  <td data-heading="Median protein Pearson"><strong>0.374</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            The signal persists through 19 response permutations, 5 RNA mismatches and 3 alternative
+            fold assignments. All 13 proteins pass multiple-testing correction for both Pearson
+            direction and RMSE, and each protein has its own marginal interval within the joint result.
+          </p>
+        </section>
+
+        <section class="study" id="fit">
+          <div class="label">06 / Capability fit</div>
+          <h2>A new RNA-to-surface-protein layer in the virtual-cell workbench</h2>
+          <p>
+            This capability uses the 13-protein panel in the public
+            <a href="https://doi.org/10.6084/m9.figshare.33264225">Perturb-ME A375 Perturb-CITE-seq</a>
+            study. It turns RNA-level perturbation information into protein-level predictions, risk
+            scales and pathway clues, with an interface that can extend to larger protein panels, new
+            culture conditions and new perturbation studies.
+          </p>
+          <div class="actions">
+            <a class="action" href="virtual-cell.html">Back to virtual-cell studies →</a>
+            <a class="action" href="virtual-cell-rna-surface-population.html">Explore the 61-marker virtual population →</a>
+          </div>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html#rna-protein">
+            Back to the RNA-to-protein capability card
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="index.html#virtual-cell">
+            Back to the virtual-cell overview
+            <span aria-hidden="true">←</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss your project</h2>
+            <p>Tell us about your research question, available data and the decision you want to make.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            Overview
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="capability-atlas.html">
+            Deliverables
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            Partnerships
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="#top">
+            <img src="../assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience. All rights reserved.</small>
+          <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

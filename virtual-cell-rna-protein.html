@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RNA 到表面蛋白｜13 维响应、风险半径与通路线索 | AIScience</title>
+    <meta
+      name="description"
+      content="从 RNA 扰动程序预测 13 个表面蛋白响应，返回分队列联合风险半径，并读出稳定通路线索。覆盖 1,132 个靶点 × 条件任务，留出任务 RMSE 降低 11.4%，中位蛋白 Pearson 为 0.410。"
+    />
+    <meta
+      name="keywords"
+      content="虚拟细胞, RNA 扰动, 表面蛋白, 蛋白响应预测, 风险半径, 通路分析, Perturb-ME, A375, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html" />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html" />
+    <meta property="og:title" content="RNA 到表面蛋白｜13 维响应、风险半径与通路线索 | AIScience" />
+    <meta
+      property="og:description"
+      content="一份 RNA 扰动程序，输出 13 个表面蛋白响应、分队列联合风险半径与稳定通路线索。"
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <meta property="og:image:alt" content="AIScience | AI for Life Sciences" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RNA 到表面蛋白｜13 维响应、风险半径与通路线索 | AIScience" />
+    <meta
+      name="twitter:description"
+      content="一份 RNA 扰动程序，输出 13 个表面蛋白响应、分队列联合风险半径与稳定通路线索。"
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/social-preview.png?v=2" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://skywalkerhm.github.io/ai4s/#website",
+            "name": "AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/",
+            "inLanguage": ["zh-CN", "en"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html#webpage",
+            "name": "RNA 到表面蛋白｜13 维响应、风险半径与通路线索 | AIScience",
+            "url": "https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html",
+            "description": "从 RNA 扰动程序预测 13 个表面蛋白响应，返回分队列联合风险半径，并读出稳定通路线索。",
+            "inLanguage": "zh-CN",
+            "keywords": ["虚拟细胞", "RNA 扰动", "表面蛋白", "风险半径", "通路分析", "Perturb-ME"],
+            "isPartOf": {
+              "@id": "https://skywalkerhm.github.io/ai4s/#website"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "AIScience",
+                  "item": "https://skywalkerhm.github.io/ai4s/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "虚拟细胞与单细胞扰动响应预测",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "RNA 到表面蛋白",
+                  "item": "https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top">
+          <img src="assets/favicon.svg" width="40" height="40" alt="" />
+          AIScience
+        </a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-rna-protein.html" lang="en">EN</a>
+        <a class="contact" href="#contact">
+          联系我们
+          <span aria-hidden="true">↗</span>
+        </a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">
+              返回虚拟细胞研究
+              <span aria-hidden="true">←</span>
+            </a>
+          </div>
+          <div class="label">Virtual cells / RNA-to-protein response</div>
+          <h1>
+            从 RNA 扰动，<br />读出表面蛋白响应、风险与通路线索
+          </h1>
+          <p>
+            给定一个靶点扰动后的 RNA 程序，我们可以生成它的 13
+            个表面蛋白响应，返回覆盖整组蛋白的风险半径，并从稳定信号中读出与响应相关的通路线索。RNA
+            层的观测由此变成实验团队可读取的蛋白表型、复核顺序和下一轮机制假设。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#response">
+            13 维蛋白响应
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#risk">
+            分队列风险半径
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#pathways">
+            通路线索
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#uses">
+            团队拿到什么
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="#evidence">
+            证据概览
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <article class="story restored" id="response">
+          <div class="narrative">
+            <div class="label">01 / Surface-protein response</div>
+            <h2>从完整 RNA 程序，预测 13 个表面蛋白如何变化</h2>
+            <p>
+              在 A375 Perturb-CITE-seq 的 Low 与 High 条件下，我们为留出靶点生成 13
+              个表面蛋白相对于对照的响应向量。模型看到靶点的 RNA 扰动程序，输出完整的蛋白变化谱；实验团队可以进一步比较哪些蛋白同向变化、哪些方向相反。
+            </p>
+            <div class="facts">
+              <div><b>−11.4%</b><span>留出任务 RMSE 相对训练均值基线</span></div>
+              <div><b>0.410</b><span>13 个蛋白的中位 Pearson 相关</span></div>
+              <div><b>13 / 13</b><span>表面蛋白均通过响应置换对照与多重校正</span></div>
+            </div>
+            <a class="more" href="#evidence">
+              查看三套队列结果
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a
+              href="assets/cases/rna-protein-triple-zh.svg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                alt="一份 RNA 扰动程序输入后，同时输出 13 个表面蛋白响应、分队列风险半径与可解释的通路线索"
+                src="assets/cases/rna-protein-triple-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · RNA 扰动程序 → 蛋白响应、风险半径与通路线索</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="wrap">
+        <section class="study" id="risk">
+          <div class="label">02 / Risk-aware review</div>
+          <h2>同一套预测，返回与已知队列相匹配的风险半径</h2>
+          <p>
+            每次生成不只给出 13 个蛋白的点预测，还给出一组覆盖全部蛋白的联合风险半径，以及每个蛋白各自的边际半径。团队可以先把半径较宽的任务送去复核，再推进半径较窄的任务。
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">队列</th>
+                  <th scope="col">任务 / 靶点</th>
+                  <th scope="col">13 维联合覆盖</th>
+                  <th scope="col">风险刻度</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="队列"><strong>全部研究任务</strong></td>
+                  <td data-heading="任务 / 靶点">1,132 / 1,090</td>
+                  <td data-heading="13 维联合覆盖"><strong>89.4%</strong></td>
+                  <td data-heading="风险刻度">Low 88.8% · High 90.3%</td>
+                </tr>
+                <tr>
+                  <td data-heading="队列"><strong>已发布高支持队列</strong></td>
+                  <td data-heading="任务 / 靶点">235 / 221</td>
+                  <td data-heading="13 维联合覆盖"><strong>91.5%</strong></td>
+                  <td data-heading="风险刻度">相对统一刻度更宽，覆盖 13 个蛋白的联合误差</td>
+                </tr>
+                <tr>
+                  <td data-heading="队列"><strong>扩展队列</strong></td>
+                  <td data-heading="任务 / 靶点">897 / 869</td>
+                  <td data-heading="13 维联合覆盖"><strong>88.9%</strong></td>
+                  <td data-heading="风险刻度">中位联合半径比统一刻度收窄 7.1%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            风险刻度会跟随已知队列调整：已发布高支持队列获得更宽的读数，扩展队列的半径比统一刻度收窄
+            7.1%。这样，同样的预测可以带着更贴近所在队列的风险信息进入复核流程。
+          </p>
+          <div class="facts">
+            <div><b>89.4%</b><span>1,132 个任务的 13 维联合经验覆盖</span></div>
+            <div><b>91.5%</b><span>已发布 221 靶点队列的联合覆盖</span></div>
+            <div><b>−7.1%</b><span>扩展 869 靶点队列的中位半径变化</span></div>
+          </div>
+        </section>
+
+        <section class="study" id="pathways">
+          <div class="label">03 / Mechanism hypotheses</div>
+          <h2>不止给出蛋白方向，也指出哪些 RNA 信号最稳定</h2>
+          <p>
+            我们把在全部目标分组中反复出现的 RNA
+            信号汇总为通路，并按条件读取。Low 与 High 分别有 30 条和 12
+            条 Hallmark 通路达到多重校正后的显著水平，其中 413 个稳定 RNA
+            信号同时出现在两个条件中。这为机制讨论提供了可排序的入口。
+          </p>
+          <h3>Low 条件：凋亡、干扰素、MYC 与未折叠蛋白响应</h3>
+          <div class="facts">
+            <div><b>10.94×</b><span>凋亡通路富集</span></div>
+            <div><b>9.49×</b><span>γ-干扰素响应富集</span></div>
+            <div><b>9.72×</b><span>α-干扰素响应富集</span></div>
+            <div><b>9.60×</b><span>未折叠蛋白响应富集</span></div>
+          </div>
+          <h3>High 条件：氧化磷酸化、MYC 与干扰素响应</h3>
+          <div class="facts">
+            <div><b>6.53×</b><span>氧化磷酸化通路富集</span></div>
+            <div><b>4.79×</b><span>MYC 靶通路富集</span></div>
+            <div><b>6.81×</b><span>α-干扰素响应富集</span></div>
+            <div><b>4.75×</b><span>γ-干扰素响应富集</span></div>
+          </div>
+          <p>
+            这些结果把 Low 条件下的蛋白加工、干扰素与凋亡线索，以及 High
+            条件下的线粒体能量代谢和细胞状态线索，直接连接到可验证的生物学问题。它们适合作为下一轮独立扰动、蛋白测量或机制实验的候选假设。
+          </p>
+        </section>
+
+        <section class="study" id="uses">
+          <div class="label">04 / What teams can do</div>
+          <h2>团队拿到这套能力后，可以马上做三件事</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline">01 / SEE</div>
+              <h3>先看蛋白会怎么变</h3>
+              <p>
+                把靶点的 RNA 扰动程序转成 13 个表面蛋白响应，在挑选蛋白抗体或安排流式复核前，先形成完整的蛋白表型假设。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">02 / PRIORITIZE</div>
+              <h3>再排下一批复核顺序</h3>
+              <p>
+                读取任务对应的联合风险半径和单个蛋白半径，把较宽的风险任务放在前面，把已有支持的任务推进到下一阶段。
+              </p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline">03 / EXPLAIN</div>
+              <h3>最后选择机制假设</h3>
+              <p>
+                用稳定通路缩小讨论范围：Low 条件优先看凋亡、干扰素、蛋白加工；High
+                条件优先看氧化磷酸化与 MYC 相关状态。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="evidence">
+          <div class="label">05 / Evidence</div>
+          <h2>1,132 个留出任务，三套队列同时对照</h2>
+          <p>
+            目标按基因分组切分。下表比较模型与训练均值基线；“提升”表示响应误差下降。三套队列的结果方向一致，说明信号没有集中在单一子集。
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">队列</th>
+                  <th scope="col">任务 / 靶点</th>
+                  <th scope="col">模型 RMSE / 基线</th>
+                  <th scope="col">误差下降</th>
+                  <th scope="col">中位蛋白 Pearson</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="队列"><strong>全部</strong></td>
+                  <td data-heading="任务 / 靶点">1,132 / 1,090</td>
+                  <td data-heading="模型 RMSE / 基线">0.1702 / 0.1921</td>
+                  <td data-heading="误差下降"><strong>11.4%</strong></td>
+                  <td data-heading="中位蛋白 Pearson"><strong>0.410</strong></td>
+                </tr>
+                <tr>
+                  <td data-heading="队列"><strong>已发布高支持队列</strong></td>
+                  <td data-heading="任务 / 靶点">235 / 221</td>
+                  <td data-heading="模型 RMSE / 基线">—</td>
+                  <td data-heading="误差下降"><strong>17.4%</strong></td>
+                  <td data-heading="中位蛋白 Pearson"><strong>0.492</strong></td>
+                </tr>
+                <tr>
+                  <td data-heading="队列"><strong>扩展队列</strong></td>
+                  <td data-heading="任务 / 靶点">897 / 869</td>
+                  <td data-heading="模型 RMSE / 基线">—</td>
+                  <td data-heading="误差下降"><strong>7.8%</strong></td>
+                  <td data-heading="中位蛋白 Pearson"><strong>0.374</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            信号在 19 次响应置换、5 次 RNA
+            错配和 3 套重新分组中保持；13 个表面蛋白分别在 Pearson
+            方向与 RMSE 两项检验中通过多重校正。每个靶点的蛋白预测、风险半径、稳定 RNA
+            权重和通路结果均可回到同一批留出任务核对。
+          </p>
+        </section>
+
+        <section class="study" id="fit">
+          <div class="label">06 / Capability fit</div>
+          <h2>它为虚拟细胞工作台补上 RNA 到表面蛋白的一层</h2>
+          <p>
+            这套能力来自公开
+            <a href="https://doi.org/10.6084/m9.figshare.33264225">Perturb-ME A375 Perturb-CITE-seq</a>
+            的 13 蛋白面板。它把 RNA
+            层的扰动信息转成蛋白层可用的预测、风险刻度和通路线索，也为更大蛋白面板、新培养条件和新的扰动研究提供统一的接口。
+          </p>
+          <div class="actions">
+            <a class="action" href="virtual-cell.html">返回虚拟细胞研究 →</a>
+            <a class="action" href="virtual-cell-rna-surface-population.html">查看 61 维表面蛋白虚拟群体 →</a>
+          </div>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html#rna-protein">
+            返回 RNA 到表面蛋白能力卡
+            <span aria-hidden="true">←</span>
+          </a>
+          <a class="more" href="index.html#virtual-cell">
+            返回虚拟细胞总览
+            <span aria-hidden="true">←</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>聊聊你的研究项目</h2>
+            <p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p>
+          </div>
+          <address>
+            <strong>刘先生</strong>
+            <small>联合创始人 / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>黄先生</strong>
+            <small>联合创始人</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="footnav">
+          <a class="more" href="index.html#system">
+            研发概览
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="docs/capability-atlas.html">
+            交付清单
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="more" href="why-aiscience.html">
+            合作方式
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="base">
+          <a class="brand" href="#top">
+            <img src="assets/favicon.svg" width="40" height="40" alt="" />
+            AIScience
+          </a>
+          <small>© 2026 AIScience. All rights reserved.</small>
+          <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

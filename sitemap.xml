@@ -354,4 +354,24 @@
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/rna-surface-population-en.svg</image:loc></image:image>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/rna-surface-evidence-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/rna-protein-triple-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/rna-protein-triple-en.svg</image:loc></image:image>
+  </url>
 </urlset>

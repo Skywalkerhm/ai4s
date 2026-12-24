@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">从一份 RNA 扰动程序读出表面蛋白响应、分队列风险半径与通路线索</title>
+  <desc id="desc">RNA 扰动程序输入后，同时输出 13 个表面蛋白响应、按已知队列校准的联合风险半径，以及与响应相关的稳定通路信号。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071218"/>
+      <stop offset=".58" stop-color="#0a1c24"/>
+      <stop offset="1" stop-color="#0d2529"/>
+    </linearGradient>
+    <linearGradient id="input" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123541"/>
+      <stop offset="1" stop-color="#0b2028"/>
+    </linearGradient>
+    <linearGradient id="row" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#102932"/>
+      <stop offset="1" stop-color="#0c1c23"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" values="0 0 0 0 0.46 0 0 0 0 0.89 0 0 0 0 0.87 0 0 0 .18 0"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#75e2df"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI","Microsoft YaHei",sans-serif; }
+      .mono { font-family: Consolas,monospace; letter-spacing: 1.5px; }
+      .kicker { fill:#75e2df; font-size:13px; font-weight:600; }
+      .title { fill:#eff7fa; font-size:31px; font-weight:650; letter-spacing:-1px; }
+      .sub { fill:#9fb6bf; font-size:15px; }
+      .row-title { fill:#eff7fa; font-size:20px; font-weight:650; }
+      .row-copy { fill:#a8bcc5; font-size:14px; }
+      .metric { fill:#aef5be; font-size:25px; font-weight:650; }
+      .metric-note { fill:#8fa8b1; font-size:12px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="650" rx="22" fill="url(#bg)"/>
+  <circle cx="170" cy="330" r="180" fill="#75e2df" filter="url(#glow)"/>
+  <path d="M48 132H1152" stroke="#203943"/>
+  <text x="48" y="55" class="mono kicker">A375 · PERTURB-CITE-SEQ</text>
+  <text x="48" y="101" class="title">一份 RNA 扰动程序，读出三层可用结果</text>
+  <text x="48" y="128" class="sub">把扰动后的转录响应，转成实验团队可以读取的蛋白表型、复核顺序与机制假设。</text>
+
+  <rect x="48" y="166" width="255" height="355" rx="20" fill="url(#input)" stroke="#2d6670"/>
+  <text x="76" y="205" class="mono kicker">INPUT / 01</text>
+  <circle cx="175.5" cy="300" r="68" fill="#0a1920" stroke="#75e2df" stroke-opacity=".45"/>
+  <g fill="none" stroke="#75e2df" stroke-width="2" opacity=".9">
+    <path d="M137 300c15-28 61-28 77 0-16 28-62 28-77 0Z"/>
+    <path d="M175 271v58M153 280c15 13 29 26 44 40M198 280c-15 13-29 26-44 40"/>
+  </g>
+  <text x="175.5" y="403" text-anchor="middle" class="row-title">RNA 扰动程序</text>
+  <text x="175.5" y="435" text-anchor="middle" class="row-copy">18,670 个 RNA 特征</text>
+  <text x="175.5" y="459" text-anchor="middle" class="row-copy">靶点 × Low / High 条件</text>
+  <rect x="88" y="482" width="175" height="26" rx="13" fill="#153d42"/>
+  <text x="175.5" y="500" text-anchor="middle" fill="#bff7d0" font-size="12">未见靶点的留出预测</text>
+
+  <g fill="none" stroke="#75e2df" stroke-width="1.8" opacity=".72" marker-end="url(#arrow)">
+    <path d="M318 322 C350 322 350 211 394 211"/>
+    <path d="M318 338 C356 338 356 333 394 333"/>
+    <path d="M318 354 C350 354 350 458 394 458"/>
+  </g>
+
+  <g>
+    <rect x="404" y="166" width="748" height="106" rx="16" fill="url(#row)" stroke="#29454f"/>
+    <circle cx="447" cy="219" r="23" fill="#12333d" stroke="#75e2df" stroke-opacity=".5"/>
+    <text x="447" y="225" text-anchor="middle" fill="#75e2df" font-size="15" font-weight="700">01</text>
+    <text x="490" y="205" class="row-title">13 个表面蛋白响应</text>
+    <text x="490" y="233" class="row-copy">为留出靶点生成完整的 13 维蛋白响应向量，并标出主要变化方向。</text>
+    <rect x="930" y="192" width="184" height="54" rx="13" fill="#0a171d" stroke="#2a4a53"/>
+    <text x="951" y="217" class="metric">−11.4%</text>
+    <text x="951" y="235" class="metric-note">留出任务 RMSE</text>
+  </g>
+
+  <g>
+    <rect x="404" y="288" width="748" height="106" rx="16" fill="url(#row)" stroke="#29454f"/>
+    <circle cx="447" cy="341" r="23" fill="#12333d" stroke="#aef5be" stroke-opacity=".5"/>
+    <text x="447" y="347" text-anchor="middle" fill="#aef5be" font-size="15" font-weight="700">02</text>
+    <text x="490" y="327" class="row-title">分队列风险半径</text>
+    <text x="490" y="355" class="row-copy">13 个蛋白同时覆盖的经验刻度，帮助确定预测的复核优先级。</text>
+    <g>
+      <circle cx="954" cy="341" r="34" fill="#0a171d" stroke="#aef5be"/>
+      <text x="954" y="338" text-anchor="middle" fill="#eff7fa" font-size="16" font-weight="650">91.5%</text>
+      <text x="954" y="354" text-anchor="middle" class="metric-note">已发布队列</text>
+    </g>
+    <g>
+      <circle cx="1048" cy="341" r="28" fill="#0a171d" stroke="#75e2df"/>
+      <text x="1048" y="338" text-anchor="middle" fill="#eff7fa" font-size="14" font-weight="650">89.4%</text>
+      <text x="1048" y="353" text-anchor="middle" class="metric-note">全部任务</text>
+    </g>
+    <g>
+      <circle cx="1127" cy="341" r="25" fill="#0a171d" stroke="#ffb86b"/>
+      <text x="1127" y="338" text-anchor="middle" fill="#eff7fa" font-size="13" font-weight="650">88.9%</text>
+      <text x="1127" y="352" text-anchor="middle" class="metric-note">扩展队列</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="404" y="410" width="748" height="106" rx="16" fill="url(#row)" stroke="#29454f"/>
+    <circle cx="447" cy="463" r="23" fill="#12333d" stroke="#ffb86b" stroke-opacity=".62"/>
+    <text x="447" y="469" text-anchor="middle" fill="#ffb86b" font-size="15" font-weight="700">03</text>
+    <text x="490" y="449" class="row-title">可解释的通路线索</text>
+    <text x="490" y="477" class="row-copy">把稳定响应的 RNA 信号归拢为通路，为下一轮机制假设排序。</text>
+    <g font-size="12" font-weight="600">
+      <rect x="923" y="434" width="95" height="29" rx="14" fill="#19372f"/>
+      <text x="970.5" y="453" text-anchor="middle" fill="#bff7d0">凋亡 · 干扰素</text>
+      <rect x="1027" y="434" width="106" height="29" rx="14" fill="#3a3020"/>
+      <text x="1080" y="453" text-anchor="middle" fill="#ffd5a0">MYC · 氧化磷酸化</text>
+      <rect x="923" y="470" width="210" height="26" rx="13" fill="#102932"/>
+      <text x="1028" y="488" text-anchor="middle" fill="#a8bcc5">Low 30 条 · High 12 条通路 q≤0.05</text>
+    </g>
+  </g>
+
+  <rect x="48" y="557" width="1104" height="57" rx="15" fill="#091920" stroke="#213c45"/>
+  <text x="77" y="592" fill="#75e2df" class="mono" font-size="12">EVIDENCE SNAPSHOT</text>
+  <g font-size="16" fill="#d7e8ed">
+    <text x="307" y="592"><tspan font-weight="700" fill="#aef5be">1,132</tspan> 个靶点 × 条件任务</text>
+    <text x="564" y="592"><tspan font-weight="700" fill="#aef5be">1,090</tspan> 个留出靶点</text>
+    <text x="799" y="592"><tspan font-weight="700" fill="#aef5be">0.410</tspan> 中位蛋白 Pearson</text>
+    <text x="1033" y="592"><tspan font-weight="700" fill="#aef5be">13 / 13</tspan> 蛋白</text>
+  </g>
+</svg>

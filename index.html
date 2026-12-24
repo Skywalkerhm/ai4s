@@ -163,11 +163,12 @@
                 <div class="focus-key">A / VIRTUAL CELL</div>
                 <h2>虚拟细胞工作台</h2>
                 <p>
-                  哪些细胞会响应，预测有多可靠？我们比较单细胞响应分布，核对概率校准和跨细胞系迁移表现，找出患者来源类器官（PDO）中反应不同的细胞群，并进一步生成带三类可信半径的 20 维表面蛋白虚拟细胞，能力目录覆盖 230 个扰动靶点。
+                  哪些细胞会响应，预测有多可靠？我们比较单细胞响应分布，核对概率校准和跨细胞系迁移表现，找出患者来源类器官（PDO）中反应不同的细胞群，并生成带三类可信半径、覆盖 230 个扰动靶点的 20 维表面蛋白虚拟细胞；进一步从 RNA 扰动程序预测 13 个表面蛋白，返回分队列风险半径与稳定通路线索。
                 </p>
                 <div class="text-links">
                   <a href="virtual-cell.html#benchmarks">查看四组评估 →</a>
                   <a href="#workbench">六项研究 →</a>
+                  <a href="virtual-cell-rna-protein.html">RNA → 13 蛋白 →</a>
                   <a href="virtual-cell-protein-population.html">表面蛋白虚拟细胞 →</a>
                 </div>
               </article>
@@ -2221,6 +2222,36 @@
             </a>
           </div>
         </section>
+        <article class="story restored extension" id="rna-protein">
+          <div class="narrative">
+            <div class="label">Extension / RNA-to-protein response</div>
+            <h2>一份 RNA 扰动程序，预测 13 个表面蛋白，并给出风险半径与通路线索</h2>
+            <p>
+              给定靶点的 RNA
+              扰动程序，就能生成 13 个表面蛋白的完整响应。每次同时返回覆盖整组蛋白的联合风险半径和稳定通路线索；团队可以据此比较蛋白变化、安排复核优先顺序，并在
+              Low 与 High 条件下选择下一轮机制假设。
+            </p>
+            <div class="facts">
+              <div><b>1,132 任务</b><span>1,090 个靶点 · 13 个表面蛋白</span></div>
+              <div><b>−11.4%</b><span>留出任务 RMSE · 中位蛋白 Pearson 0.410</span></div>
+              <div><b>89.4%</b><span>13 蛋白联合风险半径的经验覆盖</span></div>
+            </div>
+            <a class="more" href="virtual-cell-rna-protein.html">
+              进入 RNA 到表面蛋白能力
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <figure class="result-image">
+            <a href="virtual-cell-rna-protein.html">
+              <img
+                alt="一份 RNA 扰动程序输出 13 个表面蛋白响应、分队列风险半径与稳定通路线索"
+                src="assets/cases/rna-protein-triple-zh.svg"
+              />
+              <span>查看能力详情 ↗</span>
+            </a>
+            <figcaption>RNA 到表面蛋白 · 蛋白响应、风险半径与通路线索</figcaption>
+          </figure>
+        </article>
         <article class="story restored extension" id="surface-protein-phenotype">
           <div class="narrative">
             <div class="label">Extension / Surface-protein phenotype generation</div>

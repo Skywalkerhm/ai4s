@@ -8,6 +8,7 @@
 
 虚拟细胞延伸能力：
 
+- [RNA 到表面蛋白](https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html) —— 从一份 RNA 扰动程序预测 13 个表面蛋白的完整响应，返回覆盖整组蛋白的联合风险半径与稳定通路线索；覆盖 1,132 个靶点 × 条件任务，留出任务 RMSE 降低 11.4%，中位蛋白 Pearson 为 0.410。
 - [表面蛋白虚拟细胞](https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html) —— 生成一群各有差异的 20 维表面蛋白虚拟细胞，附带单蛋白分布、联合分布和蛋白关联三类可信半径，能力目录覆盖 230 个扰动靶点。
 - [表面蛋白表型生成](https://skywalkerhm.github.io/ai4s/virtual-cell-protein.html) —— 从两条已知 guide 生成未见 guide 的 20 维表面蛋白表型，支持同条件补齐、跨条件预测与已知 guide 的新条件补全；覆盖 179 个靶点、3 种条件，完成 6,444 次留出验证，直接靶蛋白方向 26/30 一致，并为每次生成返回经验风险半径。
 - [热力学一致的真实参照迁移](https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html) —— 在真实 NTC 单细胞参照池上进行温和状态迁移；887 个 held-guide 任务中，均值 RMSE 与单细胞边际 W1 同时改善，中位有效样本量保持 97.6%，并满足可检查的涨落–耗散关系。
@@ -21,6 +22,7 @@ We help life science teams prioritize disease targets, assess binding sites and 
 
 Virtual-cell extensions:
 
+- [RNA-to-surface-protein response](https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html) — turn one RNA perturbation program into a 13-protein surface response, a joint risk radius and stable pathway signals; across 1,132 target-by-condition tasks, held-task RMSE improves by 11.4% and median protein Pearson is 0.410.
 - [Surface-protein virtual cells](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html) — generate a population of cells across 20 surface proteins, with confidence radii for single-protein spread, joint shape and protein coupling, and a catalog of 230 perturbation targets.
 - [Surface-protein phenotype generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein.html) — generate a 20-protein surface phenotype for an unseen guide from two observed guides, covering same-condition completion, cross-condition prediction and a new condition for a known guide; 179 targets, 3 conditions, 6,444 held-guide validations, 26/30 on-target direction agreement and an empirical risk radius for every generation.
 - [Physically consistent reference transport](https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html) — gently reweight real NTC single-cell references; across 887 held-guide tasks, mean RMSE and marginal W1 both improve, median effective sample size stays at 97.6%, and a checkable fluctuation–dissipation relation is satisfied.
