@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Faithful virtual-cell populations | Preserve real variation and balance templates | AIScience</title>
+    <meta
+      name="description"
+      content="Generate heterogeneity-preserving response populations from measured control cells, and assemble measured responses from multiple experimental contexts into integer-count populations for new paired perturbation tasks."
+    />
+    <meta
+      name="keywords"
+      content="virtual cells, faithful cell populations, response transport, single-cell heterogeneity, context templates, paired perturbation, CRISPRi, CRISPRa, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-population-fidelity.html" />
+    <meta property="og:title" content="Faithful virtual-cell populations | Preserve real variation and balance templates" />
+    <meta
+      property="og:description"
+      content="Measured control cells move gently along a predicted response direction, while measured responses across contexts are balanced into a new perturbation population."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/fidelity-transport-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Faithful virtual-cell populations" />
+    <meta
+      name="twitter:description"
+      content="Generate response change while preserving real cell variation, single-gene distributions, local joint structure and template diversity."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/fidelity-transport-en.svg" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Workflow</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-population-fidelity.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Faithful population generation</div>
+          <h1>Virtual cell populations that <br /><span class="nowrap">respond to perturbation</span><wbr /><span class="nowrap">without losing real variation</span></h1>
+          <p>
+            We can move measured control cells gently along a predicted response direction to generate a responding population that preserves cell-to-cell variation. We can also balance measured responses from multiple experimental contexts into an integer-count population for a new paired perturbation task.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#transport">Preserve variation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#transport-evidence">Transport results <span aria-hidden="true">→</span></a>
+          <a class="more" href="#context-template">Cross-context generation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#template-evidence">Template results <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Research uses <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="transport">
+          <div class="narrative">
+            <div class="label">01 / Heterogeneity-preserving transport</div>
+            <h2>Move measured control cells gently along a predicted direction to generate a varied response population</h2>
+            <p>
+              The input is a measured control population plus a target-response direction learned on training targets. The output is a virtual responding population in which every cell retains its own baseline state while the entire population moves by a calibrated response scale. The population mean, single-gene marginals and local gene-to-gene joint structure can therefore approach the predicted response together.
+            </p>
+            <div class="facts">
+              <div><b>63 / 100</b><span>test targets improve the full-gene mean response</span></div>
+              <div><b>67 / 100</b><span>test targets improve single-gene marginals</span></div>
+              <div><b>79 / 100</b><span>test targets improve local joint structure</span></div>
+              <div><b>100%</b><span>validation and test populations retain unique cell states</span></div>
+            </div>
+            <a class="more" href="#transport-evidence">See both held-out evaluations <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/fidelity-transport-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Measured control cells move along a predicted response direction to generate a varied virtual population that improves three population objectives"
+                src="../assets/cases/fidelity-transport-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability illustration · measured controls → calibrated response direction → varied virtual population</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="transport-evidence">
+          <div class="label">02 / Two held-out evaluations</div>
+          <h2>One frozen response scale improves all three objectives on validation and test targets</h2>
+          <p>
+            The direction is learned on training targets, and the executable 5% scale is selected only from out-of-fold training predictions. It is then frozen and applied to 50 validation and 100 test targets, with the same parameters and thresholds used at both endpoints.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Held-out targets</th>
+                  <th scope="col">Mean response improved</th>
+                  <th scope="col">Single-gene marginals improved</th>
+                  <th scope="col">Local joint structure improved</th>
+                  <th scope="col">Population fidelity</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Held-out targets">Validation · 50</td>
+                  <td data-heading="Mean response improved">35 / 50</td>
+                  <td data-heading="Single-gene marginals improved">40 / 50</td>
+                  <td data-heading="Local joint structure improved">39 / 50</td>
+                  <td data-heading="Population fidelity">100% unique · spread ratio 1.009</td>
+                </tr>
+                <tr>
+                  <td data-heading="Held-out targets">Test · 100</td>
+                  <td data-heading="Mean response improved">63 / 100</td>
+                  <td data-heading="Single-gene marginals improved">67 / 100</td>
+                  <td data-heading="Local joint structure improved">79 / 100</td>
+                  <td data-heading="Population fidelity">100% unique · spread ratio 0.999</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>150</b><span>validation and test targets in total</span></div>
+            <div><b>0.05</b><span>response scale selected on training data only</span></div>
+            <div><b>3 objectives</b><span>mean, marginals and local joint structure evaluated together</span></div>
+            <div><b>about 1.00</b><span>expression spread relative to measured controls at both endpoints</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="context-template">
+          <div class="narrative">
+            <div class="label">03 / Cross-context template transport</div>
+            <h2>Assemble measured responses from different contexts into a cell population for a new task</h2>
+            <p>
+              When both perturbation components have already been measured in other experimental contexts, we can reuse those real responding cells to generate a non-negative integer-count population for a new paired perturbation. The two components are balanced exactly, the context labels are spread evenly, and repeated use of the same real cell within a context is minimized.
+            </p>
+            <div class="facts">
+              <div><b>243</b><span>held paired perturbation tasks across two datasets</span></div>
+              <div><b>5 / 5</b><span>distribution, marginal, zero-rate, library and correlation measures preserved</span></div>
+              <div><b>100%</b><span>unique-template fraction and effective sample size</span></div>
+              <div><b>729 / 729</b><span>task-by-seed events satisfy the low-reuse limit</span></div>
+            </div>
+            <a class="more" href="#template-evidence">See results across datasets <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/context-template-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Measured single-component responses from multiple contexts are balanced and sampled with low reuse to generate an integer-count population for a new paired perturbation task"
+                src="../assets/cases/context-template-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability illustration · observed contexts → balanced low-reuse assembly → responding population for a new task</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="template-evidence">
+          <div class="label">04 / Results across datasets</div>
+          <h2>Two perturbation mechanisms preserve distributions while reducing template reuse</h2>
+          <p>
+            On THP-1 Cas13 and K562 CRISPRa 256-gene panels, the new generator is non-inferior to the previous context-template transport on all five distribution and structure measures, while genetic-correlation error falls on both datasets. Every generated cell comes from a different real-template index, and effective template sample size reaches its theoretical maximum.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Dataset and mechanism</th>
+                  <th scope="col">Held tasks</th>
+                  <th scope="col">Five distribution and structure measures</th>
+                  <th scope="col">Correlation error</th>
+                  <th scope="col">Template diversity</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Dataset and mechanism">THP-1 · Cas13</td>
+                  <td data-heading="Held tasks">156</td>
+                  <td data-heading="Five distribution and structure measures">5 / 5 non-inferior</td>
+                  <td data-heading="Correlation error">0.10797 → 0.10730</td>
+                  <td data-heading="Template diversity">100% unique · 100% ESS</td>
+                </tr>
+                <tr>
+                  <td data-heading="Dataset and mechanism">K562 · CRISPRa</td>
+                  <td data-heading="Held tasks">87</td>
+                  <td data-heading="Five distribution and structure measures">5 / 5 non-inferior</td>
+                  <td data-heading="Correlation error">0.10389 → 0.10181</td>
+                  <td data-heading="Template diversity">100% unique · 100% ESS</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>729 events</b><span>243 tasks replayed under three seeds each</span></div>
+            <div><b>0 violations</b><span>all satisfy the cell-count-aware integer reuse limit</span></div>
+            <div><b>2 mechanisms</b><span>Cas13 knockdown and CRISPRa activation</span></div>
+            <div><b>integer counts</b><span>every generated cell retains directly auditable expression counts</span></div>
+          </div>
+        </section>
+        <section class="collection" id="uses">
+          <div class="label">05 / Research uses</div>
+          <h2>What can these two capabilities do in a research program?</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / Complete a response population</span><span>Single-cell generation</span></div>
+              <h3>Generate a varied virtual response population for an unseen target</h3>
+              <p>For a 64-gene response program in H1 hESC CRISPRi, return population response change, single-gene distributions and local joint structure together.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / Check population realism</span><span>Heterogeneity assessment</span></div>
+              <h3>Predict average change without collapsing all cells into one state</h3>
+              <p>Use unique-cell fraction and expression spread to verify that response movement retains real cell-to-cell variation.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / Expand combination coverage</span><span>Cross-context transport</span></div>
+              <h3>Turn observed single-component and context responses into a new paired-population view</h3>
+              <p>Prioritize combinations that have not been measured, obtain comparable integer-count distributions, and then plan follow-up experiments.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / Control template repetition</span><span>Diversity audit</span></div>
+              <h3>Source each virtual cell from a different real cell wherever possible and report reuse</h3>
+              <p>Return unique-template fraction, maximum single-template use and effective sample size for batch comparison and research review.</p>
+            </article>
+          </div>
+        </section>
+        <section class="study" id="next">
+          <div class="label">06 / Extending the capability</div>
+          <h2>Scale faithful response populations across more cell backgrounds, genes and dynamic processes</h2>
+          <p>
+            The current instances cover 64-gene response programs in H1 hESC CRISPRi and 256-gene paired perturbation tasks in THP-1 Cas13 and K562 CRISPRa. Next we are extending training and validation to more cell states, transcriptome-scale panels, protein layers and time points, connecting faithful population generation to a multiscale virtual-cell workbench.
+          </p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-cross-cell.html">Cross-cell response generation <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-thermodynamic.html">Physically consistent reference transport <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss a research project</h2>
+            <p>Tell us about your research goal, available data and the result you need.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

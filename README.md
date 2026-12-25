@@ -8,6 +8,7 @@
 
 虚拟细胞延伸能力：
 
+- [保真虚拟细胞群体生成](https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html) —— 让真实对照细胞沿预测方向温和移动，在 50 个验证与 100 个测试靶点上同时改善群体均值、单基因分布和局部联合结构，且唯一细胞比例保持 100%；另可将跨实验条件的真实响应均衡组合，在两套数据、243 个任务、729 个 task × seed 事件上生成低复用、非负整数的成对扰动响应群体。
 - [跨细胞扰动响应生成](https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html) —— 从源细胞状态的扰动响应程序生成目标细胞状态的 7,092 维连续响应；2,216 个目标完成五折全部目标留出验证，84.4% 目标优于零响应，平均向量相关 0.537；高适配前 10% 的生成胜率为 99.1%，并支持独立 guide 输入、请求分诊、候选复核分层与离线重复回放。
 - [RNA 到表面蛋白](https://skywalkerhm.github.io/ai4s/virtual-cell-rna-protein.html) —— 从一份 RNA 扰动程序预测 13 个表面蛋白的完整响应，返回覆盖整组蛋白的联合风险半径与稳定通路线索；覆盖 1,132 个靶点 × 条件任务，留出任务 RMSE 降低 11.4%，中位蛋白 Pearson 为 0.410。
 - [表面蛋白虚拟细胞](https://skywalkerhm.github.io/ai4s/virtual-cell-protein-population.html) —— 生成一群各有差异的 20 维表面蛋白虚拟细胞，附带单蛋白分布、联合分布和蛋白关联三类可信半径，能力目录覆盖 230 个扰动靶点。
@@ -23,6 +24,7 @@ We help life science teams prioritize disease targets, assess binding sites and 
 
 Virtual-cell extensions:
 
+- [Faithful virtual-cell population generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-population-fidelity.html) — move measured control cells along a predicted response direction and improve the population mean, single-gene marginals and local joint structure on 50 validation and 100 test targets while retaining 100% unique cell states; also assemble measured responses across contexts into low-reuse non-negative integer-count paired-perturbation populations across 243 tasks and 729 task-by-seed events in two datasets.
 - [Cross-cell perturbation response generation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-cell.html) — generate a continuous 7,092-gene response in a target-cell state from a source-state perturbation program; five-fold validation covers all 2,216 targets, 84.4% beat the zero response, mean vector correlation is 0.537, the top-decile suitability win rate is 99.1%, and the interface supports independent-guide inputs, request triage, candidate-review tiers and deterministic offline replay.
 - [RNA-to-surface-protein response](https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-protein.html) — turn one RNA perturbation program into a 13-protein surface response, a joint risk radius and stable pathway signals; across 1,132 target-by-condition tasks, held-task RMSE improves by 11.4% and median protein Pearson is 0.410.
 - [Surface-protein virtual cells](https://skywalkerhm.github.io/ai4s/en/virtual-cell-protein-population.html) — generate a population of cells across 20 surface proteins, with confidence radii for single-protein spread, joint shape and protein coupling, and a catalog of 230 perturbation targets.

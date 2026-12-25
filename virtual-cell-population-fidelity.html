@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>保真虚拟细胞群体生成｜保留真实差异与低复用模板输运 | AIScience</title>
+    <meta
+      name="description"
+      content="从真实对照细胞生成保留异质性的响应群体，并把跨实验条件的真实响应组合成新任务的细胞群；在均值、单基因分布、局部联合结构、细胞离散度和模板多样性上同时给出可复核结果。"
+    />
+    <meta
+      name="keywords"
+      content="虚拟细胞, 保真细胞群体, 响应输运, 单细胞异质性, 上下文模板, 成对扰动, CRISPRi, CRISPRa, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-population-fidelity.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-population-fidelity.html" />
+    <meta property="og:title" content="保真虚拟细胞群体生成｜保留真实差异与低复用模板输运" />
+    <meta
+      property="og:description"
+      content="真实对照细胞沿预测方向温和移动；跨条件的真实响应被均衡组合成新任务的细胞群体。"
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/fidelity-transport-zh.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="保真虚拟细胞群体生成｜保留真实差异与低复用模板输运" />
+    <meta
+      name="twitter:description"
+      content="既生成响应变化，也保留真实的细胞差异、单基因分布、局部联合结构和模板多样性。"
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/fidelity-transport-zh.svg" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-population-fidelity.html" lang="en">EN</a>
+        <a class="contact" href="#contact">联系我们 <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Faithful population generation</div>
+          <h1>让虚拟细胞群体，<br /><span class="nowrap">既发生响应，</span><wbr /><span class="nowrap">也保留真实差异</span></h1>
+          <p>
+            我们可以让真实对照细胞沿预测方向温和移动，生成保留细胞间差异的响应群体；也可以把多个实验条件下的真实响应均衡组合，为新的成对扰动任务生成整数表达细胞群。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#transport">保留真实差异 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#transport-evidence">输运结果 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#context-template">跨条件生成 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#template-evidence">模板结果 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">研究用途 <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="transport">
+          <div class="narrative">
+            <div class="label">01 / 保异质性输运</div>
+            <h2>真实对照细胞沿预测方向温和移动，生成保留差异的响应群体</h2>
+            <p>
+              输入真实对照细胞与训练集学得的靶点响应方向，输出一群各有差异的虚拟响应细胞。每个细胞保留自己的基础状态，整群细胞再以校准后的幅度一起移动；群体均值、单基因分布和基因之间的局部联合结构因此可以同时变得更接近预测响应。
+            </p>
+            <div class="facts">
+              <div><b>63 / 100</b><span>测试靶点改善全基因平均响应</span></div>
+              <div><b>67 / 100</b><span>测试靶点改善单基因边际分布</span></div>
+              <div><b>79 / 100</b><span>测试靶点改善局部联合结构</span></div>
+              <div><b>100%</b><span>验证与测试群体保持唯一细胞状态</span></div>
+            </div>
+            <a class="more" href="#transport-evidence">看两端评价如何通过 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/fidelity-transport-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="真实对照细胞沿预测响应方向移动，生成保留细胞差异的虚拟响应群体，并在均值、单基因分布和局部联合结构三项上改善"
+                src="assets/cases/fidelity-transport-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 真实对照细胞池 → 校准响应方向 → 保异质性虚拟群体</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="transport-evidence">
+          <div class="label">02 / 两端评价</div>
+          <h2>同一个冻结幅度，在验证集和测试集都能同时改善三类目标</h2>
+          <p>
+            方向由训练靶点学习，5% 的可执行幅度也只由训练靶点的留出预测选择。随后在 50
+            个验证靶点和 100 个测试靶点上冻结使用，三次评价使用同一套参数与门槛。
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">留出靶点</th>
+                  <th scope="col">平均响应改善</th>
+                  <th scope="col">单基因边际改善</th>
+                  <th scope="col">局部联合改善</th>
+                  <th scope="col">群体保真</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="留出靶点">验证 · 50 个</td>
+                  <td data-heading="平均响应改善">35 / 50</td>
+                  <td data-heading="单基因边际改善">40 / 50</td>
+                  <td data-heading="局部联合改善">39 / 50</td>
+                  <td data-heading="群体保真">唯一比例 100% · 离散度比 1.009</td>
+                </tr>
+                <tr>
+                  <td data-heading="留出靶点">测试 · 100 个</td>
+                  <td data-heading="平均响应改善">63 / 100</td>
+                  <td data-heading="单基因边际改善">67 / 100</td>
+                  <td data-heading="局部联合改善">79 / 100</td>
+                  <td data-heading="群体保真">唯一比例 100% · 离散度比 0.999</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>150</b><span>验证与测试靶点合计</span></div>
+            <div><b>0.05</b><span>仅由训练数据选出的响应幅度</span></div>
+            <div><b>3 项</b><span>均值、边际与局部联合同时评价</span></div>
+            <div><b>约 1.00</b><span>两端的群体离散度与真实对照一致</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="context-template">
+          <div class="narrative">
+            <div class="label">03 / 跨条件模板输运</div>
+            <h2>把不同条件里的真实响应，组合成新任务的细胞群体</h2>
+            <p>
+              当两个扰动组分都已经在其他实验条件中出现时，我们可以复用这些真实响应细胞，为新的成对扰动任务生成非负整数表达群体。生成时让两种组分严格均衡、各上下文尽量均衡，并在同一上下文内尽量不重复使用同一个真实细胞。
+            </p>
+            <div class="facts">
+              <div><b>243 个</b><span>两套数据上的留出成对扰动任务</span></div>
+              <div><b>5 / 5 项</b><span>总体分布、边际、零值、文库与相关结构保持</span></div>
+              <div><b>100%</b><span>唯一模板比例与模板有效样本量</span></div>
+              <div><b>729 / 729</b><span>任务 × 种子全部满足低复用约束</span></div>
+            </div>
+            <a class="more" href="#template-evidence">看跨数据集结果 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/context-template-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="来自多个实验条件的真实单组分响应经均衡和低复用采样，生成新成对扰动任务的整数表达细胞群"
+                src="assets/cases/context-template-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 观测上下文 → 均衡低复用组合 → 新任务的响应细胞群</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="template-evidence">
+          <div class="label">04 / 跨数据集结果</div>
+          <h2>两套不同扰动机制的数据，都保持了分布并降低了模板复用</h2>
+          <p>
+            在 THP-1 Cas13 与 K562 CRISPRa 两套 256 基因面板数据上，新生成器相对原模板输运在五项分布与相关指标上全部非劣，遗传相关误差还同步下降。每个生成的细胞都来自不同的真实模板索引，模板有效样本量达到理论最大值。
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">数据与扰动机制</th>
+                  <th scope="col">留出任务</th>
+                  <th scope="col">五项分布与结构</th>
+                  <th scope="col">相关误差</th>
+                  <th scope="col">模板多样性</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="数据与扰动机制">THP-1 · Cas13</td>
+                  <td data-heading="留出任务">156</td>
+                  <td data-heading="五项分布与结构">5 / 5 非劣</td>
+                  <td data-heading="相关误差">0.10797 → 0.10730</td>
+                  <td data-heading="模板多样性">唯一比例 100% · ESS 100%</td>
+                </tr>
+                <tr>
+                  <td data-heading="数据与扰动机制">K562 · CRISPRa</td>
+                  <td data-heading="留出任务">87</td>
+                  <td data-heading="五项分布与结构">5 / 5 非劣</td>
+                  <td data-heading="相关误差">0.10389 → 0.10181</td>
+                  <td data-heading="模板多样性">唯一比例 100% · ESS 100%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>729 个事件</b><span>243 个任务分别在 3 个种子下重放</span></div>
+            <div><b>0 次超限</b><span>全部满足与细胞数一致的整数复用上限</span></div>
+            <div><b>2 套机制</b><span>Cas13 下调与 CRISPRa 上调</span></div>
+            <div><b>整数输出</b><span>每个生成细胞保留可直接审计的表达计数</span></div>
+          </div>
+        </section>
+        <section class="collection" id="uses">
+          <div class="label">05 / 研究用途</div>
+          <h2>这两项能力可以直接用于哪些研究问题？</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / 补全响应群体</span><span>单细胞生成</span></div>
+              <h3>为未见靶点生成一群有差异的虚拟响应细胞</h3>
+              <p>在 H1 hESC CRISPRi 的 64 基因响应程序上，同时给出群体响应变化、单基因分布和局部联合结构。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / 检查群体真实性</span><span>异质性评价</span></div>
+              <h3>避免只预测平均值，却把所有细胞压成同一种状态</h3>
+              <p>用唯一细胞比例与离散度直接检查虚拟群体，确保响应移动时仍保留真实的细胞间变化。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / 扩展组合扰动</span><span>跨条件输运</span></div>
+              <h3>把已有的单组分与上下文响应，扩展成新的成对扰动群体</h3>
+              <p>用于尚未测量的组合任务优先级判断，先得到可比较的整数表达分布，再安排后续实验。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / 控制模板重复</span><span>多样性审计</span></div>
+              <h3>让每个虚拟细胞尽量来自不同真实细胞，并逐次给出复用读数</h3>
+              <p>直接输出唯一模板比例、最大单模板使用次数与有效样本量，支持批次比较和研究复核。</p>
+            </article>
+          </div>
+        </section>
+        <section class="study" id="next">
+          <div class="label">06 / 向前扩展</div>
+          <h2>把“保留真实差异的响应群体”扩展到更多细胞背景、更多基因与动态过程</h2>
+          <p>
+            当前实例已经覆盖 H1 hESC CRISPRi 的 64 基因响应程序，以及 THP-1 Cas13、K562 CRISPRa
+            的 256 基因组合扰动任务。下一步沿着更多细胞状态、全转录组面板、蛋白层与时间点继续训练和验证，让保真群体生成逐步接入完整的跨尺度虚拟细胞工作台。
+          </p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-cross-cell.html">跨细胞响应生成 <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-thermodynamic.html">热力学一致的真实参照迁移 <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>聊聊你的研究项目</h2>
+            <p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p>
+          </div>
+          <address>
+            <strong>刘先生</strong>
+            <small>联合创始人 / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>黄先生</strong>
+            <small>联合创始人</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

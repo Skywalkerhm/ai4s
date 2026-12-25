@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">保留真实细胞差异的响应群体输运</title>
+  <desc id="desc">从真实对照细胞池出发，沿预测响应的校准方向温和移动，在未见靶点上同时改善群体均值、单基因边际分布和局部联合结构，并保留细胞间差异。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".2"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="limeHalo"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <g id="cellA"><circle r="18" fill="#102b39" stroke="#6ddbf5" stroke-width="2"/><circle r="5.5" fill="#6ddbf5" fill-opacity=".75"/><circle cx="-8" cy="-7" r="2" fill="#c7f36b"/><circle cx="8" cy="6" r="2.2" fill="#ffb86b"/></g>
+    <g id="cellB"><circle r="18" fill="#163126" stroke="#c7f36b" stroke-width="2"/><circle r="5.5" fill="#c7f36b" fill-opacity=".78"/><circle cx="8" cy="-7" r="2" fill="#6ddbf5"/><circle cx="-7" cy="8" r="2.2" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="46" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">H1 hESC · CRISPRi · RESPONSE-POPULATION TRANSPORT</text>
+  <text x="42" y="84" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">保留真实细胞差异的响应群体输运</text>
+  <text x="42" y="111" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">真实对照细胞沿预测响应方向温和移动，不把细胞压成同一个平均值。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="292" height="276" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.3">01 / REAL REFERENCE</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">真实对照细胞池</text>
+    <ellipse cx="146" cy="151" rx="112" ry="73" fill="url(#cyanHalo)"/>
+    <g transform="translate(62 119)"><use href="#cellA"/></g>
+    <g transform="translate(111 95)"><use href="#cellA" transform="scale(1.08)"/></g>
+    <g transform="translate(164 111)"><use href="#cellA" transform="scale(.9)"/></g>
+    <g transform="translate(214 144)"><use href="#cellA"/></g>
+    <g transform="translate(77 174)"><use href="#cellA" transform="scale(.92)"/></g>
+    <g transform="translate(133 188)"><use href="#cellA" transform="scale(1.06)"/></g>
+    <g transform="translate(191 181)"><use href="#cellA" transform="scale(.94)"/></g>
+    <text x="146" y="244" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">细胞各有个体状态与表达差异</text>
+  </g>
+
+  <g transform="translate(404 252)">
+    <circle r="32" fill="#0b1c25" stroke="#6ddbf5" stroke-opacity=".35"/>
+    <circle r="24" fill="none" stroke="url(#signal)" stroke-width="4" stroke-dasharray="112 39" transform="rotate(-90)"/>
+    <path d="M0-11v22m-8-7 8 8 8-8" fill="none" stroke="#c7f36b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="52" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing=".8">MOVE × 5%</text>
+    <text x="0" y="72" text-anchor="middle" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">均由训练集确定</text>
+  </g>
+
+  <g transform="translate(474 150)">
+    <rect width="684" height="276" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.3">02 / FAITHFUL VIRTUAL POPULATION</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">带真实差异的预测响应群体</text>
+    <ellipse cx="180" cy="153" rx="143" ry="77" fill="url(#limeHalo)"/>
+    <g transform="translate(73 123)"><use href="#cellB"/></g>
+    <g transform="translate(126 96)"><use href="#cellB" transform="scale(1.08)"/></g>
+    <g transform="translate(183 114)"><use href="#cellB" transform="scale(.9)"/></g>
+    <g transform="translate(238 139)"><use href="#cellB"/></g>
+    <g transform="translate(91 176)"><use href="#cellB" transform="scale(.92)"/></g>
+    <g transform="translate(151 187)"><use href="#cellB" transform="scale(1.06)"/></g>
+    <g transform="translate(210 179)"><use href="#cellB" transform="scale(.94)"/></g>
+    <g transform="translate(270 166)"><use href="#cellB" transform="scale(.88)"/></g>
+
+    <g transform="translate(382 91)">
+      <rect width="270" height="46" rx="14" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="16" y="29" fill="#d8e8ec" font-size="15" font-family="Segoe UI,Microsoft YaHei,sans-serif">群体均值</text>
+      <text x="254" y="30" text-anchor="end" fill="#c7f36b" font-size="20" font-weight="700" font-family="Segoe UI,sans-serif">63 / 100</text>
+    </g>
+    <g transform="translate(382 148)">
+      <rect width="270" height="46" rx="14" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="16" y="29" fill="#d8e8ec" font-size="15" font-family="Segoe UI,Microsoft YaHei,sans-serif">单基因边际分布</text>
+      <text x="254" y="30" text-anchor="end" fill="#c7f36b" font-size="20" font-weight="700" font-family="Segoe UI,sans-serif">67 / 100</text>
+    </g>
+    <g transform="translate(382 205)">
+      <rect width="270" height="46" rx="14" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="16" y="29" fill="#d8e8ec" font-size="15" font-family="Segoe UI,Microsoft YaHei,sans-serif">局部联合结构</text>
+      <text x="254" y="30" text-anchor="end" fill="#c7f36b" font-size="20" font-weight="700" font-family="Segoe UI,sans-serif">79 / 100</text>
+    </g>
+    <text x="517" y="276" text-anchor="middle" fill="#91a5ad" font-size="13" font-family="Segoe UI,Microsoft YaHei,sans-serif">100 个未见测试靶点中，三项指标同时改善的靶点数</text>
+  </g>
+
+  <rect x="42" y="448" width="1116" height="44" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+  <text x="600" y="476" text-anchor="middle" fill="#dce9e7" font-size="16" font-family="Segoe UI,Microsoft YaHei,sans-serif">在 50 个验证靶点与 100 个测试靶点上，细胞唯一比例均保持 100%，离散度与真实对照一致。</text>
+</svg>
