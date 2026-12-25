@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Generate, prioritize and review cross-cell candidates</title>
+  <desc id="desc">Cross-cell capabilities generate a complete response, identify which requests to generate first, and organize candidate matches into direct-use, review and deferred tiers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092c35"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="1200" height="680" rx="24" fill="url(#bg)"/><rect width="1200" height="680" rx="24" fill="url(#grid)"/>
+  <text x="48" y="62" fill="#eef5ef" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700">After generation, answer what to run first and what to review</text>
+  <text x="48" y="98" fill="#9fbac3" font-family="Segoe UI, Arial, sans-serif" font-size="18">Bring complete responses, request priority and candidate-review tiers into one research workflow</text>
+
+  <g transform="translate(42 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#6ddbf5" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">01 / GENERATE</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Generate in another cell state</text>
+    <g transform="translate(176 172)"><circle r="74" fill="url(#halo)" stroke="#6ddbf5" stroke-opacity=".3" stroke-width="12"/><circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="370 465" transform="rotate(-90)"/><text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">84.4%</text><text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Arial, sans-serif">targets beat zero</text></g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Arial, sans-serif">2,216 targets · 7,092 shared genes</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Arial, sans-serif">Five-fold · mean vector r = 0.537</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#6ddbf5" stroke-opacity=".2"/><text x="176" y="366" text-anchor="middle" fill="#6ddbf5" font-size="14" font-family="Segoe UI, Arial, sans-serif">Complete continuous response vector</text>
+  </g>
+
+  <g transform="translate(424 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#c7f36b" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">02 / PRIORITIZE</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Prioritize the best-fit requests</text>
+    <g transform="translate(176 172)"><circle r="74" fill="url(#halo)" stroke="#c7f36b" stroke-opacity=".3" stroke-width="12"/><circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="392 465" transform="rotate(-90)"/><text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">99.1%</text><text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Arial, sans-serif">top-decile win rate</text></g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Arial, sans-serif">Top 10% mean vector correlation 0.781</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Arial, sans-serif">Independent-guide Top 5: 100% beat zero</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#c7f36b" stroke-opacity=".2"/><text x="176" y="366" text-anchor="middle" fill="#c7f36b" font-size="14" font-family="Segoe UI, Arial, sans-serif">Start with high-fit requests, then expand</text>
+  </g>
+
+  <g transform="translate(806 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#6ddbf5" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">03 / MATCH + REVIEW</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Sort matches into review tiers</text>
+    <g transform="translate(176 172)"><circle r="74" fill="url(#halo)" stroke="#6ddbf5" stroke-opacity=".3" stroke-width="12"/><circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="382 465" transform="rotate(-90)"/><text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">96.9%</text><text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Arial, sans-serif">top-quartile precision</text></g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Arial, sans-serif">863 correct pairs · 2,216-target atlas</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Arial, sans-serif">Top 75 open calls · 86.7% precision</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#6ddbf5" stroke-opacity=".2"/><text x="176" y="366" text-anchor="middle" fill="#6ddbf5" font-size="14" font-family="Segoe UI, Arial, sans-serif">Use high · review middle · defer low</text>
+  </g>
+
+  <rect x="42" y="564" width="1116" height="74" rx="22" fill="#07131d" stroke="#d8efea" stroke-opacity=".12"/>
+  <text x="600" y="594" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">Move from generating one response to deciding what the next research round should inspect first</text>
+  <text x="600" y="621" text-anchor="middle" fill="#9fbac3" font-family="Segoe UI, Arial, sans-serif" font-size="16">Support batch research requests, candidate ranking and review triage so results feed directly into project decisions</text>
+</svg>

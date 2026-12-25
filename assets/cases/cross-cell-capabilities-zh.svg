@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">跨细胞生成、请求分诊与候选复核</title>
+  <desc id="desc">跨细胞能力包括生成完整响应、判断哪些请求更适合先生成，以及为候选匹配划分可直接采用、人工复核和暂缓处理的层级。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092c35"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="1200" height="680" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="680" rx="24" fill="url(#grid)"/>
+  <text x="48" y="62" fill="#eef5ef" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="31" font-weight="700">生成之后，还能回答“先做哪一个”和“哪一个该复核”</text>
+  <text x="48" y="98" fill="#9fbac3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="18">把完整响应、请求优先级和候选复核层级放进同一条研究流程</text>
+
+  <g transform="translate(42 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#6ddbf5" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">01 / GENERATE</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">生成另一种细胞状态的响应</text>
+    <g transform="translate(176 172)">
+      <circle r="74" fill="url(#halo)" stroke="#6ddbf5" stroke-opacity=".3" stroke-width="12"/>
+      <circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="370 465" transform="rotate(-90)"/>
+      <text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">84.4%</text>
+      <text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif">目标优于零响应</text>
+    </g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif">2,216 个目标 · 7,092 个共享基因</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Microsoft YaHei, sans-serif">五折全部目标留出后，平均向量相关 0.537</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#6ddbf5" stroke-opacity=".2"/>
+    <text x="176" y="366" text-anchor="middle" fill="#6ddbf5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif">完整连续响应向量</text>
+  </g>
+
+  <g transform="translate(424 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#c7f36b" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#c7f36b" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">02 / PRIORITIZE</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">先判断哪些请求更适合生成</text>
+    <g transform="translate(176 172)">
+      <circle r="74" fill="url(#halo)" stroke="#c7f36b" stroke-opacity=".3" stroke-width="12"/>
+      <circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="392 465" transform="rotate(-90)"/>
+      <text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">99.1%</text>
+      <text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif">高适配前 10% 胜率</text>
+    </g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif">Top10% 平均向量相关 0.781</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Microsoft YaHei, sans-serif">独立 guide 输入 Top5：100% 优于零响应</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#c7f36b" stroke-opacity=".2"/>
+    <text x="176" y="366" text-anchor="middle" fill="#c7f36b" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif">先做高适配请求，再扩展覆盖</text>
+  </g>
+
+  <g transform="translate(806 136)">
+    <rect width="352" height="396" rx="24" fill="#0a1721" stroke="#6ddbf5" stroke-opacity=".28"/>
+    <text x="24" y="38" fill="#6ddbf5" font-family="JetBrains Mono, Consolas, monospace" font-size="13" letter-spacing="1.4">03 / MATCH + REVIEW</text>
+    <text x="24" y="76" fill="#f2f7f4" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">为候选匹配划分复核层级</text>
+    <g transform="translate(176 172)">
+      <circle r="74" fill="url(#halo)" stroke="#6ddbf5" stroke-opacity=".3" stroke-width="12"/>
+      <circle r="74" fill="none" stroke="url(#signal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="382 465" transform="rotate(-90)"/>
+      <text y="-4" text-anchor="middle" fill="#f2f7f4" font-size="35" font-weight="700" font-family="Segoe UI, sans-serif">96.9%</text>
+      <text y="23" text-anchor="middle" fill="#9fbac3" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif">高稳定 25% 精度</text>
+    </g>
+    <text x="176" y="286" text-anchor="middle" fill="#d8e8ec" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif">2,216 目标图谱恢复 863 个正确配对</text>
+    <text x="176" y="318" text-anchor="middle" fill="#a9c5ce" font-size="15" font-family="Segoe UI, Microsoft YaHei, sans-serif">开放候选前 75 个：86.7% 精度，未筛选为 33.7%</text>
+    <rect x="24" y="344" width="304" height="32" rx="12" fill="#071018" stroke="#6ddbf5" stroke-opacity=".2"/>
+    <text x="176" y="366" text-anchor="middle" fill="#6ddbf5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif">高置信采用 · 中段复核 · 低段暂缓</text>
+  </g>
+
+  <rect x="42" y="564" width="1116" height="74" rx="22" fill="#07131d" stroke="#d8efea" stroke-opacity=".12"/>
+  <text x="600" y="594" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="21" font-weight="700">从“生成一条响应”走到“决定下一轮实验先看什么”</text>
+  <text x="600" y="621" text-anchor="middle" fill="#9fbac3" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16">支持批量研究请求、候选排序与复核分流，让计算结果直接进入项目决策</text>
+</svg>

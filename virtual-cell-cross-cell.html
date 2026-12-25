@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>跨细胞扰动响应生成｜生成、分诊与候选复核 | AIScience</title>
+    <meta
+      name="description"
+      content="从一份扰动响应程序生成另一种细胞状态的 7,092 维连续响应，并判断哪些请求更适合先做、哪些候选值得进入复核。覆盖 2,216 个扰动目标、五折全目标验证和独立 guide 输入验证。"
+    />
+    <meta
+      name="keywords"
+      content="虚拟细胞, 跨细胞响应生成, 扰动响应, 细胞状态迁移, 生成适配性, 候选复核, K562, RPE1, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <meta property="og:title" content="跨细胞扰动响应生成｜生成、分诊与候选复核" />
+    <meta
+      property="og:description"
+      content="输入一份扰动响应程序，生成另一种细胞状态的完整变化；同时判断先生成哪些请求，并为候选匹配安排复核顺序。"
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/cross-cell-generation-zh.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="跨细胞扰动响应生成｜生成、分诊与候选复核" />
+    <meta
+      name="twitter:description"
+      content="从一份扰动响应程序到另一种细胞状态的 7,092 维连续响应，并直接给出请求优先级与候选复核分层。"
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/cross-cell-generation-zh.svg" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-cross-cell.html" lang="en">EN</a>
+        <a class="contact" href="#contact">联系我们 <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Cross-cell response generation</div>
+          <h1>从一份扰动响应，<br /><span class="nowrap">生成另一种细胞状态的</span><wbr /><span class="nowrap">完整变化</span></h1>
+          <p>
+            给定一个扰动在源细胞状态中的完整响应程序，我们可以生成它在目标细胞状态中的 7,092
+            维连续变化，并在生成前判断哪些请求更适合优先处理。批量候选还可以按证据强弱进入采用、复核或暂缓层级，直接服务下一轮研究和实验安排。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">能力是什么 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">关键证据 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#prioritize">先生成哪个 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#candidates">候选怎么复核 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#workflow">离线批量研究 <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / 能做什么</div>
+            <h2>输入一条扰动程序，输出另一种细胞状态里的完整响应谱</h2>
+            <p>
+              输入是源细胞状态中已经测到的扰动响应，输出是目标细胞状态中 7,092
+              个共享基因的连续升高或降低。它不止给出一个方向或少数标记，而是生成一整条可比对、可排序、可用于下一轮研究的响应向量。
+            </p>
+            <div class="facts">
+              <div><b>7,092 个基因</b><span>完整连续响应向量</span></div>
+              <div><b>2,216 个目标</b><span>全部目标参与五折留出验证</span></div>
+              <div><b>84.4%</b><span>目标生成的误差低于零响应</span></div>
+              <div><b>0.537</b><span>平均目标响应向量相关</span></div>
+            </div>
+            <a class="more" href="#evidence">看五折与独立输入证据 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/cross-cell-generation-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="一份源细胞状态扰动程序经过适配性分诊和响应生成，输出目标细胞状态的 7,092 维连续响应"
+                src="assets/cases/cross-cell-generation-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 源细胞扰动程序 → 生成适配性 → 目标细胞完整响应</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="evidence">
+          <div class="narrative">
+            <div class="label">02 / 关键证据</div>
+            <h2>两条证据线：全目标留出，以及另一套独立 guide 输入</h2>
+            <p>
+              在全部 2,216
+              个目标上，每个目标都严格留出一次；生成误差比零响应下降 32.8%，84.4% 的目标优于零响应。换用另一套独立
+              guide 库产生的输入时，10 个目标中 9 个仍优于零响应，平均向量相关达到 0.588，误差下降 35.6%。
+            </p>
+            <div class="facts">
+              <div><b>5 / 5 折</b><span>每个目标严格留出一次</span></div>
+              <div><b>−32.8%</b><span>全目标生成误差相对零响应</span></div>
+              <div><b>9 / 10</b><span>独立 guide 输入优于零响应</span></div>
+              <div><b>−35.6%</b><span>独立输入生成误差相对零响应</span></div>
+            </div>
+            <a class="more" href="#prioritize">看如何决定先生成哪个 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/cross-cell-capabilities-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="跨细胞能力覆盖完整响应生成、请求适配性分诊和候选复核分层，并给出主要验证数字"
+                src="assets/cases/cross-cell-capabilities-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 生成、请求优先级与候选复核在同一研究流程中衔接</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="prioritize">
+          <div class="label">03 / 先生成哪一个</div>
+          <h2>在运行前给出适配性排序，把高匹配请求放到前面</h2>
+          <p>
+            对一批待生成请求，系统先读取它们与已有研究覆盖的接近程度，再给出可直接排序的适配性读数。高适配请求优先进入生成和实验设计，扩展区用于增加覆盖，低适配请求可以补充数据或交给人工复核。
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr><th scope="col">请求区域</th><th scope="col">可以期待什么</th><th scope="col">项目结果</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="请求区域">高适配前 10%</td>
+                  <td data-heading="可以期待什么">优先安排生成与后续实验</td>
+                  <td data-heading="项目结果">220 / 222（99.1%）优于零响应，平均向量相关 0.781，误差下降 61.2%</td>
+                </tr>
+                <tr>
+                  <td data-heading="请求区域">高适配前 25%</td>
+                  <td data-heading="可以期待什么">作为更宽的可靠生成区</td>
+                  <td data-heading="项目结果">96.9% 的目标优于零响应，平均向量相关 0.724</td>
+                </tr>
+                <tr>
+                  <td data-heading="请求区域">独立 guide 输入</td>
+                  <td data-heading="可以期待什么">跨实验来源安排生成批次</td>
+                  <td data-heading="项目结果">适配性最高的 5 个输入 100% 优于零响应，误差相对零响应下降 48.6%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="study" id="candidates">
+          <div class="label">04 / 候选怎么复核</div>
+          <h2>给出候选匹配，再把结果分成“高置信、人工复核、暂缓”三层</h2>
+          <p>
+            当研究者手里有一批扰动响应程序，需要知道它们对应候选图谱中的哪一个目标时，系统会返回候选顺序和高置信分层。在完整
+            2,216 目标图谱中，可以恢复 863 个正确的一对一配对；稳定性最高的 25% 达到 96.9%
+            精度，并保留 62.2% 的正确结果。面对开放候选时，前 75 个高边际调用把 Top-1 精度从 33.7% 提高到 86.7%。
+          </p>
+          <div class="facts">
+            <div><b>863</b><span>完整图谱中恢复的正确一对一配对</span></div>
+            <div><b>96.9%</b><span>稳定性最高 25% 的匹配精度</span></div>
+            <div><b>86.7%</b><span>开放候选前 75 个调用的 Top-1 精度</span></div>
+            <div><b>3 层</b><span>高置信采用 · 中段复核 · 低段暂缓</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="workflow">
+          <div class="narrative">
+            <div class="label">05 / 离线批量研究</div>
+            <h2>一次输入多条扰动程序，稳定返回完整响应和分诊读数</h2>
+            <p>
+              生成器已经封装为可离线加载的研究制品。研究者一次可以放入多条扰动响应，批量得到目标细胞状态的完整响应、适配性读数和一个更保守的基因级安全视图；相同输入重复运行会得到逐元素一致的结果，适合做候选回放、批次比较和研究复核。
+            </p>
+            <div class="facts">
+              <div><b>批量输入</b><span>多条扰动程序一次生成</span></div>
+              <div><b>完整输出</b><span>目标响应 · 适配性 · 保守视图</span></div>
+              <div><b>确定性</b><span>相同输入重复运行结果一致</span></div>
+              <div><b>离线</b><span>无需外部服务即可完成研究回放</span></div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/cross-cell-generation-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="离线批量输入仍按源状态扰动程序、适配性分诊和目标状态完整响应的路径输出结果"
+                src="assets/cases/cross-cell-generation-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>研究接口 · 批量输入、完整响应、适配性读数与可重复回放</figcaption>
+          </figure>
+        </article>
+        <section class="collection" id="uses">
+          <div class="label">06 / 研究用途</div>
+          <h2>这套能力可以直接进入哪些研究问题？</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / 扩大现有观测</span><span>响应生成</span></div>
+              <h3>从一个细胞状态的扰动结果，预看另一个状态会怎样变化</h3>
+              <p>把已有实验覆盖扩展到目标细胞状态，先得到完整响应谱，再挑选最值得验证的基因和方向。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / 安排计算批次</span><span>请求分诊</span></div>
+              <h3>先用适配性排序，把有限算力和复核时间留给更适合的请求</h3>
+              <p>高适配请求进入第一批，中适配请求扩大覆盖，低适配请求补充数据后再生成。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / 候选身份检索</span><span>匹配复核</span></div>
+              <h3>为一批响应程序给出候选目标，并告诉团队哪些可以先用</h3>
+              <p>高置信结果直接进入下一轮分析，中段结果安排人工复核，低段结果暂缓判断。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / 可重复研究</span><span>离线回放</span></div>
+              <h3>把一次分析变成可重复回放的研究批次</h3>
+              <p>相同输入得到一致输出，便于团队复核假设、比较候选和复现项目结论。</p>
+            </article>
+          </div>
+        </section>
+        <section class="study" id="scope">
+          <div class="label">07 / 当前覆盖与下一步</div>
+          <h2>从一对细胞状态出发，继续扩展为更完整的虚拟细胞能力</h2>
+          <p>
+            当前实例覆盖 K562 到 RPE1 的 7,092 个共享基因处理响应，包含 2,216
+            个内部目标、五折全部目标验证、独立 K562-Essential guide 输入，以及完整图谱和开放候选的匹配分诊。它已经成为一套可批量、可回放的研究接口，适合用于候选预筛、实验优先级和跨细胞状态响应研究。
+          </p>
+          <p>
+            下一步将沿着更多细胞状态、更多基因层、蛋白响应、单细胞分布和动态时间点继续扩展，把“生成一条响应”逐步连成覆盖多尺度、多层次的虚拟细胞工作台。
+          </p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-rna-protein.html">RNA 到表面蛋白 <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-protein.html">表面蛋白表型生成 <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>聊聊你的研究项目</h2>
+            <p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p>
+          </div>
+          <address>
+            <strong>刘先生</strong>
+            <small>联合创始人 / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>黄先生</strong>
+            <small>联合创始人</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

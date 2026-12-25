@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cross-Cell Perturbation Response Generation | AIScience</title>
+    <meta
+      name="description"
+      content="Generate a 7,092-gene continuous response in a target-cell state from a perturbation program, rank which requests to generate first and organize candidate matches into review tiers. Validated across 2,216 targets and an independent guide library."
+    />
+    <meta
+      name="keywords"
+      content="virtual cell, cross-cell response generation, perturbation response, cell-state transfer, generation suitability, candidate review, K562, RPE1, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-cell.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-cell.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-cell.html" />
+    <meta property="og:title" content="Cross-Cell Perturbation Response Generation | AIScience" />
+    <meta
+      property="og:description"
+      content="Turn one perturbation program into a complete response in another cell state, decide which requests to generate first and route candidate matches to the right review tier."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/cross-cell-generation-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cross-Cell Perturbation Response Generation | AIScience" />
+    <meta
+      name="twitter:description"
+      content="Generate a complete 7,092-gene response in another cell state, then prioritize requests and candidate matches for the next research round."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/cross-cell-generation-en.svg" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-cross-cell.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual cell studies <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Cross-cell response generation</div>
+          <h1>Turn one perturbation response into a complete response in another cell state</h1>
+          <p>
+            Given a perturbation program measured in a source-cell state, generate its complete 7,092-gene
+            response in a target-cell state. Before generation, rank which requests are better fits. For a
+            batch of candidates, return the match order and route results into direct-use, review or deferred
+            tiers for the next research round.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">What it does <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">Key evidence <span aria-hidden="true">→</span></a>
+          <a class="more" href="#prioritize">What to run first <span aria-hidden="true">→</span></a>
+          <a class="more" href="#candidates">How to review candidates <span aria-hidden="true">→</span></a>
+          <a class="more" href="#workflow">Offline batches <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / What we can do</div>
+            <h2>Turn one perturbation program into a complete response vector in the target-cell state</h2>
+            <p>
+              The input is a perturbation response measured in a source-cell state. The output is the
+              continuous rise or fall of 7,092 shared genes in a target-cell state. Instead of returning only
+              one direction or a small marker panel, the system generates a full vector that can be compared,
+              ranked and carried into the next research step.
+            </p>
+            <div class="facts">
+              <div><b>7,092 genes</b><span>complete continuous response vector</span></div>
+              <div><b>2,216 targets</b><span>all targets validated with one held-out fold</span></div>
+              <div><b>84.4%</b><span>targets with lower error than the zero response</span></div>
+              <div><b>0.537</b><span>mean target-response vector correlation</span></div>
+            </div>
+            <a class="more" href="#evidence">See five-fold and independent-input evidence <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/cross-cell-generation-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="A source-state perturbation program passes through suitability triage and response generation to return a 7,092-gene continuous response in the target-cell state"
+                src="../assets/cases/cross-cell-generation-en.svg"
+              />
+              <span>Open the full figure ↗</span>
+            </a>
+            <figcaption>Capability · source perturbation program → suitability → complete target-state response</figcaption>
+          </figure>
+        </article>
+        <article class="story restored" id="evidence">
+          <div class="narrative">
+            <div class="label">02 / Key evidence</div>
+            <h2>Two evidence lines: all-target holdouts and an independent guide library</h2>
+            <p>
+              Across all 2,216 targets, every target is held out once. Generation error falls by 32.8%
+              relative to the zero response, and 84.4% of targets beat that baseline. When inputs come from a
+              separate guide library, 9 of 10 targets still beat the zero response, mean vector correlation
+              reaches 0.588 and error falls by 35.6%.
+            </p>
+            <div class="facts">
+              <div><b>5 / 5 folds</b><span>each target held out exactly once</span></div>
+              <div><b>−32.8%</b><span>all-target error vs zero response</span></div>
+              <div><b>9 / 10</b><span>independent-guide targets beat zero</span></div>
+              <div><b>−35.6%</b><span>independent-input error vs zero response</span></div>
+            </div>
+            <a class="more" href="#prioritize">See how requests are prioritized <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/cross-cell-capabilities-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Cross-cell capabilities cover complete response generation, request-suitability triage and candidate-review tiers, with headline validation results"
+                src="../assets/cases/cross-cell-capabilities-en.svg"
+              />
+              <span>Open the full figure ↗</span>
+            </a>
+            <figcaption>Capability · generation, request priority and candidate review connect in one research workflow</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="prioritize">
+          <div class="label">03 / What to generate first</div>
+          <h2>Return a suitability ranking before generation and bring high-fit requests forward</h2>
+          <p>
+            For a batch of pending requests, the system reads how closely each request aligns with existing
+            study coverage and returns a sortable suitability value. High-fit requests enter generation and
+            experimental design first, an expanded tier broadens coverage, and low-fit requests can gather
+            more data or go to review.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Request tier</th><th scope="col">What it enables</th><th scope="col">Project result</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Request tier">Top 10% suitability</td>
+                  <td data-heading="What it enables">Generate and schedule first</td>
+                  <td data-heading="Project result">220 / 222 (99.1%) beat zero; mean vector r = 0.781; error down 61.2%</td>
+                </tr>
+                <tr>
+                  <td data-heading="Request tier">Top 25% suitability</td>
+                  <td data-heading="What it enables">Use as a broader high-confidence generation tier</td>
+                  <td data-heading="Project result">96.9% of targets beat zero; mean vector r = 0.724</td>
+                </tr>
+                <tr>
+                  <td data-heading="Request tier">Independent guide inputs</td>
+                  <td data-heading="What it enables">Order batches across experimental sources</td>
+                  <td data-heading="Project result">Top 5 inputs all beat zero; error falls 48.6% vs zero response</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="study" id="candidates">
+          <div class="label">04 / How to review candidates</div>
+          <h2>Return candidate matches and route them into high-confidence, review and deferred tiers</h2>
+          <p>
+            Given a batch of perturbation response programs and a candidate atlas, the system returns the
+            candidate order and a stability-based confidence tier. Across the full 2,216-target atlas it
+            recovers 863 correct one-to-one pairs; the highest-confidence 25% reaches 96.9% precision while
+            retaining 62.2% of correct results. In an open-candidate challenge, the top 75 high-margin calls
+            raise Top-1 precision from 33.7% to 86.7%.
+          </p>
+          <div class="facts">
+            <div><b>863</b><span>correct one-to-one pairs recovered across the full atlas</span></div>
+            <div><b>96.9%</b><span>precision in the top-confidence 25%</span></div>
+            <div><b>86.7%</b><span>Top-1 precision for the top 75 open-candidate calls</span></div>
+            <div><b>3 tiers</b><span>direct use · manual review · defer</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="workflow">
+          <div class="narrative">
+            <div class="label">05 / Offline research batches</div>
+            <h2>Submit multiple perturbation programs and receive stable complete responses with triage readings</h2>
+            <p>
+              The generator is packaged as an offline research artifact. A researcher can submit multiple
+              perturbation responses and receive target-state complete responses, suitability readings and a
+              more conservative gene-level safety view in one batch. Repeating the same input produces
+              element-for-element identical results, suitable for candidate replay, batch comparison and
+              research review.
+            </p>
+            <div class="facts">
+              <div><b>Batch input</b><span>generate multiple programs in one call</span></div>
+              <div><b>Complete output</b><span>target response · suitability · safety view</span></div>
+              <div><b>Deterministic</b><span>identical input gives identical output</span></div>
+              <div><b>Offline</b><span>research replay without an external service</span></div>
+            </div>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/cross-cell-generation-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Offline batch input follows the same path from source-state perturbation program through suitability triage to a complete target-state response"
+                src="../assets/cases/cross-cell-generation-en.svg"
+              />
+              <span>Open the full figure ↗</span>
+            </a>
+            <figcaption>Research interface · batch input, complete response, suitability reading and reproducible replay</figcaption>
+          </figure>
+        </article>
+        <section class="collection" id="uses">
+          <div class="label">06 / Research uses</div>
+          <h2>Which research questions can this capability enter directly?</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / Expand observations</span><span>Generation</span></div>
+              <h3>Preview how a perturbation in one cell state may behave in another</h3>
+              <p>Extend existing experimental coverage into a target-cell state, obtain a complete response and choose the genes and directions worth testing first.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / Schedule compute</span><span>Request triage</span></div>
+              <h3>Use suitability ranking to reserve compute and review time for the best-fit requests</h3>
+              <p>High-fit requests enter the first batch, the middle tier broadens coverage and low-fit requests gather more data before generation.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / Candidate identity</span><span>Match review</span></div>
+              <h3>Return candidate targets for a batch of response programs and identify what can be used first</h3>
+              <p>High-confidence results move into the next analysis step, middle-tier results receive manual review and low-tier results wait for more evidence.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / Reproducible research</span><span>Offline replay</span></div>
+              <h3>Turn an analysis into a repeatable research batch</h3>
+              <p>Identical inputs give identical outputs, making hypothesis review, candidate comparison and project reproduction straightforward.</p>
+            </article>
+          </div>
+        </section>
+        <section class="study" id="scope">
+          <div class="label">07 / Current coverage and next steps</div>
+          <h2>Start from one cell-state pair and expand toward broader virtual-cell coverage</h2>
+          <p>
+            The current instance covers processed responses across 7,092 shared genes from K562 to RPE1. It
+            includes 2,216 internal targets, five-fold all-target validation, independent K562-Essential
+            guide inputs, and match triage across full and open candidate spaces. It is now a batch-capable,
+            replayable research interface for candidate pre-screening, experiment prioritization and
+            cross-cell response studies.
+          </p>
+          <p>
+            Next steps extend the interface across more cell states, more gene layers, protein responses,
+            single-cell distributions and dynamic time points, connecting response generation into a
+            multi-scale, multi-layer virtual-cell workbench.
+          </p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Back to virtual cell studies <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-rna-protein.html">RNA to surface protein <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-protein.html">Surface-protein phenotype generation <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss your research project</h2>
+            <p>Tell us about your research goal, available data and the result you need.</p>
+          </div>
+          <address><strong>Mr. Liu</strong><small>Co-founder / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>Mr. Huang</strong><small>Co-founder</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
