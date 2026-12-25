@@ -1889,7 +1889,8 @@ html:lang(en) .original-lead h1 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-bottom: 26px;
 }
-.tiles.twelve {
+.tiles.twelve,
+.tiles.thirteen {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .tiles a {
@@ -2071,7 +2072,8 @@ thead {
   .tiles {
     grid-template-columns: repeat(2, 1fr);
   }
-  .tiles.twelve {
+  .tiles.twelve,
+  .tiles.thirteen {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -2132,7 +2134,8 @@ thead {
   .tiles {
     grid-template-columns: 1fr;
   }
-  .tiles.twelve {
+  .tiles.twelve,
+  .tiles.thirteen {
     grid-template-columns: 1fr;
   }
   .facts,

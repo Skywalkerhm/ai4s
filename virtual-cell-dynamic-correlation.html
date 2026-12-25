@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>动态关联重联｜保留边际的目标时间虚拟细胞群体 | AIScience</title>
+    <meta name="description" content="输入多个真实测量时间和目标时间，生成非负整数 UMI 虚拟细胞群体：改善目标时间的基因关联，同时保持单基因缺失/正值分布、零值结构与每个细胞的总 UMI。" />
+    <meta name="keywords" content="虚拟细胞, 动态关联, 时间序列, 单细胞, UMI, 整数计数, 边际分布, AIScience" />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <meta property="og:title" content="动态关联重联" />
+    <meta property="og:description" content="保留单基因分布与文库，生成目标时间的动态基因关联，并输出非负整数 UMI 虚拟细胞群体。" />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/dynamic-correlation-zh.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-dynamic-correlation.html" lang="en">EN</a>
+        <a class="contact" href="#contact">联系我们 <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Dynamic correlation remapping</div>
+          <h1>保留单基因分布，<br /><span class="nowrap">生成目标时间的</span><wbr /><span class="nowrap">动态基因关联</span></h1>
+          <p>
+            输入多个真实测量时间、单细胞 UMI 计数与目标时间，生成该时刻的虚拟细胞群体。每个细胞保持完整的非负整数计数与精确总 UMI；每个基因的缺失/正值分布继续保留，同时让基因之间的共同变化关系更接近目标时间。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">能力是什么 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">跨数据证据 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">研究用途 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#coverage">已确认覆盖 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / 能力是什么</div>
+            <h2>让目标时间的“基因如何共同变化”更接近真实细胞</h2>
+            <p>
+              同一群细胞中，哪些基因同时升高、哪些同时降低，会随时间改变。动态关联重联从多个已测时间取得这种变化关系，在目标时间生成一整群虚拟细胞；生成结果保留每个基因原有的单细胞分布和每个细胞的总 UMI，同时减少目标时间的基因关联误差。
+            </p>
+            <div class="facts">
+              <div><b>目标时间</b><span>指定轨迹中的任意目标时刻</span></div>
+              <div><b>非负整数 UMI</b><span>每个细胞、每个基因均可直接用于计数比较</span></div>
+              <div><b>边际与文库保留</b><span>单基因缺失/正值分布、零值集合与总 UMI 精确保持</span></div>
+            </div>
+            <a class="more" href="#evidence">看跨数据证据 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/dynamic-correlation-zh.svg" target="_blank" rel="noopener">
+              <img
+                alt="多个真实时间的单细胞计数形成目标时间的动态基因关联，输出保持单基因边际、零值与总 UMI 的非负整数虚拟细胞群体"
+                src="assets/cases/dynamic-correlation-zh.svg"
+              />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 多时间真实计数 → 目标时间关联 → 保留边际与文库的整数细胞群</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="evidence">
+          <div class="label">02 / 跨数据证据</div>
+          <h2>三套独立轨迹、18 个留出时间任务共同回答目标时刻的联合关系</h2>
+          <p>
+            我们分别检验组织动脉粥样硬化、稀疏重编程与感染免疫时间序列。三个系统使用不同的细胞、基因面板、稀疏度和时间尺度；共同输出均为非负整数 UMI 细胞群，并同时核对单基因分布、零值、文库和整体群体误差。
+          </p>
+          <div class="facts">
+            <div><b>−0.0159</b><span>VSMC 关联误差<br />同时 Energy −0.0089</span></div>
+            <div><b>−0.0235</b><span>稀疏重编程关联误差<br />Energy、W1、零值非劣</span></div>
+            <div><b>−0.00531</b><span>感染时间序列关联误差<br />全部冻结门槛通过</span></div>
+            <div><b>100%</b><span>合成输出为非负整数<br />文库与边际集合精确一致</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="三套轨迹上的动态关联重联结果">
+            <table>
+              <thead>
+                <tr><th scope="col">数据轨迹</th><th scope="col">留出任务</th><th scope="col">关联结果</th><th scope="col">同步确认</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="数据轨迹">VSMC 动脉粥样硬化</td>
+                  <td data-heading="留出任务">5 个 WT 时间</td>
+                  <td data-heading="关联结果"><strong>−0.0159</strong><br /><span>95% CI [−0.0207, −0.0106]</span></td>
+                  <td data-heading="同步确认">Energy 同时显著改善；单基因、零值与文库保持</td>
+                </tr>
+                <tr>
+                  <td data-heading="数据轨迹">稀疏重编程</td>
+                  <td data-heading="留出任务">control 与 2i 共 6 个时间</td>
+                  <td data-heading="关联结果"><strong>−0.0235</strong><br /><span>95% CI [−0.0343, −0.0120]</span></td>
+                  <td data-heading="同步确认">Energy、单基因 W1 与零值通过非劣；文库完全一致</td>
+                </tr>
+                <tr>
+                  <td data-heading="数据轨迹">GSE347795 感染时间序列</td>
+                  <td data-heading="留出任务">7 个中间时间</td>
+                  <td data-heading="关联结果"><strong>−0.00531</strong><br /><span>95% CI [−0.00712, −0.00361]</span></td>
+                  <td data-heading="同步确认">容量稳健评价中 Energy、W1、零值与文库全部通过</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="study" id="capacity">
+          <div class="label">03 / 容量稳健确认</div>
+          <h2>在新感染时间序列上，7 个留出时间全部通过冻结验证</h2>
+          <p>
+            在 1,357 个小鼠 CD4 T 细胞、256 个端点选择基因的感染轨迹上，我们留出第 6、10、15、19、22、25、30 天。可用真实参考细胞充足时使用最多 120 个细胞，小时间组使用全部可行细胞。
+          </p>
+          <div class="facts">
+            <div><b>7 个</b><span>基线以外留出时间</span></div>
+            <div><b>63–120 细胞</b><span>每个任务的容量稳健评价</span></div>
+            <div><b>−0.00239</b><span>相对相邻时间动态基线<br />关联误差进一步降低</span></div>
+            <div><b>0</b><span>文库分布差异<br />每个细胞总 UMI 精确一致</span></div>
+          </div>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / 研究用途</div>
+          <h2>这套能力可以直接进入哪些研究问题？</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / 补全目标时刻</span><span>时间轨迹</span></div>
+              <h3>比较目标时间的基因协同变化</h3>
+              <p>在未测或关键时间点生成完整细胞群，观察哪些基因趋于共同升高或降低，把实验放到最能改变机制判断的时间。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / 分离边际与关联</span><span>分布质控</span></div>
+              <h3>区分单基因变化与群体协同变化</h3>
+              <p>保持每个基因缺失/正值分布和零值集合，只比较基因之间共同变化关系的差异，减少单基因漂移对机制解释的干扰。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / 对齐原始计数</span><span>UMI 层</span></div>
+              <h3>直接进入细胞级计数分析</h3>
+              <p>每个虚拟细胞都是非负整数 UMI，且精确保持目标总 UMI，可直接用于单细胞矩阵、零值与文库层比较。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / 安排复核</span><span>实验优先级</span></div>
+              <h3>优先补测联合关系变化最大的时间</h3>
+              <p>把整体分布、单基因、零值、文库和基因关联放在同一套标准下，优先复核最可能改变时间轨迹结论的节点。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="coverage">
+          <div class="label">05 / 已确认覆盖</div>
+          <h2>从组织疾病模型、稀疏重编程到感染免疫轨迹</h2>
+          <p>
+            当前能力已在 VSMC 动脉粥样硬化、稀疏重编程和 GSE347795 感染时间序列三套数据上完成 18 个留出时间任务。核心范围是：有多个真实时间观测、需要目标时间的单细胞联合关联，并要求单基因分布、零值与总 UMI 保持一致的生成任务。
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html#time-response">时间过程响应生成 <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-raw-count-dose.html">真实计数剂量响应 <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>聊聊你的研究项目</h2><p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p></div>
+          <address><strong>刘先生</strong><small>联合创始人 / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>黄先生</strong><small>联合创始人</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">返回顶部 ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

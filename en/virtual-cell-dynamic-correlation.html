@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dynamic Correlation Remapping | Target-Time Integer Virtual Cells | AIScience</title>
+    <meta name="description" content="Use several measured times and a target time to generate a non-negative integer UMI virtual population that improves target-time gene association while preserving single-gene marginals, zero structure and cellular total UMI." />
+    <meta name="keywords" content="virtual cell, dynamic correlation, time course, single cell, UMI, integer count, marginal preservation, AIScience" />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-dynamic-correlation.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-dynamic-correlation.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-dynamic-correlation.html" />
+    <meta property="og:title" content="Dynamic Correlation Remapping" />
+    <meta property="og:description" content="Preserve single-gene distributions and total UMI while generating target-time gene association as a non-negative integer virtual population." />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/dynamic-correlation-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Projects</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-dynamic-correlation.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Dynamic correlation remapping</div>
+          <h1>Keep single-gene distributions<br /><span class="nowrap">and generate target-time</span><wbr /><span class="nowrap">dynamic gene association</span></h1>
+          <p>
+            Use several measured times, single-cell UMI counts and a requested time to generate a virtual population for that moment. Every cell keeps a complete non-negative integer profile and exact total UMI; every gene keeps its missing/positive distribution while genes co-vary more like the target time.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">Capability <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">Cross-dataset evidence <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Research uses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#coverage">Confirmed coverage <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / Capability</div>
+            <h2>Bring “which genes move together” closer to the target time</h2>
+            <p>
+              The genes that rise or fall together change over time. Dynamic correlation remapping reads that change from several measured times and generates a complete virtual population at the requested time. It reduces target-time association error while retaining each gene's single-cell marginal distribution and each cell's exact total UMI.
+            </p>
+            <div class="facts">
+              <div><b>Target time</b><span>any requested moment along the measured trajectory</span></div>
+              <div><b>Non-negative UMI</b><span>integer counts ready for cell-level comparison</span></div>
+              <div><b>Marginals and libraries</b><span>gene distributions, zero values and total UMI preserved</span></div>
+            </div>
+            <a class="more" href="#evidence">See cross-dataset evidence <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/dynamic-correlation-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Measured single-cell counts at several times form target-time gene association, producing a non-negative integer population that preserves single-gene marginals, zeros and total UMI"
+                src="../assets/cases/dynamic-correlation-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability schematic · multi-time real counts → target-time association → integer population with preserved marginals and libraries</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="evidence">
+          <div class="label">02 / Cross-dataset evidence</div>
+          <h2>Three independent trajectories and 18 held time tasks evaluate target-time joint structure</h2>
+          <p>
+            We tested atherosclerosis tissue, sparse reprogramming and an infection immune time course. The systems differ in cells, gene panels, sparsity and time scale; all generate non-negative integer UMI populations and jointly check single-gene distributions, zeros, libraries and overall population error.
+          </p>
+          <div class="facts">
+            <div><b>−0.0159</b><span>VSMC association error<br />Energy also −0.0089</span></div>
+            <div><b>−0.0235</b><span>sparse-reprogramming association<br />Energy, W1 and zeros noninferior</span></div>
+            <div><b>−0.00531</b><span>infection time-course association<br />all frozen gates pass</span></div>
+            <div><b>100%</b><span>synthetic outputs are non-negative integers<br />libraries and marginal sets exact</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="Dynamic correlation remapping results across three trajectories">
+            <table>
+              <thead><tr><th scope="col">Trajectory</th><th scope="col">Held tasks</th><th scope="col">Association result</th><th scope="col">Confirmed together</th></tr></thead>
+              <tbody>
+                <tr><td data-heading="Trajectory">VSMC atherosclerosis</td><td data-heading="Held tasks">5 WT times</td><td data-heading="Association result"><strong>−0.0159</strong><br /><span>95% CI [−0.0207, −0.0106]</span></td><td data-heading="Confirmed together">Energy improved significantly; single-gene, zeros and library retained</td></tr>
+                <tr><td data-heading="Trajectory">Sparse reprogramming</td><td data-heading="Held tasks">6 control and 2i times</td><td data-heading="Association result"><strong>−0.0235</strong><br /><span>95% CI [−0.0343, −0.0120]</span></td><td data-heading="Confirmed together">Energy, W1 and zeros noninferior; libraries identical</td></tr>
+                <tr><td data-heading="Trajectory">GSE347795 infection time course</td><td data-heading="Held tasks">7 interior times</td><td data-heading="Association result"><strong>−0.00531</strong><br /><span>95% CI [−0.00712, −0.00361]</span></td><td data-heading="Confirmed together">Capacity-aware evaluation passes all Energy, W1, zero and library gates</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="study" id="capacity">
+          <div class="label">03 / Capacity-aware confirmation</div>
+          <h2>All 7 held times pass the frozen validation on a new infection time course</h2>
+          <p>
+            On 1,357 mouse CD4 T cells with 256 endpoint-selected genes, we held out days 6, 10, 15, 19, 22, 25 and 30. Up to 120 real reference cells were used where available, with all feasible cells used for small time groups.
+          </p>
+          <div class="facts">
+            <div><b>7</b><span>held interior times</span></div>
+            <div><b>63–120 cells</b><span>capacity-aware evaluation per task</span></div>
+            <div><b>−0.00239</b><span>further association reduction<br />versus adjacent-time dynamic baseline</span></div>
+            <div><b>0</b><span>library-distribution difference<br />cellular total UMI is exact</span></div>
+          </div>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / Research uses</div>
+          <h2>How can dynamic correlation enter a research program?</h2>
+          <div class="capability-grid">
+            <article class="capability-card"><div class="card-topline"><span>01 / Complete a time point</span><span>Trajectory</span></div><h3>Compare target-time gene coordination</h3><p>Generate a population for an unmeasured or decision-critical time, observe which genes rise or fall together, and place follow-up experiments where they change mechanism interpretation most.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>02 / Separate marginals from coupling</span><span>QC</span></div><h3>Distinguish single-gene shifts from coordination</h3><p>Keep every gene's missing/positive distribution and zero set, so changes in gene coordination can be compared without single-gene drift dominating the result.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>03 / Match raw counts</span><span>UMI layer</span></div><h3>Enter cell-level count analysis directly</h3><p>Every virtual cell is a non-negative integer UMI profile with an exact requested total, ready for matrix, zero-structure and library-level comparison.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>04 / Prioritize review</span><span>Experiment design</span></div><h3>Re-test times with the largest joint shift</h3><p>Put overall distribution, single-gene spread, zero structure, libraries and association on one standard and prioritize trajectory points most likely to change the conclusion.</p></article>
+          </div>
+        </section>
+
+        <section class="study" id="coverage">
+          <div class="label">05 / Confirmed coverage</div>
+          <h2>From tissue disease, sparse reprogramming to infection immunity</h2>
+          <p>
+            The capability has completed 18 held time tasks across VSMC atherosclerosis, sparse reprogramming and GSE347795 infection trajectories. Its confirmed scope is single-cell joint association at a requested time when multiple real time observations are available and single-gene distributions, zeros and total UMI must remain consistent.
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html#time-response">Temporal response generation <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-raw-count-dose.html">Integer-count dose response <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>Discuss a research project</h2><p>Tell us your goal, available data and the result you want to verify.</p></div>
+          <address><strong>Mr. Liu</strong><small>Co-founder / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>Mr. Huang</strong><small>Co-founder</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">Back to top ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

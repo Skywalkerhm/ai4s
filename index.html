@@ -165,12 +165,14 @@
                 <p>
                   给定一种扰动，生成一群各有差异的细胞响应；为未见靶点补齐概率与区间；从增强子扰动定位顺式候选；再用两条已知 guide 生成 20 维表面蛋白表型与虚拟细胞群体。给定 RNA 扰动程序，还可生成 13 个表面蛋白响应，并返回风险半径与通路线索。
                   也能在已测时间区间内补出中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布；还能从相邻剂量的真实单细胞计数，生成目标剂量的非负整数 UMI 响应群体。
+                  也可沿多条真实时间观测生成目标时间的动态基因关联，在保留单基因分布与总 UMI 的同时改善基因协同关系。
                 </p>
                 <div class="text-links">
-                  <a href="#workbench">十二项能力 →</a>
+                  <a href="#workbench">十三项能力 →</a>
                   <a href="virtual-cell.html#capabilities">能力总览 →</a>
                   <a href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 →</a>
                   <a href="virtual-cell-raw-count-dose.html">真实计数剂量响应 →</a>
+                  <a href="virtual-cell-dynamic-correlation.html">动态关联重联 →</a>
                   <a href="virtual-cell-rna-protein.html">RNA → 表面蛋白 →</a>
                   <a href="virtual-cell-protein-population.html">表面蛋白虚拟细胞 →</a>
                 </div>
@@ -2174,7 +2176,7 @@
           <div class="label">Virtual Cell Workbench</div>
           <h2>虚拟细胞现在能做什么</h2>
           <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
-          <div class="tiles twelve">
+          <div class="tiles thirteen">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -2269,6 +2271,14 @@
                 <small>12</small>
                 <h3>真实计数剂量响应生成</h3>
                 <p>从相邻剂量真实单细胞计数，生成目标剂量的非负整数 UMI 响应群体</p>
+              </div>
+            </a>
+            <a href="virtual-cell-dynamic-correlation.html">
+              <img src="assets/cases/dynamic-correlation-zh.svg" alt="" />
+              <div>
+                <small>13</small>
+                <h3>动态关联重联</h3>
+                <p>沿多个真实时间生成目标时间的基因关联，保留单基因分布与总 UMI</p>
               </div>
             </a>
           </div>
