@@ -126,7 +126,7 @@
           <h1>虚拟细胞现在能做什么</h1>
           <p>
             给定一种扰动或一份 RNA 扰动程序，生成单细胞响应分布、未见靶点概率、表面蛋白表型与完整虚拟细胞群体。每次生成同时给出风险半径，帮助团队比较候选、安排复核顺序并确定下一轮实验。
-            还可以在已测时间区间内生成中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布。
+            还可以在已测时间区间内生成中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布；进一步从相邻剂量的真实单细胞计数，生成目标剂量的非负整数 UMI 响应群体。
           </p>
         </div>
       </section>
@@ -164,12 +164,16 @@
             扰动 · 时间 · 剂量
             <span aria-hidden="true">→</span>
           </a>
+          <a class="more" href="virtual-cell-raw-count-dose.html">
+            真实计数剂量响应
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
         <section class="collection" id="capabilities">
           <div class="label">What we can do</div>
-          <h2>十一项能力，直接用于下一轮研究和实验优先级</h2>
+          <h2>十二项能力，直接用于下一轮研究和实验优先级</h2>
           <p>每项能力都从输入开始，直接给出可比较的响应、候选顺序或虚拟细胞群体。</p>
-          <div class="tiles eleven">
+          <div class="tiles twelve">
             <a href="#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -256,6 +260,14 @@
                 <small>11</small>
                 <h3>连续剂量响应生成</h3>
                 <p>沿剂量梯度生成 5,000 个基因的单细胞响应，三株细胞系四类误差同步改善</p>
+              </div>
+            </a>
+            <a href="virtual-cell-raw-count-dose.html">
+              <img src="assets/cases/raw-count-dose-zh.svg" alt="" />
+              <div>
+                <small>12</small>
+                <h3>真实计数剂量响应生成</h3>
+                <p>从相邻剂量真实单细胞计数，生成目标剂量的非负整数 UMI 响应群体</p>
               </div>
             </a>
           </div>

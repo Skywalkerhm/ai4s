@@ -136,7 +136,8 @@
             unseen-target probabilities, surface-protein phenotypes and complete virtual populations. Every
             generation returns risk radii so teams can compare candidates, order follow-up work and choose
             the next round of experiments. Generate intermediate cell states inside a measured time interval
-            and single-cell dose-response distributions across 5,000 genes.
+            and single-cell dose-response distributions across 5,000 genes. Turn measured raw single-cell
+            counts at adjacent doses into a non-negative integer UMI population at a target dose.
           </p>
         </div>
       </section>
@@ -174,12 +175,16 @@
             Perturbation · time · dose
             <span aria-hidden="true">→</span>
           </a>
+          <a class="more" href="virtual-cell-raw-count-dose.html">
+            Integer-count dose response
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
         <section class="collection" id="capabilities">
           <div class="label">What we can do</div>
-          <h2>Eleven capabilities for the next round of research and experiment prioritization</h2>
+          <h2>Twelve capabilities for the next round of research and experiment prioritization</h2>
           <p>Each capability starts from a concrete input and returns comparable responses, candidate rankings or virtual populations.</p>
-          <div class="tiles eleven">
+          <div class="tiles twelve">
             <a href="#generator">
               <img src="../assets/cases/response-en.svg" alt="" />
               <div>
@@ -266,6 +271,14 @@
                 <small>11</small>
                 <h3>Continuous dose-response generation</h3>
                 <p>Generate a 5,000-gene single-cell response along a dose gradient, improving all four errors in three cell lines</p>
+              </div>
+            </a>
+            <a href="virtual-cell-raw-count-dose.html">
+              <img src="../assets/cases/raw-count-dose-en.svg" alt="" />
+              <div>
+                <small>12</small>
+                <h3>Integer-count dose-response generation</h3>
+                <p>Generate a non-negative integer UMI population at a target dose from measured single-cell counts at adjacent doses</p>
               </div>
             </a>
           </div>

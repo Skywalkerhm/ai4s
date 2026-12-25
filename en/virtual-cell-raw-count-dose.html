@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Integer-Count Dose-Response Generation | Raw UMI Virtual Cells | AIScience</title>
+    <meta name="description" content="Use measured single-cell UMI counts at adjacent doses and a target dose to generate a non-negative integer population. Across eight unseen A549 target doses, overall distribution, single-gene distribution, zero fraction and library-size structure all improve over copying the nearest dose." />
+    <meta name="keywords" content="virtual cell, dose response, raw count, UMI, integer count, single cell, dose curve, AIScience" />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html" />
+    <meta property="og:title" content="Integer-Count Dose-Response Generation" />
+    <meta property="og:description" content="Turn measured single-cell counts at adjacent doses into a non-negative integer UMI response population at a target dose." />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/raw-count-dose-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Projects</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-raw-count-dose.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false">
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb">
+            <a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a>
+          </div>
+          <div class="label">Virtual cells / Integer-count dose response</div>
+          <h1>
+            From adjacent-dose raw counts<br />
+            <span class="nowrap">to an integer UMI population</span><wbr /><span class="nowrap">at a target dose</span>
+          </h1>
+          <p>
+            Use measured single-cell UMI counts at two adjacent doses and a requested target dose to generate a response population in which every cell and every gene is a non-negative integer. The result preserves discrete gene counts, zero fractions, cell-to-cell variation and each cell's total UMI structure.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">Capability <span aria-hidden="true">→</span></a>
+          <a class="more" href="#count-evidence">Count evidence <span aria-hidden="true">→</span></a>
+          <a class="more" href="#unseen-dose">Unseen doses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Research uses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#coverage">Confirmed coverage <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / Capability</div>
+            <h2>Complete a dose curve as a directly comparable integer-count population</h2>
+            <p>
+              Given measured counts at two adjacent doses and a target dose, the system generates a full population of virtual cells at the requested intensity. Every cell carries a complete non-negative integer UMI profile, so users can examine the mean response, single-gene distributions, zero fraction, cell-to-cell variation and library size across dose.
+            </p>
+            <div class="facts">
+              <div><b>Non-negative UMI</b><span>a true integer-count profile for every cell and gene</span></div>
+              <div><b>Target dose</b><span>a new response population between two measured intensities</span></div>
+              <div><b>Whole population</b><span>cell variation and library-size structure retained together</span></div>
+            </div>
+            <a class="more" href="#count-evidence">See count-level results <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/raw-count-dose-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Use measured single-cell UMI counts at two adjacent doses and a target dose to generate a non-negative integer population for every cell and gene"
+                src="../assets/cases/raw-count-dose-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability schematic · adjacent-dose raw counts → target dose → non-negative integer UMI population</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="count-evidence">
+          <div class="label">02 / Count-dose evidence</div>
+          <h2>Across 20 dose tasks, all four count-distribution measures improve in A549 and MCF7</h2>
+          <p>
+            In sci-Plex4 raw UMI data, 13,017 cells × 3,000 genes form the count reference. The evaluation covers A549 and MCF7 with the HDAC compounds Pracinostat and Abexinostat, holding out five interior doses for each cell line and compound. Every generated value is a non-negative integer; compared with a randomly combined adjacent-dose cell reference, overall distribution, single-gene distribution, zero fraction and library-size structure all improve in both A549 and MCF7.
+          </p>
+          <div class="facts">
+            <div><b>20 tasks</b><span>held-out dose tasks in A549 and MCF7</span></div>
+            <div><b>13,017 × 3,000</b><span>measured single-cell UMI reference</span></div>
+            <div><b>2 / 2</b><span>cell lines improve all four count measures</span></div>
+            <div><b>100% integers</b><span>every task-by-seed output is non-negative UMI</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="Count-distribution improvements in A549 and MCF7">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Cell line / tasks</th>
+                  <th scope="col">Overall Energy</th>
+                  <th scope="col">Gene marginal W1</th>
+                  <th scope="col">Zero fraction</th>
+                  <th scope="col">Library-size W1</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Cell line / tasks">A549 · 10 tasks</td>
+                  <td data-heading="Overall Energy">−0.0392<br /><span>[−0.0570, −0.0228]</span></td>
+                  <td data-heading="Gene marginal W1">−0.00361<br /><span>[−0.00453, −0.00272]</span></td>
+                  <td data-heading="Zero fraction">−0.00081<br /><span>[−0.00110, −0.00051]</span></td>
+                  <td data-heading="Library-size W1">−32.36<br /><span>[−40.71, −23.43]</span></td>
+                </tr>
+                <tr>
+                  <td data-heading="Cell line / tasks">MCF7 · 10 tasks</td>
+                  <td data-heading="Overall Energy">−0.0465<br /><span>[−0.0587, −0.0364]</span></td>
+                  <td data-heading="Gene marginal W1">−0.00448<br /><span>[−0.00582, −0.00323]</span></td>
+                  <td data-heading="Zero fraction">−0.00115<br /><span>[−0.00163, −0.00071]</span></td>
+                  <td data-heading="Library-size W1">−34.58<br /><span>[−45.79, −22.28]</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Values are differences from the randomly combined reference with 95% intervals. Lower is closer to the measured distribution, so a negative value means a further reduction in error.</p>
+        </section>
+
+        <section class="study" id="unseen-dose">
+          <div class="label">03 / Unseen target doses</div>
+          <h2>Across eight unseen A549 target doses, all four errors fall below nearest-dose copying</h2>
+          <p>
+            Across eight previously unseen A549 nutrient and osmotic target doses, the system generated an integer UMI population from adjacent measured doses. Compared with copying the nearest measured dose, the generated populations improve overall distribution, single-gene distribution, zero fraction and library-size structure, with all four 95% intervals entirely on the improvement side.
+          </p>
+          <div class="facts">
+            <div><b>−0.1054</b><span>Overall Energy<br />95% CI [−0.2338, −0.00269]</span></div>
+            <div><b>−0.00579</b><span>Gene marginal W1<br />95% CI [−0.01289, −0.00042]</span></div>
+            <div><b>−0.00193</b><span>Zero fraction<br />95% CI [−0.00446, −0.00015]</span></div>
+            <div><b>−14.52</b><span>Library-size W1<br />95% CI [−31.89, −4.39]</span></div>
+          </div>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">04 / Research uses</div>
+          <h2>How can integer-count dose response enter a research program?</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / Complete unmeasured doses</span><span>Dose curve</span></div>
+              <h3>Generate a comparable population at a key intermediate intensity</h3>
+              <p>Build a complete cell population for an unmeasured dose, compare response strength and transition points, and place the next experiment where it most improves the dose curve.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / Check counts directly</span><span>UMI level</span></div>
+              <h3>Compare discrete counts and zeros gene by gene</h3>
+              <p>Compare per-gene count distributions, zero fractions and non-zero count intensity directly at the raw-count level against measured single-cell UMI data.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / Inspect library structure</span><span>Cell variation</span></div>
+              <h3>Read gene responses alongside total UMI per cell</h3>
+              <p>Compare cell-to-cell variation and library-size distributions across doses to distinguish responses concentrated in a few genes from shifts across the whole count structure.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / Sequence validation</span><span>Experiment design</span></div>
+              <h3>Review the positions most likely to change a dose decision</h3>
+              <p>Place multiple cell lines, compounds and dose tasks on one four-metric count standard and prioritize doses that determine a boundary or change the estimated intensity.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="coverage">
+          <div class="label">05 / Confirmed coverage</div>
+          <h2>Working today across A549 and MCF7 HDAC dose axes and new A549 nutrient and osmotic curves</h2>
+          <p>
+            The capability has completed 20 held-out tasks on sci-Plex4 A549 and MCF7 HDAC dose curves and a prospective confirmation across eight unseen A549 nutrient and osmotic target doses. New dose curves use the same input and output form: measured single-cell counts at adjacent doses plus a target dose produce a non-negative integer UMI population, checked on overall distribution, single-gene distribution, zero fraction and library-size structure.
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html#dose-response">Continuous dose-response generation <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-population-fidelity.html">Faithful response populations <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss a research project</h2>
+            <p>Tell us your goal, available data and the result you want to verify.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

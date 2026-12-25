@@ -442,4 +442,24 @@
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-time-en.svg</image:loc></image:image>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-dose-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/raw-count-dose-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-raw-count-dose.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-raw-count-dose.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/raw-count-dose-en.svg</image:loc></image:image>
+  </url>
 </urlset>
