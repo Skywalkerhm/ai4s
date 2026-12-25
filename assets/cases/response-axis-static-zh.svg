@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">一种扰动生成整数表达响应细胞群</title>
+  <desc id="desc">已有真实响应参照与目标扰动结合，生成一群各有差异的整数表达虚拟细胞，并在三套数据、287 个任务上验证。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="cyanHalo"><stop stop-color="#6ddbf5" stop-opacity=".22"/><stop offset="1" stop-color="#6ddbf5" stop-opacity=".01"/></radialGradient>
+    <radialGradient id="limeHalo"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <g id="refCell"><circle r="17" fill="#102b39" stroke="#6ddbf5" stroke-width="2"/><circle r="5" fill="#6ddbf5" fill-opacity=".8"/><circle cx="8" cy="-7" r="2" fill="#c7f36b"/><circle cx="-7" cy="7" r="2" fill="#ffb86b"/></g>
+    <g id="outCell"><circle r="18" fill="#163126" stroke="#c7f36b" stroke-width="2"/><circle r="5.5" fill="#c7f36b" fill-opacity=".82"/><circle cx="8" cy="-7" r="2" fill="#6ddbf5"/><circle cx="-7" cy="8" r="2.2" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">STATIC PERTURBATION · RESPONSE-POPULATION GENERATION</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">一种扰动，生成一群整数表达响应细胞</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">输入目标扰动和已有真实响应参照，输出保留单细胞差异的整数表达细胞群。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="320" height="270" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / MEASURED REFERENCES</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">已有真实响应细胞</text>
+    <ellipse cx="160" cy="150" rx="124" ry="72" fill="url(#cyanHalo)"/>
+    <g transform="translate(72 122)"><use href="#refCell"/></g>
+    <g transform="translate(124 96)"><use href="#refCell" transform="scale(1.08)"/></g>
+    <g transform="translate(180 114)"><use href="#refCell" transform="scale(.92)"/></g>
+    <g transform="translate(236 142)"><use href="#refCell"/></g>
+    <g transform="translate(93 176)"><use href="#refCell" transform="scale(.9)"/></g>
+    <g transform="translate(151 186)"><use href="#refCell" transform="scale(1.05)"/></g>
+    <g transform="translate(211 178)"><use href="#refCell" transform="scale(.95)"/></g>
+    <text x="160" y="243" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">细胞背景与响应差异</text>
+  </g>
+
+  <g transform="translate(397 285)">
+    <rect x="-39" y="-98" width="120" height="196" rx="25" fill="#0b1c25" stroke="#6ddbf5" stroke-opacity=".28"/>
+    <text x="21" y="-66" text-anchor="middle" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="11">TARGET</text>
+    <circle cx="21" cy="0" r="31" fill="#0b1c25" stroke="url(#flow)" stroke-width="4"/>
+    <path d="M8 0h26m-9-9 9 9-9 9" fill="none" stroke="#c7f36b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="21" y="61" text-anchor="middle" fill="#c7f36b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14" font-weight="600">生成</text>
+  </g>
+
+  <g transform="translate(515 150)">
+    <rect width="643" height="270" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / VIRTUAL RESPONSE POPULATION</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">各有差异的整数表达虚拟细胞</text>
+    <ellipse cx="170" cy="153" rx="139" ry="76" fill="url(#limeHalo)"/>
+    <g transform="translate(64 124)"><use href="#outCell"/></g>
+    <g transform="translate(118 97)"><use href="#outCell" transform="scale(1.08)"/></g>
+    <g transform="translate(175 114)"><use href="#outCell" transform="scale(.9)"/></g>
+    <g transform="translate(230 137)"><use href="#outCell"/></g>
+    <g transform="translate(84 178)"><use href="#outCell" transform="scale(.92)"/></g>
+    <g transform="translate(143 188)"><use href="#outCell" transform="scale(1.05)"/></g>
+    <g transform="translate(202 181)"><use href="#outCell" transform="scale(.94)"/></g>
+    <g transform="translate(259 163)"><use href="#outCell" transform="scale(.88)"/></g>
+    <g transform="translate(350 91)">
+      <rect width="270" height="40" rx="13" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="15" y="26" fill="#d8e8ec" font-size="14" font-family="Segoe UI,Microsoft YaHei,sans-serif">平均响应</text>
+      <text x="254" y="27" text-anchor="end" fill="#c7f36b" font-size="18" font-weight="700" font-family="Segoe UI,sans-serif">3 / 3 套数据改善</text>
+    </g>
+    <g transform="translate(350 139)">
+      <rect width="270" height="40" rx="13" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="15" y="26" fill="#d8e8ec" font-size="14" font-family="Segoe UI,Microsoft YaHei,sans-serif">单基因分布</text>
+      <text x="254" y="27" text-anchor="end" fill="#c7f36b" font-size="18" font-weight="700" font-family="Segoe UI,sans-serif">3 / 3 套数据改善</text>
+    </g>
+    <g transform="translate(350 187)">
+      <rect width="270" height="40" rx="13" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".22"/>
+      <text x="15" y="26" fill="#d8e8ec" font-size="14" font-family="Segoe UI,Microsoft YaHei,sans-serif">零值比例</text>
+      <text x="254" y="27" text-anchor="end" fill="#c7f36b" font-size="18" font-weight="700" font-family="Segoe UI,sans-serif">2 改善 · 1 保持</text>
+    </g>
+    <text x="321" y="252" text-anchor="middle" fill="#91a5ad" font-size="13" font-family="Segoe UI,Microsoft YaHei,sans-serif">每个细胞保留自己的表达状态，整群细胞共同响应目标扰动</text>
+  </g>
+
+  <rect x="42" y="448" width="1116" height="44" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+  <text x="600" y="476" text-anchor="middle" fill="#dce9e7" font-size="16" font-family="Segoe UI,Microsoft YaHei,sans-serif">三套扰动数据 · 287 个留出任务 · 非负整数表达 · 生成细胞唯一状态比例 100%</text>
+</svg>

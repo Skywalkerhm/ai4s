@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Single-cell responses across perturbation, time and dose | AIScience</title>
+    <meta
+      name="description"
+      content="Generate single-cell expression-response populations from a perturbation, a target time or a target dose. Static perturbation results cover 287 held tasks in three datasets; temporal generation covers an 18-day trajectory and sparse time grids; continuous dose generation improves all four distribution errors across three cell lines, 49 tasks and 5,000 genes."
+    />
+    <meta
+      name="keywords"
+      content="virtual cells, single-cell response generation, perturbation response, time course, continuous dose, dose response, single-cell distribution, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html" />
+    <meta property="og:title" content="Single-cell responses across perturbation, time and dose" />
+    <meta
+      property="og:description"
+      content="Generate an integer-count cell population for one perturbation, an intermediate cell state for one time point, or a 5,000-gene response distribution for one target dose."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-static-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Single-cell responses across perturbation, time and dose" />
+    <meta
+      name="twitter:description"
+      content="Move from static perturbation to time courses and continuous doses with comparable single-cell responses."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-static-en.svg" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Workflow</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-response-axes.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Response across axes</div>
+          <h1>Trace a cell response across <br /><span class="nowrap">perturbation, time</span><wbr /><span class="nowrap">and dose</span></h1>
+          <p>
+            Generate an integer-count responding population for one perturbation, an intermediate cell state for a target time inside
+            the observed interval, or a 5,000-gene response distribution for a target dose. Together the three axes answer: what state
+            follows a perturbation, when it appears and how strongly it changes.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#static-perturbation">Static perturbation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#static-evidence">Results across datasets <span aria-hidden="true">→</span></a>
+          <a class="more" href="#time-response">Temporal generation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#time-evidence">Temporal validation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#dose-response">Continuous dose <span aria-hidden="true">→</span></a>
+          <a class="more" href="#dose-evidence">Dose validation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Research uses <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="static-perturbation">
+          <div class="narrative">
+            <div class="label">01 / Static perturbation response</div>
+            <h2>Turn one perturbation into a varied integer-count population</h2>
+            <p>
+              The input is a target perturbation and measured response references. The output is a non-negative integer-count population
+              that can be compared directly across targets. Each virtual cell retains its own baseline state while the population
+              responds together, bringing unmeasured tasks to single-cell resolution for candidate comparison and experiment ordering.
+            </p>
+            <div class="facts">
+              <div><b>287 tasks</b><span>held out across three perturbation datasets</span></div>
+              <div><b>3 datasets</b><span>different cell backgrounds and perturbation mechanisms</span></div>
+              <div><b>100%</b><span>generated cells retain a unique state</span></div>
+            </div>
+            <a class="more" href="#static-evidence">See results across three datasets <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/response-axis-static-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Measured response references and a target perturbation generate a varied integer-count virtual population across three datasets and 287 tasks"
+                src="../assets/cases/response-axis-static-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability illustration · measured references → target perturbation → integer-count response population</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="static-evidence">
+          <div class="label">02 / Results across datasets</div>
+          <h2>Across three datasets and 287 tasks, mean response and single-gene distributions both improve</h2>
+          <p>
+            GSE217066, THP-1 Cas13 and K562 CRISPRa contribute 44, 156 and 87 held tasks. Mean response and single-gene marginals improve
+            strictly in all three datasets. Zero fraction improves strictly in two datasets and stays non-inferior in the third.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Dataset and system</th>
+                  <th scope="col">Held tasks</th>
+                  <th scope="col">Mean response</th>
+                  <th scope="col">Single-gene distribution</th>
+                  <th scope="col">Zero fraction</th>
+                  <th scope="col">Association structure</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Dataset and system">GSE217066</td>
+                  <td data-heading="Held tasks">44</td>
+                  <td data-heading="Mean response">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Improved</td>
+                  <td data-heading="Association structure">Correlation structure improved</td>
+                </tr>
+                <tr>
+                  <td data-heading="Dataset and system">THP-1 · Cas13</td>
+                  <td data-heading="Held tasks">156</td>
+                  <td data-heading="Mean response">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Improved</td>
+                  <td data-heading="Association structure">Library improved · association preserved</td>
+                </tr>
+                <tr>
+                  <td data-heading="Dataset and system">K562 · CRISPRa</td>
+                  <td data-heading="Held tasks">87</td>
+                  <td data-heading="Mean response">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Preserved</td>
+                  <td data-heading="Association structure">Library and association improved</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>287</b><span>combined held tasks</span></div>
+            <div><b>3 / 3</b><span>datasets improving mean response and marginals</span></div>
+            <div><b>2 strict + 1 preserved</b><span>zero-fraction results across datasets</span></div>
+            <div><b>integer output</b><span>comparable expression counts for every virtual cell</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="time-response">
+          <div class="narrative">
+            <div class="label">03 / Temporal response</div>
+            <h2>Generate a cell state for any time point inside the observed interval</h2>
+            <p>
+              The input is a measured time course and real reference cells. Choose a target time inside the observed interval to receive
+              an integer-count population with single-cell variation. Use it to fill gaps between dense or sparse measurements and connect
+              discrete observations into a comparable sequence of cell states.
+            </p>
+            <div class="facts">
+              <div><b>18 days</b><span>continuous trajectory</span></div>
+              <div><b>53 tasks</b><span>held out on a dense time grid</span></div>
+              <div><b>6 tasks</b><span>irregular sparse-grid evaluations</span></div>
+            </div>
+            <a class="more" href="#time-evidence">See both grid types <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/response-axis-time-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Generate a single-cell population at a target time along an 18-day trajectory from measured earlier and later states, with dense-grid and sparse-grid validation"
+                src="../assets/cases/response-axis-time-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability illustration · measured time states → target time → virtual cells at an intermediate state</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="time-evidence">
+          <div class="label">04 / Temporal validation</div>
+          <h2>From half-day sampling to irregular grids, generate cell states inside the observed interval</h2>
+          <p>
+            The 18-day trajectory contributes 53 dense time tasks across Dox, control and 2i, with six additional irregular sparse tasks.
+            Both grid types improve overall response distributions and single-gene distributions while keeping zero fraction non-inferior.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Time grid</th>
+                  <th scope="col">Tasks</th>
+                  <th scope="col">Overall response distribution</th>
+                  <th scope="col">Single-gene distribution</th>
+                  <th scope="col">Zero fraction</th>
+                  <th scope="col">Cell-to-cell variation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Time grid">18 days · dense half-day grid</td>
+                  <td data-heading="Tasks">53</td>
+                  <td data-heading="Overall response distribution">Improved in all three conditions</td>
+                  <td data-heading="Single-gene distribution">Improved in control and 2i · Dox preserved</td>
+                  <td data-heading="Zero fraction">Preserved in all three conditions</td>
+                  <td data-heading="Cell-to-cell variation">Retained</td>
+                </tr>
+                <tr>
+                  <td data-heading="Time grid">Sparse · irregular intervals</td>
+                  <td data-heading="Tasks">6</td>
+                  <td data-heading="Overall response distribution">Improved in primary and replication</td>
+                  <td data-heading="Single-gene distribution">Improved in primary and replication</td>
+                  <td data-heading="Zero fraction">Preserved</td>
+                  <td data-heading="Cell-to-cell variation">Retained</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>259,155</b><span>real single cells in the 18-day trajectory</span></div>
+            <div><b>256 genes</b><span>validated gene panel</span></div>
+            <div><b>3 / 3</b><span>dense-grid conditions improving overall response</span></div>
+            <div><b>2 / 2</b><span>sparse primary and replication evaluations improving</span></div>
+          </div>
+        </section>
+        <article class="story restored" id="dose-response">
+          <div class="narrative">
+            <div class="label">05 / Continuous dose response</div>
+            <h2>Generate a 5,000-gene single-cell response distribution for a target dose</h2>
+            <p>
+              The input is a pair of measured dose responses and real reference cells. Choose a target dose to receive a continuous
+              expression-response population with single-cell variation across A549, K562 and MCF7. Use it to fill gaps in dose curves,
+              compare response strength and choose the dose points that most need follow-up.
+            </p>
+            <div class="facts">
+              <div><b>5,000 genes</b><span>joint response distribution</span></div>
+              <div><b>49 tasks</b><span>held-out dose intervals</span></div>
+              <div><b>3 cell lines</b><span>A549, K562 and MCF7</span></div>
+            </div>
+            <a class="more" href="#dose-evidence">See results in all three cell lines <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/response-axis-dose-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Choose a target dose between measured points to generate a 5,000-gene single-cell response distribution, with four error measures improving across three cell lines and 49 tasks"
+                src="../assets/cases/response-axis-dose-en.svg"
+              />
+              <span>Open full image ↗</span>
+            </a>
+            <figcaption>Capability illustration · measured dose responses → target dose → 5,000-gene responding cell population</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="dose-evidence">
+          <div class="label">06 / Dose validation</div>
+          <h2>Three cell lines, 49 tasks and four errors improving together across 5,000 genes</h2>
+          <p>
+            Continuous-dose generation completed full validation on 1,024 genes and then replicated on 5,000 genes. A549, K562 and MCF7
+            all reduce overall-distribution, single-gene distribution, zero-fraction and gene-association errors; every 95% interval lies
+            below zero.
+          </p>
+          <div class="study-table cases-table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Cell line</th>
+                  <th scope="col">Dose tasks</th>
+                  <th scope="col">Overall distribution</th>
+                  <th scope="col">Single-gene distribution</th>
+                  <th scope="col">Zero fraction</th>
+                  <th scope="col">Gene association</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-heading="Cell line">A549</td>
+                  <td data-heading="Dose tasks">18</td>
+                  <td data-heading="Overall distribution">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Improved</td>
+                  <td data-heading="Gene association">Improved</td>
+                </tr>
+                <tr>
+                  <td data-heading="Cell line">K562</td>
+                  <td data-heading="Dose tasks">16</td>
+                  <td data-heading="Overall distribution">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Improved</td>
+                  <td data-heading="Gene association">Improved</td>
+                </tr>
+                <tr>
+                  <td data-heading="Cell line">MCF7</td>
+                  <td data-heading="Dose tasks">15</td>
+                  <td data-heading="Overall distribution">Improved</td>
+                  <td data-heading="Single-gene distribution">Improved</td>
+                  <td data-heading="Zero fraction">Improved</td>
+                  <td data-heading="Gene association">Improved</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="facts">
+            <div><b>49 / 49</b><span>dose tasks across three cell lines</span></div>
+            <div><b>1,024 → 5,000</b><span>full validation followed by a larger-gene replication</span></div>
+            <div><b>3 / 3</b><span>cell lines improving every one of four errors</span></div>
+            <div><b>95%</b><span>every improvement interval lies below zero</span></div>
+          </div>
+        </section>
+        <section class="collection" id="uses">
+          <div class="label">07 / Research uses</div>
+          <h2>How can these three axes enter a research program?</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / Complete unmeasured tasks</span><span>Static perturbation</span></div>
+              <h3>Obtain an integer single-cell distribution before selecting an experiment</h3>
+              <p>Compare candidate perturbations on the same distribution measures and prioritize tasks that can most change a mechanism decision or molecule ranking.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / Connect time points</span><span>Dynamic process</span></div>
+              <h3>Fill key time points and compare when a response appears or resolves</h3>
+              <p>Generate intermediate states within the measured interval, reduce repeated dense sampling and reserve scarce experimental capacity for decisive transitions.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / Complete a dose curve</span><span>Response strength</span></div>
+              <h3>Compare target-dose response distributions across 5,000 genes</h3>
+              <p>Provide comparable single-cell distributions for uncovered dose points and prioritize the points that most affect effective-dose decisions.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / Organize evidence</span><span>Experiment design</span></div>
+              <h3>Place static, temporal and dose results in one research plan</h3>
+              <p>Answer whether a cell responds, when it responds and how strongly, then plan the next combination of cell line, time point and dose.</p>
+            </article>
+          </div>
+        </section>
+        <section class="study" id="next">
+          <div class="label">08 / Extending the capability</div>
+          <h2>Connect static perturbation, time and dose in one joint generator</h2>
+          <p>
+            Static perturbation answers what happens, time answers when and dose answers how strongly. Next we are combining them into one
+            joint time × dose × perturbation response capability, extending to more cell states, transcriptome-scale panels, protein layers
+            and repeated dosing so a single experimental design can reveal virtual-cell responses across multiple scales.
+          </p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Back to virtual-cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-population-fidelity.html">Faithful response populations <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-cross-cell.html">Cross-cell response generation <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div>
+            <div class="label">Contact</div>
+            <h2>Discuss a research project</h2>
+            <p>Tell us about your research goal, available data and the result you need.</p>
+          </div>
+          <address>
+            <strong>Mr. Liu</strong>
+            <small>Co-founder / CTO</small>
+            <a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a>
+            <a href="tel:+8618666662263">+86 186 6666 2263</a>
+          </address>
+          <address>
+            <strong>Mr. Huang</strong>
+            <small>Co-founder</small>
+            <a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a>
+            <a href="tel:+8613530865932">+86 135 3086 5932</a>
+          </address>
+        </div>
+        <div class="base">
+          <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+          <small>© 2026 AIScience</small>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

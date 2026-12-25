@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">沿已测时间区间生成目标时刻的细胞状态</title>
+  <desc id="desc">在 18 天轨迹的已测时间点之间指定目标时间，生成具有单细胞差异的整数表达细胞群，并在密集网格和稀疏网格上验证。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <linearGradient id="lineA" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="limeHalo"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <g id="cell"><circle r="17" fill="#163126" stroke="#c7f36b" stroke-width="2"/><circle r="5" fill="#c7f36b" fill-opacity=".82"/><circle cx="8" cy="-7" r="2" fill="#6ddbf5"/><circle cx="-7" cy="8" r="2" fill="#ffb86b"/></g>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">TEMPORAL RESPONSE · INTERMEDIATE STATE GENERATION</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">在已测时间点之间，补出一个新的细胞状态</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">输入同一过程的已测时间点，指定区间内目标时间，生成该时刻具有单细胞差异的响应群体。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="700" height="270" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / OBSERVED TIME POINTS + TARGET TIME</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">沿 18 天轨迹选择目标时间</text>
+    <line x1="54" y1="156" x2="646" y2="156" stroke="#d8efea" stroke-opacity=".18"/>
+    <path d="M54 123C145 124 170 99 252 108S370 170 446 126 550 92 646 106" fill="none" stroke="url(#lineA)" stroke-width="4"/>
+    <path d="M54 187C145 169 180 151 252 166S370 120 446 176 556 189 646 164" fill="none" stroke="#ffb86b" stroke-opacity=".74" stroke-width="3" stroke-dasharray="8 8"/>
+    <g fill="#6ddbf5" stroke="#071218" stroke-width="4"><circle cx="54" cy="123" r="8"/><circle cx="252" cy="108" r="8"/><circle cx="446" cy="126" r="8"/><circle cx="646" cy="106" r="8"/></g>
+    <g transform="translate(344 148)">
+      <line x1="0" y1="-58" x2="0" y2="92" stroke="#c7f36b" stroke-opacity=".5" stroke-dasharray="5 6"/>
+      <circle r="13" fill="#163126" stroke="#c7f36b" stroke-width="3"/>
+      <rect x="-48" y="-50" width="96" height="28" rx="10" fill="#163126" stroke="#c7f36b" stroke-opacity=".4"/>
+      <text x="0" y="-31" text-anchor="middle" fill="#c7f36b" font-size="12" font-family="Segoe UI,Microsoft YaHei,sans-serif">目标时间</text>
+      <rect x="-36" y="39" width="72" height="27" rx="9" fill="#102b39" stroke="#6ddbf5" stroke-opacity=".35"/>
+      <text x="0" y="57" text-anchor="middle" fill="#d8e8ec" font-size="12" font-family="JetBrains Mono,Consolas,monospace">DAY 9.5</text>
+    </g>
+    <text x="54" y="228" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">0 天</text>
+    <text x="646" y="228" text-anchor="end" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">18 天</text>
+    <text x="350" y="246" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">蓝色圆点：已测时间点　绿色标记：请求生成的目标时刻</text>
+  </g>
+
+  <g transform="translate(770 150)">
+    <rect width="388" height="270" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / VIRTUAL STATE AT TARGET TIME</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">目标时刻的虚拟细胞群</text>
+    <ellipse cx="172" cy="148" rx="136" ry="70" fill="url(#limeHalo)"/>
+    <g transform="translate(67 130)"><use href="#cell"/></g>
+    <g transform="translate(116 105)"><use href="#cell" transform="scale(1.08)"/></g>
+    <g transform="translate(168 119)"><use href="#cell" transform="scale(.92)"/></g>
+    <g transform="translate(218 138)"><use href="#cell"/></g>
+    <g transform="translate(91 170)"><use href="#cell" transform="scale(.92)"/></g>
+    <g transform="translate(146 178)"><use href="#cell" transform="scale(1.04)"/></g>
+    <g transform="translate(201 170)"><use href="#cell" transform="scale(.94)"/></g>
+    <rect x="94" y="218" width="200" height="34" rx="12" fill="#07131c" stroke="#6ddbf5" stroke-opacity=".25"/>
+    <text x="194" y="240" text-anchor="middle" fill="#c7f36b" font-size="14" font-family="Segoe UI,Microsoft YaHei,sans-serif">唯一状态 100% · 整数表达</text>
+  </g>
+
+  <g transform="translate(42 448)">
+    <rect width="1116" height="44" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+    <text x="558" y="28" text-anchor="middle" fill="#dce9e7" font-size="16" font-family="Segoe UI,Microsoft YaHei,sans-serif">18 天轨迹 · 53 个密集时间任务 · 6 个稀疏网格任务 · 整体响应与单基因分布改善</text>
+  </g>
+</svg>

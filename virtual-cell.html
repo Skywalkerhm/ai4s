@@ -126,6 +126,7 @@
           <h1>虚拟细胞现在能做什么</h1>
           <p>
             给定一种扰动或一份 RNA 扰动程序，生成单细胞响应分布、未见靶点概率、表面蛋白表型与完整虚拟细胞群体。每次生成同时给出风险半径，帮助团队比较候选、安排复核顺序并确定下一轮实验。
+            还可以在已测时间区间内生成中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布。
           </p>
         </div>
       </section>
@@ -159,12 +160,16 @@
             跨细胞响应生成
             <span aria-hidden="true">→</span>
           </a>
+          <a class="more" href="virtual-cell-response-axes.html">
+            扰动 · 时间 · 剂量
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
         <section class="collection" id="capabilities">
           <div class="label">What we can do</div>
-          <h2>八项能力，直接用于下一轮研究和实验优先级</h2>
+          <h2>十一项能力，直接用于下一轮研究和实验优先级</h2>
           <p>每项能力都从输入开始，直接给出可比较的响应、候选顺序或虚拟细胞群体。</p>
-          <div class="tiles">
+          <div class="tiles eleven">
             <a href="#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -227,6 +232,30 @@
                 <small>08</small>
                 <h3>低复用上下文模板生成</h3>
                 <p>跨条件组合真实响应，为新成对扰动任务生成群体</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#static-perturbation">
+              <img src="assets/cases/response-axis-static-zh.svg" alt="" />
+              <div>
+                <small>09</small>
+                <h3>静态扰动响应生成</h3>
+                <p>从已有真实响应参照生成整数表达细胞群，三套数据、287 个任务改善核心响应分布</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#time-response">
+              <img src="assets/cases/response-axis-time-zh.svg" alt="" />
+              <div>
+                <small>10</small>
+                <h3>时间过程响应生成</h3>
+                <p>在已观测时间区间内指定目标时刻，生成该时间点的单细胞状态</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#dose-response">
+              <img src="assets/cases/response-axis-dose-zh.svg" alt="" />
+              <div>
+                <small>11</small>
+                <h3>连续剂量响应生成</h3>
+                <p>沿剂量梯度生成 5,000 个基因的单细胞响应，三株细胞系四类误差同步改善</p>
               </div>
             </a>
           </div>

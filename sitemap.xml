@@ -418,4 +418,28 @@
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/fidelity-transport-en.svg</image:loc></image:image>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/context-template-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-static-zh.svg</image:loc></image:image>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-time-zh.svg</image:loc></image:image>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-dose-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-response-axes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-response-axes.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-static-en.svg</image:loc></image:image>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-time-en.svg</image:loc></image:image>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/response-axis-dose-en.svg</image:loc></image:image>
+  </url>
 </urlset>

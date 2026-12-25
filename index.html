@@ -164,10 +164,12 @@
                 <h2>虚拟细胞工作台</h2>
                 <p>
                   给定一种扰动，生成一群各有差异的细胞响应；为未见靶点补齐概率与区间；从增强子扰动定位顺式候选；再用两条已知 guide 生成 20 维表面蛋白表型与虚拟细胞群体。给定 RNA 扰动程序，还可生成 13 个表面蛋白响应，并返回风险半径与通路线索。
+                  也能在已测时间区间内补出中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布。
                 </p>
                 <div class="text-links">
-                  <a href="#workbench">八项能力 →</a>
+                  <a href="#workbench">十一项能力 →</a>
                   <a href="virtual-cell.html#capabilities">能力总览 →</a>
+                  <a href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 →</a>
                   <a href="virtual-cell-rna-protein.html">RNA → 表面蛋白 →</a>
                   <a href="virtual-cell-protein-population.html">表面蛋白虚拟细胞 →</a>
                 </div>
@@ -2171,7 +2173,7 @@
           <div class="label">Virtual Cell Workbench</div>
           <h2>虚拟细胞现在能做什么</h2>
           <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
-          <div class="tiles">
+          <div class="tiles eleven">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -2234,6 +2236,30 @@
                 <small>08</small>
                 <h3>低复用上下文模板生成</h3>
                 <p>把不同条件中的真实响应组合成新任务的整数表达细胞群</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#static-perturbation">
+              <img src="assets/cases/response-axis-static-zh.svg" alt="" />
+              <div>
+                <small>09</small>
+                <h3>静态扰动响应生成</h3>
+                <p>从已有真实响应参照生成整数表达细胞群，三套数据、287 个任务改善核心响应分布</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#time-response">
+              <img src="assets/cases/response-axis-time-zh.svg" alt="" />
+              <div>
+                <small>10</small>
+                <h3>时间过程响应生成</h3>
+                <p>在已观测时间区间内指定目标时刻，生成该时间点的单细胞状态</p>
+              </div>
+            </a>
+            <a href="virtual-cell-response-axes.html#dose-response">
+              <img src="assets/cases/response-axis-dose-zh.svg" alt="" />
+              <div>
+                <small>11</small>
+                <h3>连续剂量响应生成</h3>
+                <p>沿剂量梯度生成 5,000 个基因的单细胞响应，三株细胞系四类误差同步改善</p>
               </div>
             </a>
           </div>
