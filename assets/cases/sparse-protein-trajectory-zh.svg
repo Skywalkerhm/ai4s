@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">跨供者稀疏蛋白轨迹生成</title>
+  <desc id="desc">从多时间表面蛋白响应中识别稳定蛋白，结合未知供者的前后边界，在目标时点生成有细胞差异的整数蛋白计数群体；独立队列中选中蛋白分布误差平均降低29.79%，全部蛋白误差降低10.51%。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">SPARSE PROTEIN TRAJECTORY · HELD-OUT DONOR · TARGET-TIME POPULATION</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">只为稳定蛋白学习时间位移，为未见供者生成目标时点蛋白群体</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">从多供者多时间表面蛋白响应中找出可重复变化的蛋白，再让未知供者的真实细胞沿这些蛋白轨迹移动到目标时点。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="318" height="286" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".32"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / MULTI-TIME PANEL</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">130 个蛋白中识别稳定轨迹</text>
+    <g transform="translate(22 96)" fill="#102733" stroke="#6ddbf5" stroke-opacity=".2">
+      <rect width="24" height="24" rx="7"/><rect x="32" width="24" height="24" rx="7"/><rect x="64" width="24" height="24" rx="7"/><rect x="96" width="24" height="24" rx="7"/><rect x="128" width="24" height="24" rx="7"/><rect x="160" width="24" height="24" rx="7"/><rect x="192" width="24" height="24" rx="7"/><rect x="224" width="24" height="24" rx="7"/>
+      <rect y="32" width="24" height="24" rx="7"/><rect x="32" y="32" width="24" height="24" rx="7" fill="#193a32" stroke="#c7f36b"/><rect x="64" y="32" width="24" height="24" rx="7"/><rect x="96" y="32" width="24" height="24" rx="7" fill="#193a32" stroke="#c7f36b"/><rect x="128" y="32" width="24" height="24" rx="7"/><rect x="160" y="32" width="24" height="24" rx="7"/><rect x="192" y="32" width="24" height="24" rx="7" fill="#193a32" stroke="#c7f36b"/><rect x="224" y="32" width="24" height="24" rx="7"/>
+      <rect y="64" width="24" height="24" rx="7" fill="#193a32" stroke="#c7f36b"/><rect x="32" y="64" width="24" height="24" rx="7"/><rect x="64" y="64" width="24" height="24" rx="7"/><rect x="96" y="64" width="24" height="24" rx="7" fill="#193a32" stroke="#c7f36b"/><rect x="128" y="64" width="24" height="24" rx="7"/><rect x="160" y="64" width="24" height="24" rx="7"/><rect x="192" y="64" width="24" height="24" rx="7"/><rect x="224" y="64" width="24" height="24" rx="7"/>
+      <rect y="96" width="24" height="24" rx="7"/><rect x="32" y="96" width="24" height="24" rx="7"/><rect x="64" y="96" width="24" height="24" rx="7"/><rect x="96" y="96" width="24" height="24" rx="7"/><rect x="128" y="96" width="24" height="24" rx="7"/><rect x="160" y="96" width="24" height="24" rx="7"/><rect x="192" y="96" width="24" height="24" rx="7"/><rect x="224" y="96" width="24" height="24" rx="7"/>
+    </g>
+    <g transform="translate(22 231)">
+      <circle cx="12" cy="10" r="7" fill="#193a32" stroke="#c7f36b"/><text x="28" y="15" fill="#c7f36b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">32 个稳定蛋白</text>
+      <circle cx="170" cy="10" r="7" fill="#102733" stroke="#6ddbf5" stroke-opacity=".3"/><text x="186" y="15" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">其余蛋白</text>
+    </g>
+    <text x="159" y="272" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">稳定子集在三个训练折中高度重复</text>
+  </g>
+
+  <line x1="370" y1="292" x2="404" y2="292" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="730" y1="292" x2="764" y2="292" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(414 178)">
+    <circle cx="150" cy="116" r="106" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".38"/>
+    <text x="150" y="56" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">HELD-OUT DONOR</text>
+    <text x="150" y="88" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">未知供者 · 未见时点</text>
+    <g transform="translate(42 108)">
+      <circle cx="18" cy="18" r="15" fill="#102a35" stroke="#6ddbf5"/><text x="18" y="23" text-anchor="middle" fill="#dff6fa" font-family="JetBrains Mono,Consolas,monospace" font-size="12">起点</text>
+      <path d="M45 18H180" stroke="#6ddbf5" stroke-opacity=".5" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="218" cy="18" r="15" fill="#102a35" stroke="#6ddbf5"/><text x="218" y="23" text-anchor="middle" fill="#dff6fa" font-family="JetBrains Mono,Consolas,monospace" font-size="12">终点</text>
+      <circle cx="132" cy="18" r="20" fill="#17352f" stroke="#c7f36b" stroke-width="2"/><text x="132" y="23" text-anchor="middle" fill="#c7f36b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">目标</text>
+    </g>
+    <text x="150" y="172" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">只给真实边界，不接触目标蛋白标签</text>
+    <text x="150" y="198" text-anchor="middle" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">每个蛋白保留自己的时间比例</text>
+  </g>
+
+  <g transform="translate(774 150)">
+    <rect width="384" height="286" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".32"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / INTEGER CELL POPULATION</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">让真实细胞沿稳定蛋白轨迹移动</text>
+    <g transform="translate(22 92)">
+      <rect width="160" height="130" rx="18" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".28"/>
+      <text x="16" y="25" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12">BEFORE</text>
+      <g fill="#6ddbf5" fill-opacity=".55"><circle cx="42" cy="66" r="8"/><circle cx="82" cy="52" r="7"/><circle cx="116" cy="76" r="9"/><circle cx="58" cy="98" r="6"/><circle cx="102" cy="105" r="7"/></g>
+    </g>
+    <g transform="translate(202 92)">
+      <rect width="160" height="130" rx="18" fill="#0d2028" stroke="#c7f36b" stroke-opacity=".38"/>
+      <text x="16" y="25" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12">TARGET</text>
+      <g fill="#c7f36b"><circle cx="42" cy="66" r="8"/><circle cx="82" cy="52" r="7"/><circle cx="116" cy="76" r="9"/><circle cx="58" cy="98" r="6"/><circle cx="102" cy="105" r="7"/></g>
+      <path d="M18 44C58 30 102 42 144 28" fill="none" stroke="#c7f36b" stroke-opacity=".45"/>
+    </g>
+    <g transform="translate(22 242)" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">
+      <text>非负整数计数</text><text x="108">细胞间差异保留</text><text x="236">零值结构保持</text>
+    </g>
+  </g>
+
+  <g transform="translate(42 450)">
+    <rect width="1116" height="48" rx="16" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+    <text x="558" y="21" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">INDEPENDENT EXTERNAL EVIDENCE</text>
+    <text x="558" y="39" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">HIV 治疗中断独立队列 · 3 名完全留出供者 · 选中蛋白误差改善 29.79% · 全部蛋白改善 10.51%</text>
+  </g>
+</svg>
