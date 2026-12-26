@@ -1891,7 +1891,8 @@ html:lang(en) .original-lead h1 {
 }
 .tiles.twelve,
 .tiles.thirteen,
-.tiles.fourteen {
+.tiles.fourteen,
+.tiles.fifteen {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .tiles a {
@@ -2075,7 +2076,8 @@ thead {
   }
   .tiles.twelve,
   .tiles.thirteen,
-  .tiles.fourteen {
+  .tiles.fourteen,
+  .tiles.fifteen {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -2138,7 +2140,8 @@ thead {
   }
   .tiles.twelve,
   .tiles.thirteen,
-  .tiles.fourteen {
+  .tiles.fourteen,
+  .tiles.fifteen {
     grid-template-columns: 1fr;
   }
   .facts,

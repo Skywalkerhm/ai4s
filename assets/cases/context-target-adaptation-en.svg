@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Context-matched new-target adaptation</title>
+  <desc id="desc">Paired RNA and surface-protein examples from other targets in the same context support a new target's CD69, CD279/PD1 and CD25 response profile, cross-target differences and review priorities. Across 28 fully held targets and 112 held tasks, MSE improves by 18.12% over zero response, mean cosine is 0.377 and direction accuracy is 73.6%.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/><rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">CONTEXT-MATCHED TARGET ADAPTATION · SURFACE-PROTEIN RESPONSE</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">Turn paired data from other targets into a prediction for the next target</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="15">Given paired RNA and surface-protein data from other targets in the same context, a new target's RNA program yields its response profile and review priorities.</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="318" height="286" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".32"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / EXISTING PAIRED DATA</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Same context · other targets</text>
+    <g transform="translate(22 94)">
+      <g><rect width="274" height="40" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".2"/><circle cx="24" cy="20" r="8" fill="#18323e" stroke="#6ddbf5"/><path d="M44 20H108" stroke="#6ddbf5" stroke-opacity=".45"/><rect x="72" y="10" width="68" height="20" rx="7" fill="#173541" stroke="#6ddbf5" stroke-opacity=".45"/><text x="106" y="25" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Arial,sans-serif" font-size="12">RNA</text><path d="M154 20H218" stroke="#c7f36b" stroke-opacity=".5"/><rect x="182" y="10" width="68" height="20" rx="7" fill="#1c392f" stroke="#c7f36b" stroke-opacity=".5"/><text x="216" y="25" text-anchor="middle" fill="#e4f7bd" font-family="Segoe UI,Arial,sans-serif" font-size="12">Protein</text></g>
+      <g transform="translate(0 48)"><rect width="274" height="40" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".2"/><circle cx="24" cy="20" r="8" fill="#18323e" stroke="#6ddbf5"/><path d="M44 20H108" stroke="#6ddbf5" stroke-opacity=".45"/><rect x="72" y="10" width="68" height="20" rx="7" fill="#173541" stroke="#6ddbf5" stroke-opacity=".45"/><text x="106" y="25" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Arial,sans-serif" font-size="12">RNA</text><path d="M154 20H218" stroke="#c7f36b" stroke-opacity=".5"/><rect x="182" y="10" width="68" height="20" rx="7" fill="#1c392f" stroke="#c7f36b" stroke-opacity=".5"/><text x="216" y="25" text-anchor="middle" fill="#e4f7bd" font-family="Segoe UI,Arial,sans-serif" font-size="12">Protein</text></g>
+      <g transform="translate(0 96)"><rect width="274" height="40" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".2"/><circle cx="24" cy="20" r="8" fill="#18323e" stroke="#6ddbf5"/><path d="M44 20H108" stroke="#6ddbf5" stroke-opacity=".45"/><rect x="72" y="10" width="68" height="20" rx="7" fill="#173541" stroke="#6ddbf5" stroke-opacity=".45"/><text x="106" y="25" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Arial,sans-serif" font-size="12">RNA</text><path d="M154 20H218" stroke="#c7f36b" stroke-opacity=".5"/><rect x="182" y="10" width="68" height="20" rx="7" fill="#1c392f" stroke="#c7f36b" stroke-opacity=".5"/><text x="216" y="25" text-anchor="middle" fill="#e4f7bd" font-family="Segoe UI,Arial,sans-serif" font-size="12">Protein</text></g>
+    </g>
+    <text x="159" y="270" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Existing paired data becomes a reusable evaluation asset</text>
+  </g>
+  <line x1="370" y1="292" x2="404" y2="292" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/><line x1="730" y1="292" x2="764" y2="292" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(414 163)">
+    <circle cx="150" cy="130" r="118" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".38"/>
+    <text x="150" y="42" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">NEW TARGET</text>
+    <text x="150" y="76" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">New target · RNA program</text>
+    <rect x="48" y="100" width="204" height="76" rx="18" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".42"/>
+    <path d="M72 140C88 116 104 162 120 136S152 114 168 140S200 158 228 128" fill="none" stroke="#6ddbf5" stroke-width="3"/>
+    <g fill="#9edce9"><circle cx="72" cy="140" r="5"/><circle cx="120" cy="136" r="5"/><circle cx="168" cy="140" r="5"/><circle cx="228" cy="128" r="5"/></g>
+    <text x="150" y="204" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Arial,sans-serif" font-size="13">Treg / Teff · resting / stimulated states</text>
+  </g>
+  <g transform="translate(774 150)">
+    <rect width="384" height="286" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".32"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / RESPONSE AND PRIORITY</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">Three-marker response and priorities</text>
+    <g transform="translate(22 92)">
+      <rect width="106" height="86" rx="16" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".28"/><text x="53" y="26" text-anchor="middle" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12">CD69</text><path d="M20 64L42 50L64 55L88 34" fill="none" stroke="#c7f36b" stroke-width="3"/><circle cx="88" cy="34" r="4" fill="#c7f36b"/>
+      <rect x="118" width="106" height="86" rx="16" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".28"/><text x="171" y="26" text-anchor="middle" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="11">CD279 / PD1</text><path d="M136 58L158 62L180 46L206 52" fill="none" stroke="#6ddbf5" stroke-width="3"/><circle cx="206" cy="52" r="4" fill="#6ddbf5"/>
+      <rect x="236" width="106" height="86" rx="16" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".28"/><text x="289" y="26" text-anchor="middle" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="12">CD25</text><path d="M254 42L276 50L298 48L324 64" fill="none" stroke="#6ddbf5" stroke-width="3"/><circle cx="324" cy="64" r="4" fill="#6ddbf5"/>
+    </g>
+    <g transform="translate(22 202)"><rect width="340" height="56" rx="15" fill="#17352f" stroke="#c7f36b" stroke-opacity=".42"/><circle cx="28" cy="28" r="10" fill="#c7f36b"/><path d="M23 28L27 32L34 23" fill="none" stroke="#0b1822" stroke-width="2.5"/><text x="50" y="25" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Know which targets deserve validation first</text><text x="50" y="43" fill="#b9d7e4" font-family="Segoe UI,Arial,sans-serif" font-size="12">Response profile · relative change · follow-up order</text></g>
+  </g>
+  <g transform="translate(42 450)"><rect width="1116" height="48" rx="16" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/><text x="558" y="21" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="12" letter-spacing="1.2">HELD-TARGET VALIDATION</text><text x="558" y="39" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Arial,sans-serif" font-size="14">28 fully held targets · 112 held tasks · MSE +18.12% vs zero · mean cosine 0.377 · direction accuracy 73.6%</text></g>
+</svg>
