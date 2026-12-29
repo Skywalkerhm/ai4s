@@ -167,9 +167,10 @@
                   也能在已测时间区间内补出中间细胞状态，并沿剂量梯度生成 5,000 个基因的单细胞响应分布；还能从相邻剂量的真实单细胞计数，生成目标剂量的非负整数 UMI 响应群体。
                   也可沿多条真实时间观测生成目标时间的动态基因关联，在保留单基因分布与总 UMI 的同时改善基因协同关系。
                   若项目已有同背景其他靶点的 RNA 与表面蛋白配对样本，还可为下一个新靶点生成三标志物表面蛋白响应与优先复核方向。
+                  在批量生成前，还可根据候选的早期响应，直接判断哪些后续预测值得优先采用、哪些需要重点复核。
                 </p>
                 <div class="text-links">
-                  <a href="#workbench">十五项能力 →</a>
+                  <a href="#workbench">十六项能力 →</a>
                   <a href="virtual-cell.html#capabilities">能力总览 →</a>
                   <a href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 →</a>
                   <a href="virtual-cell-raw-count-dose.html">真实计数剂量响应 →</a>
@@ -177,6 +178,7 @@
                   <a href="virtual-cell-rna-protein.html">RNA → 表面蛋白 →</a>
                   <a href="virtual-cell-protein-population.html">表面蛋白虚拟细胞 →</a>
                   <a href="virtual-cell-context-adaptation.html">同背景新靶点适配 →</a>
+                  <a href="virtual-cell-applicability-gate.html">响应预测适用域判断 →</a>
                 </div>
               </article>
               <article>
@@ -2178,7 +2180,7 @@
           <div class="label">Virtual Cell Workbench</div>
           <h2>虚拟细胞现在能做什么</h2>
           <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
-          <div class="tiles fifteen">
+          <div class="tiles sixteen">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -2297,6 +2299,14 @@
                 <small>15</small>
                 <h3>同背景新靶点适配</h3>
                 <p>用已有其他靶点的 RNA 与表面蛋白配对样本，为新靶点生成三标志物响应与复核优先级</p>
+              </div>
+            </a>
+            <a href="virtual-cell-applicability-gate.html">
+              <img src="assets/cases/applicability-gate-zh.svg" alt="" />
+              <div>
+                <small>16</small>
+                <h3>响应预测适用域判断</h3>
+                <p>根据早期响应识别值得优先采用的预测与需要重点复核的候选</p>
               </div>
             </a>
           </div>

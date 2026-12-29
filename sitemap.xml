@@ -522,4 +522,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-context-adaptation.html"/>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/context-target-adaptation-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.93</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/applicability-gate-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.91</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/applicability-gate-en.svg</image:loc></image:image>
+  </url>
 </urlset>

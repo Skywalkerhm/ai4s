@@ -19,6 +19,7 @@
 - [热力学一致的真实参照迁移](https://skywalkerhm.github.io/ai4s/virtual-cell-thermodynamic.html) —— 在真实 NTC 单细胞参照池上进行温和状态迁移；887 个 held-guide 任务中，均值 RMSE 与单细胞边际 W1 同时改善，中位有效样本量保持 97.6%，并满足可检查的涨落–耗散关系。
 - [RNA 条件化的 61 维表面蛋白虚拟群体](https://skywalkerhm.github.io/ai4s/virtual-cell-rna-surface-population.html) —— 给定 RNA 扰动程序与真实配对 NTC 表面蛋白参照，生成同时包含均值、单细胞边际、联合投影和 61 维协方差的虚拟群体；四项误差分别降低 13.1%、7.2%、11.2% 与 23.6%，81.0% 的靶点四项同时改善，并提供约 90% 目标经验风险上界与 90.5% 四项联合经验覆盖。
 - [同背景新靶点适配](https://skywalkerhm.github.io/ai4s/virtual-cell-context-adaptation.html) —— 项目已有同背景其他靶点的 RNA 与表面蛋白配对样本时，加入新靶点的 RNA 扰动程序，即可生成 CD69、CD279/PD1、CD25 的响应轮廓、靶点间差异与优先复核方向；28 个靶点 × 4 种 Treg/Teff 状态的 112 个完整留出任务中，MSE 相对零响应改善 18.12%，平均余弦 0.3774，中位余弦 0.7355，方向准确率 73.62%。
+- [响应预测适用域判断](https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html) —— 根据候选的早期响应，提前判断后续扰动预测值得优先采用还是需要重点复核；21 种化合物逐一完整留出，平衡准确率 82.1%，失败响应识别率 85.7%，AUROC 0.867。判为优先采用的候选平均预测误差 0.505，重点复核组为 1.304。
 
 ## English
 
@@ -39,5 +40,6 @@ Virtual-cell extensions:
 - [Physically consistent reference transport](https://skywalkerhm.github.io/ai4s/en/virtual-cell-thermodynamic.html) — gently reweight real NTC single-cell references; across 887 held-guide tasks, mean RMSE and marginal W1 both improve, median effective sample size stays at 97.6%, and a checkable fluctuation–dissipation relation is satisfied.
 - [RNA-conditioned 61-marker surface-protein virtual population](https://skywalkerhm.github.io/ai4s/en/virtual-cell-rna-surface-population.html) — generate a virtual population with mean, marginal spread, joint projections and 61D covariance from an RNA perturbation program and paired NTC surface-protein references; the four errors improve by 13.1%, 7.2%, 11.2% and 23.6%, with 81.0% of targets improving all four and empirical risk bounds at about 90% target coverage plus 90.5% simultaneous coverage.
 - [Context-matched new-target adaptation](https://skywalkerhm.github.io/ai4s/en/virtual-cell-context-adaptation.html) — when a project already has paired RNA and surface-protein examples from other targets in the same context, add a new target's RNA perturbation program to generate CD69, CD279/PD1 and CD25 response profiles, target differences and review priorities; across 112 fully held-out tasks covering 28 targets and four Treg/Teff states, MSE improves by 18.12% over the zero response, mean cosine is 0.3774, median cosine 0.7355 and direction accuracy 73.62%.
+- [Response applicability](https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html) — use early responses to separate predictions ready to adopt from candidates that need focused review; across 21 compounds held out one at a time, balanced accuracy is 82.1%, failure recall is 85.7% and AUROC is 0.867. Mean response error is 0.505 in the adopt queue and 1.304 in the focused-review queue.
 
 Contact the team before commercial reuse of branding, case material or figures.

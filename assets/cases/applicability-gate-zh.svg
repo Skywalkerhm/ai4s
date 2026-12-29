@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">响应预测适用域判断</title>
+  <desc id="desc">根据早期响应，将候选提前分为优先采用和重点复核两类；21种化合物逐一留出验证中，平衡准确率82.1%，失败响应识别率85.7%。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/><rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">RESPONSE APPLICABILITY · ADOPT OR REVIEW</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">先判断预测是否值得采用，再安排生成与复核</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">早期响应直接给出候选去向，让团队把计算与实验资源放到更值得处理的对象上。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+  <g transform="translate(42 158)">
+    <rect width="300" height="274" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".32"/>
+    <text x="22" y="35" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13">01 / 早期响应</text>
+    <text x="22" y="70" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="21" font-weight="700">一组待判断候选</text>
+    <g transform="translate(22 96)" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">
+      <rect width="256" height="42" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/><text x="16" y="26" fill="#d8f4fb">化合物 A</text><circle cx="214" cy="21" r="7" fill="#6ddbf5"/><text x="230" y="25" fill="#9edce9">早期</text>
+      <rect y="50" width="256" height="42" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/><text x="16" y="76" fill="#d8f4fb">化合物 B</text><circle cx="214" cy="71" r="7" fill="#c7f36b"/><text x="230" y="75" fill="#dff5ae">早期</text>
+      <rect y="100" width="256" height="42" rx="12" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/><text x="16" y="126" fill="#d8f4fb">化合物 C</text><circle cx="214" cy="121" r="7" fill="#6ddbf5"/><text x="230" y="125" fill="#9edce9">早期</text>
+    </g>
+  </g>
+  <line x1="350" y1="294" x2="392" y2="294" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(404 158)">
+    <circle cx="176" cy="137" r="126" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".36"/>
+    <text x="176" y="50" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13">APPLICABILITY</text>
+    <text x="176" y="91" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="25" font-weight="700">采用建议</text>
+    <rect x="49" y="116" width="254" height="64" rx="18" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".4"/>
+    <text x="176" y="145" text-anchor="middle" fill="#dff5ae" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">优先采用</text>
+    <text x="176" y="167" text-anchor="middle" fill="#9fc4cf" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">可靠响应进入生成与排序</text>
+    <rect x="49" y="192" width="254" height="64" rx="18" fill="#0d2028" stroke="#f0a55a" stroke-opacity=".48"/>
+    <text x="176" y="221" text-anchor="middle" fill="#ffd09d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">重点复核</text>
+    <text x="176" y="243" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">风险候选进入人工与实验复核</text>
+    <text x="176" y="293" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">21 种化合物逐一留出 · 准确率 82.1% · AUROC 0.867</text>
+  </g>
+  <line x1="756" y1="294" x2="798" y2="294" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(812 158)">
+    <rect width="346" height="274" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".32"/>
+    <text x="22" y="35" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13">02 / 下一步工作流</text>
+    <text x="22" y="71" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="21" font-weight="700">两类队列，不同处理方式</text>
+    <rect x="22" y="96" width="302" height="62" rx="15" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".3"/><text x="42" y="123" fill="#d8f4fb" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="700">优先采用 · 12 个候选</text><text x="42" y="144" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">11 个可靠 · 后续预测平均误差 0.505</text>
+    <rect x="22" y="174" width="302" height="62" rx="15" fill="#0d2028" stroke="#f0a55a" stroke-opacity=".35"/><text x="42" y="201" fill="#ffd09d" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="16" font-weight="700">重点复核 · 9 个候选</text><text x="42" y="222" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">6 个失败 · 后续预测平均误差 1.304</text>
+    <text x="173" y="261" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">把“全局生成”变成“分诊 → 生成 → 复核”</text>
+  </g>
+</svg>

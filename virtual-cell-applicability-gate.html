@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>响应预测适用域判断｜先识别哪些预测值得采用 | AIScience</title>
+    <meta name="description" content="根据化合物早期响应，提前判断后续扰动预测更可能可靠还是需要重点复核，帮助团队安排生成、复核与实验优先级。" />
+    <meta name="keywords" content="虚拟细胞, 适用域判断, 扰动响应, 预测可信度, 候选复核, AIScience" />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <meta property="og:title" content="响应预测适用域判断" />
+    <meta property="og:description" content="在生成后续扰动响应前，先识别更值得采用的预测与需要重点复核的候选。" />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/applicability-gate-zh.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="研发模块">
+          <a data-step="capabilities" href="index.html#capabilities">制药能力</a>
+          <a data-step="deliverables" href="index.html#deliverables">交付流程</a>
+          <a data-step="targets" href="index.html#targets">项目案例</a>
+          <a data-step="demo" href="index.html#demo">候选回放</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">虚拟细胞</a>
+        </nav>
+        <a class="lang" href="en/virtual-cell-applicability-gate.html" lang="en">EN</a>
+        <a class="contact" href="#contact">联系我们 <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="导航菜单" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Response applicability</div>
+          <h1>先判断这次预测是否值得采用，<br />再决定生成与复核顺序</h1>
+          <p>
+            给出一组候选的早期响应，系统提前识别哪些后续扰动预测更可能可靠、哪些需要重点复核，帮助团队把计算生成、人工复核和实验资源放到更值得处理的对象上。
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">能力是什么 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">留出验证 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">研究用途 <span aria-hidden="true">→</span></a>
+          <a class="more" href="#project">项目需要什么 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / 能力是什么</div>
+            <h2>在输出预测之前，先给出“优先采用”或“重点复核”</h2>
+            <p>
+              虚拟细胞可以生成候选的后续扰动响应，但不同候选的预测难度并不相同。这项能力从早期响应直接读出适用信号，为每个候选返回可操作的采用建议，并把更适合生成的对象与更需要复核的对象分开。
+            </p>
+            <div class="facts">
+              <div><b>2 类去向</b><span>优先采用的预测 · 重点复核的候选</span></div>
+              <div><b>85.7%</b><span>需要复核的失败响应被提前识别</span></div>
+              <div><b>0.505</b><span>优先采用组的平均预测误差，仅为复核组 1.304 的 39%</span></div>
+            </div>
+            <a class="more" href="#evidence">看完整留出验证 <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="assets/cases/applicability-gate-zh.svg" target="_blank" rel="noopener">
+              <img alt="根据化合物早期响应，提前分为优先采用和重点复核两类，并衔接后续预测与实验优先级" src="assets/cases/applicability-gate-zh.svg" />
+              <span>查看原图 ↗</span>
+            </a>
+            <figcaption>能力示意 · 早期响应 → 采用建议 → 生成、复核与实验优先级</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="evidence">
+          <div class="label">02 / 完整留出验证</div>
+          <h2>21 种化合物逐一留出，提前识别多数失败响应</h2>
+          <p>
+            在 GSE305979 的 21 种化合物中，每次留出一种完整化合物，仅根据它的早期响应判断后续校准是否值得采用。判断无需等待后期结果，可以直接进入候选分诊。
+          </p>
+          <div class="facts">
+            <div><b>82.1%</b><span>平衡准确率</span></div>
+            <div><b>85.7%</b><span>失败响应召回率</span></div>
+            <div><b>0.867</b><span>AUROC</span></div>
+            <div><b>0.667</b><span>全部预测为可用的多数类基线</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="早响应适用域判断的留出结果">
+            <table>
+              <thead><tr><th scope="col">系统建议</th><th scope="col">候选数</th><th scope="col">实际结果</th><th scope="col">后续预测平均误差</th></tr></thead>
+              <tbody>
+                <tr><td data-heading="系统建议"><strong>优先采用</strong></td><td data-heading="候选数">12</td><td data-heading="实际结果">11 个可靠，1 个失败</td><td data-heading="平均误差"><strong>0.505</strong></td></tr>
+                <tr><td data-heading="系统建议"><strong>重点复核</strong></td><td data-heading="候选数">9</td><td data-heading="实际结果">6 个失败，3 个可靠</td><td data-heading="平均误差"><strong>1.304</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            系统判为“优先采用”的对象，其后续预测误差显著低于被判为“重点复核”的对象。它把原本统一的生成流程，变成了可以先分诊、再决定采用或复核的工作流。
+          </p>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">03 / 研究用途</div>
+          <h2>这项能力可以直接进入哪些工作流？</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / 候选分诊</span><span>组合筛选</span></div>
+              <h3>在批量生成前，先找出更值得进入预测的候选</h3>
+              <p>比较一组化合物或扰动条件，把更稳定、后续预测更可能可靠的对象排在前面，减少低价值生成。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / 复核排序</span><span>质量控制</span></div>
+              <h3>把人工复核集中在更容易出错的候选上</h3>
+              <p>提前识别有较高失败风险的响应，将专家时间用于检查最可能改变结论的对象。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / 保护生成流程</span><span>可信输出</span></div>
+              <h3>让自动化生成同时输出采用建议</h3>
+              <p>将响应生成与适用域判断组合成一条工作流：先分诊，再生成，再决定直接采用还是进入复核。</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / 实验优先级</span><span>资源分配</span></div>
+              <h3>把湿实验资源投向更可能改变判断的候选</h3>
+              <p>结合采用建议、响应强度和复核需求，为下一轮验证安排更有依据的顺序。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="project">
+          <div class="label">04 / 项目需要什么</div>
+          <h2>适合已有成组响应数据、需要批量判断预测可靠性的项目</h2>
+          <p>
+            项目只需准备同一批次中若干候选的早期响应及后续标准响应，即可完成一次留出回放。完成校准后，新候选就可以在后续结果产生前进入“优先采用”或“重点复核”两类队列。
+          </p>
+          <p>
+            典型场景包括多化合物时间序列、药物响应筛选、候选复核队列、自动生成管线，以及需要把计算结论转换为实验优先级的研发项目。
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-context-adaptation.html">同背景新靶点适配 <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>聊聊你的研究项目</h2><p>欢迎来信介绍研究目标、已有数据和希望得到的结果。</p></div>
+          <address><strong>刘先生</strong><small>联合创始人 / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>黄先生</strong><small>联合创始人</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">返回顶部 ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

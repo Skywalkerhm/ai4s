@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Response Applicability | Decide Which Predictions to Adopt | AIScience</title>
+    <meta name="description" content="Use early perturbation responses to identify which later predictions are ready to adopt and which candidates should enter focused review." />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-applicability-gate.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-applicability-gate.html" />
+    <meta property="og:title" content="Response Applicability" />
+    <meta property="og:description" content="Identify predictions ready to adopt and candidates that need focused review before running a large generation queue." />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/applicability-gate-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Pharma capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-applicability-gate.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Response applicability</div>
+          <h1>Decide which predictions are worth adopting,<br />then allocate generation and review</h1>
+          <p>
+            Given the early responses of a candidate group, the system identifies which later perturbation predictions are ready to adopt and which candidates need focused review, so computational generation and experimental attention go to the right objects.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">Capability <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">Held-out validation <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Uses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#project">Project inputs <span aria-hidden="true">→</span></a>
+        </div>
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / What it does</div>
+            <h2>Return an adopt-or-review decision before the prediction is used</h2>
+            <p>
+              Candidates differ in how reliably their later responses can be predicted. This capability reads an early-response applicability signal and returns an operational recommendation: move stronger candidates into prediction and ranking, and send higher-risk candidates into focused review.
+            </p>
+            <div class="facts">
+              <div><b>2 queues</b><span>Ready to adopt · Focused review</span></div>
+              <div><b>85.7%</b><span>Failures identified for review</span></div>
+              <div><b>0.505</b><span>Mean error in the adopt group, 39% of the 1.304 review-group error</span></div>
+            </div>
+            <a class="more" href="#evidence">See held-out validation <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/applicability-gate-en.svg" target="_blank" rel="noopener">
+              <img alt="Early responses are routed into adopt and review queues before prediction and experiment prioritization" src="../assets/cases/applicability-gate-en.svg" />
+              <span>Open figure ↗</span>
+            </a>
+            <figcaption>Capability · Early responses → applicability decision → generation, review and prioritization</figcaption>
+          </figure>
+        </article>
+        <section class="study" id="evidence">
+          <div class="label">02 / Held-out validation</div>
+          <h2>21 compounds held out one at a time; most failed responses are flagged early</h2>
+          <p>
+            Across 21 compounds in GSE305979, each complete compound is held out. Its early response alone determines whether the later response is ready to adopt. The decision is available before the later outcome enters the workflow.
+          </p>
+          <div class="facts">
+            <div><b>82.1%</b><span>Balanced accuracy</span></div>
+            <div><b>85.7%</b><span>Failure recall</span></div>
+            <div><b>0.867</b><span>AUROC</span></div>
+            <div><b>0.667</b><span>Majority baseline</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="Held-out applicability results">
+            <table>
+              <thead><tr><th scope="col">Recommendation</th><th scope="col">Candidates</th><th scope="col">Observed outcome</th><th scope="col">Mean response error</th></tr></thead>
+              <tbody>
+                <tr><td data-heading="Recommendation"><strong>Ready to adopt</strong></td><td data-heading="Candidates">12</td><td data-heading="Outcome">11 reliable · 1 failure</td><td data-heading="Error"><strong>0.505</strong></td></tr>
+                <tr><td data-heading="Recommendation"><strong>Focused review</strong></td><td data-heading="Candidates">9</td><td data-heading="Outcome">6 failures · 3 reliable</td><td data-heading="Error"><strong>1.304</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="collection" id="uses">
+          <div class="label">03 / Uses</div>
+          <h2>Where this fits into research workflows</h2>
+          <div class="capability-grid">
+            <article class="capability-card"><div class="card-topline"><span>01 / Triage</span><span>Candidate sets</span></div><h3>Prioritize candidates before a large generation queue</h3><p>Put candidates with more reliable expected responses first and focus generation on higher-value objects.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>02 / Review</span><span>Quality control</span></div><h3>Send higher-risk candidates into focused review</h3><p>Concentrate expert attention on the predictions most likely to change a downstream decision.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>03 / Automation</span><span>Trusted output</span></div><h3>Pair every generated response with an adoption recommendation</h3><p>Run triage, generation and review as one workflow with a clear next action for each candidate.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>04 / Prioritization</span><span>Experiments</span></div><h3>Allocate experimental attention to candidates that matter most</h3><p>Combine applicability, response strength and review needs into a practical ordering for the next round.</p></article>
+          </div>
+        </section>
+        <section class="study" id="project">
+          <div class="label">04 / Project inputs</div>
+          <h2>For projects with grouped response data and a need to screen prediction reliability</h2>
+          <p>
+            A project provides early responses and standard later responses for several candidates from the same batch for a held-out replay. New candidates then enter the adopt or review queues before their later responses are observed.
+          </p>
+          <p>Typical settings include compound time series, drug-response screens, candidate review queues and automated response-generation pipelines.</p>
+        </section>
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html">Perturbation · time · dose <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-context-adaptation.html">Context-matched adaptation <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>Discuss a research project</h2><p>Share the research goal, available data and the result you need.</p></div>
+          <address><strong>Mr. Liu</strong><small>Co-founder / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>Mr. Huang</strong><small>Co-founder</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">Back to top ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
