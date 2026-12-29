@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">在已测时间窗内生成目标时点的 T 细胞虚拟群体</title>
+  <desc id="desc">在一个已经观测的时间窗内指定目标时点，生成一群各有差异的人类 T 细胞虚拟细胞，交付单细胞表达、群体差异和真实计数结构；验证覆盖三套人类数据、14 个完整留出任务和 62,996 个虚拟细胞。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#082d37"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".2"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">HUMAN T CELL · TIME-WINDOW VIRTUAL POPULATION</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">让尚未测到的时刻，拥有一整群可分析的 T 细胞</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">选定时间窗内尚未测量的目标时点，直接获得完整虚拟细胞群体、单细胞差异与真实计数结构。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="314" height="282" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / 选择时间窗与目标时点</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">已测时间点之间，补出关键一刻</text>
+    <line x1="44" y1="145" x2="270" y2="145" stroke="#49656e" stroke-width="3" stroke-linecap="round"/>
+    <line x1="44" y1="145" x2="270" y2="145" stroke="#6ddbf5" stroke-opacity=".35" stroke-width="3"/>
+    <circle cx="44" cy="145" r="8" fill="#6ddbf5"/><circle cx="270" cy="145" r="8" fill="#6ddbf5"/>
+    <circle cx="153" cy="145" r="24" fill="url(#glow)" stroke="#c7f36b" stroke-width="2"/>
+    <circle cx="153" cy="145" r="8" fill="#c7f36b"/>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+      <text x="44" y="178" fill="#9fb8c2">较早时点</text>
+      <text x="153" y="196" fill="#dff5ae" font-weight="700">目标时点</text>
+      <text x="270" y="178" fill="#9fb8c2">较晚时点</text>
+    </g>
+    <rect x="20" y="216" width="274" height="44" rx="13" fill="#0d2028" stroke="#c7f36b" stroke-opacity=".28"/>
+    <text x="157" y="243" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">输入：时间窗 + 目标时点 → 生成</text>
+  </g>
+
+  <line x1="364" y1="290" x2="402" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(412 150)">
+    <rect width="376" height="282" rx="22" fill="#0b1a21" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / 目标时点的完整虚拟群体</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">每个细胞都有自己的状态</text>
+    <g transform="translate(38 95)">
+      <g fill="#0d2830" stroke="#6ddbf5" stroke-opacity=".38">
+        <circle cx="35" cy="38" r="33"/><circle cx="113" cy="26" r="35"/><circle cx="195" cy="41" r="34"/><circle cx="270" cy="22" r="29"/>
+        <circle cx="61" cy="104" r="30"/><circle cx="142" cy="111" r="37"/><circle cx="230" cy="98" r="31"/><circle cx="291" cy="106" r="27"/>
+      </g>
+      <g fill="#c7f36b" fill-opacity=".86">
+        <circle cx="31" cy="35" r="6"/><circle cx="111" cy="23" r="7"/><circle cx="198" cy="38" r="6"/><circle cx="268" cy="20" r="5"/>
+        <circle cx="58" cy="102" r="5"/><circle cx="145" cy="108" r="7"/><circle cx="227" cy="96" r="6"/><circle cx="290" cy="104" r="5"/>
+      </g>
+      <g fill="#6ddbf5"><circle cx="48" cy="49" r="3"/><circle cx="124" cy="40" r="3"/><circle cx="181" cy="55" r="3"/><circle cx="257" cy="35" r="3"/><circle cx="75" cy="117" r="3"/><circle cx="130" cy="128" r="3"/><circle cx="218" cy="112" r="3"/><circle cx="279" cy="120" r="3"/></g>
+    </g>
+    <text x="188" y="248" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">完整表达矩阵 · 细胞间差异 · 群体分布</text>
+  </g>
+
+  <line x1="788" y1="290" x2="826" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(836 150)">
+    <rect width="322" height="282" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">03 / 可直接进入分析</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">从群体到单细胞，连续读取</text>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+      <rect x="20" y="88" width="282" height="38" rx="11" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".22"/><text x="36" y="113" fill="#d8f4fb" font-size="14">单基因分布与激活标志物</text><text x="286" y="113" text-anchor="end" fill="#c7f36b" font-size="15">✓</text>
+      <rect x="20" y="134" width="282" height="38" rx="11" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".22"/><text x="36" y="159" fill="#d8f4fb" font-size="14">基因协同关系与群体形状</text><text x="286" y="159" text-anchor="end" fill="#c7f36b" font-size="15">✓</text>
+      <rect x="20" y="180" width="282" height="38" rx="11" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".22"/><text x="36" y="205" fill="#d8f4fb" font-size="14">非负整数 UMI 与文库结构</text><text x="286" y="205" text-anchor="end" fill="#c7f36b" font-size="15">✓</text>
+    </g>
+    <text x="22" y="249" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="12">RESEARCH-READY · CELL × FEATURE</text>
+  </g>
+
+  <g transform="translate(42 450)">
+    <rect width="1116" height="46" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+    <text x="558" y="29" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">3 套独立人类 T 细胞数据 · 14 个完整留出时点任务 · 62,996 个虚拟细胞 · 11 / 14 任务的单基因分布优于两个已测时点</text>
+  </g>
+</svg>

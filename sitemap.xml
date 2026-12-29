@@ -582,4 +582,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-time-gene-response.html"/>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/time-gene-response-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-tcell-time-window.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-tcell-time-window.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-tcell-time-window.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-tcell-time-window.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/tcell-time-window-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-tcell-time-window.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.93</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-tcell-time-window.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-tcell-time-window.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-tcell-time-window.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/tcell-time-window-en.svg</image:loc></image:image>
+  </url>
 </urlset>
