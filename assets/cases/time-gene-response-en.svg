@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Generate a 2,000-gene single-cell response for a treatment and target time</title>
+  <desc id="desc">Starting from time-resolved responses of other treatments in the same cell background, specify a target treatment and target time to generate diverse virtual cells. Each cell contains a 2,000-gene expression state across 42 held treatment-time tasks and 62,937 virtual cells.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">TREATMENT × TIME · 2,000-GENE VIRTUAL RESPONSE</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">Generate a 2,000-gene cell response for a target treatment and time</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="15">Before a target time is measured, generate a diverse virtual population and compare how treatments change over time.</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="314" height="282" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / TIME EVIDENCE IN ONE BACKGROUND</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Other treatments across time</text>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="13">
+      <text x="24" y="108" fill="#8faeb9">Treatment</text><text x="112" y="108" fill="#8faeb9">Day 1</text><text x="174" y="108" fill="#8faeb9">Day 2</text><text x="236" y="108" fill="#8faeb9">Day 5</text>
+      <g fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".2"><rect x="20" y="122" width="274" height="36" rx="11"/><rect x="20" y="166" width="274" height="36" rx="11"/><rect x="20" y="210" width="274" height="36" rx="11"/></g>
+      <text x="34" y="145" fill="#d8f4fb">Treatment A</text><text x="122" y="145" fill="#6ddbf5">●</text><text x="184" y="145" fill="#6ddbf5">●</text><text x="246" y="145" fill="#6ddbf5">●</text>
+      <text x="34" y="189" fill="#d8f4fb">Treatment B</text><text x="122" y="189" fill="#6ddbf5">●</text><text x="184" y="189" fill="#6ddbf5">●</text><text x="246" y="189" fill="#6ddbf5">●</text>
+      <text x="34" y="233" fill="#d8f4fb">Treatment C</text><text x="122" y="233" fill="#6ddbf5">●</text><text x="184" y="233" fill="#6ddbf5">●</text><text x="246" y="233" fill="#6ddbf5">●</text>
+    </g>
+    <circle cx="114" cy="264" r="5" fill="#6ddbf5"/><text x="128" y="269" fill="#b9d7e4" font-family="Segoe UI,Arial,sans-serif" font-size="13">Measured time responses from other treatments</text>
+  </g>
+
+  <line x1="364" y1="290" x2="402" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(412 150)">
+    <circle cx="184" cy="142" r="136" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".34"/>
+    <text x="184" y="34" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / CHOOSE TARGET TREATMENT AND TIME</text>
+    <rect x="46" y="60" width="276" height="58" rx="17" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".42"/>
+    <text x="184" y="86" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">Target treatment · unmeasured time</text>
+    <text x="184" y="105" text-anchor="middle" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="12">For example, a candidate drug at Day 2 or Day 5</text>
+    <rect x="82" y="136" width="204" height="72" rx="20" fill="#0d2028" stroke="#c7f36b" stroke-opacity=".45"/>
+    <text x="184" y="168" text-anchor="middle" fill="#dff5ae" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Generate the target time</text>
+    <text x="184" y="191" text-anchor="middle" fill="#9fc4cf" font-family="Segoe UI,Arial,sans-serif" font-size="13">A diverse population of responsive cell states</text>
+    <text x="184" y="252" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Arial,sans-serif" font-size="13">Move from treatment comparison to treatment × time</text>
+  </g>
+
+  <line x1="788" y1="290" x2="826" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(836 150)">
+    <rect width="322" height="282" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">03 / ANALYSIS-READY GENE STATE</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">2,000 genes in every virtual cell</text>
+    <g transform="translate(24 92)" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".22">
+      <rect width="32" height="24" rx="7"/><rect x="38" width="32" height="24" rx="7"/><rect x="76" width="32" height="24" rx="7"/><rect x="114" width="32" height="24" rx="7"/><rect x="152" width="32" height="24" rx="7"/><rect x="190" width="32" height="24" rx="7"/><rect x="228" width="32" height="24" rx="7"/>
+      <rect y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="38" y="30" width="32" height="24" rx="7"/><rect x="76" y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="114" y="30" width="32" height="24" rx="7"/><rect x="152" y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="190" y="30" width="32" height="24" rx="7"/><rect x="228" y="30" width="32" height="24" rx="7"/>
+      <rect y="60" width="32" height="24" rx="7"/><rect x="38" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="76" y="60" width="32" height="24" rx="7"/><rect x="114" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="152" y="60" width="32" height="24" rx="7"/><rect x="190" y="60" width="32" height="24" rx="7"/><rect x="228" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/>
+    </g>
+    <text x="162" y="198" text-anchor="middle" fill="#8faeb9" font-family="JetBrains Mono,Consolas,monospace" font-size="12">CELLS × 2,000 GENES</text>
+    <text x="26" y="232" fill="#c7f36b" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">62,937</text><text x="26" y="252" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="12">virtual cells</text>
+    <text x="146" y="232" fill="#6ddbf5" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">42</text><text x="146" y="252" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="12">tasks</text>
+    <text x="298" y="232" text-anchor="end" fill="#dff5ae" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">0.620×</text><text x="298" y="252" text-anchor="end" fill="#91a5ad" font-family="Segoe UI,Arial,sans-serif" font-size="12">error / control</text>
+  </g>
+
+  <g transform="translate(42 450)">
+    <rect width="1116" height="46" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+    <text x="558" y="29" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Arial,sans-serif" font-size="14">21 treatments · Day 2 and Day 5 · 38.0% lower error than time-matched controls · 20 / 21 treatments no worse overall</text>
+  </g>
+</svg>

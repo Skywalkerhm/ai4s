@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">为目标处理与目标时点生成 2,000 基因单细胞响应</title>
+  <desc id="desc">从同一细胞背景中其他处理的多时点响应出发，指定目标处理与目标时点，生成一群各有差异的虚拟细胞；每个细胞给出 2,000 个基因的表达状态，覆盖 42 个留出任务与 62,937 个虚拟细胞。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <linearGradient id="flow" x1="0" x2="1"><stop stop-color="#6ddbf5"/><stop offset="1" stop-color="#c7f36b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".22"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">TREATMENT × TIME · 2,000-GENE VIRTUAL RESPONSE</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">为目标处理与目标时点，生成 2,000 个基因的细胞响应</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">在尚未测到那个时间点时，先生成一群各有差异的虚拟细胞，直接比较处理之间的时间变化。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 150)">
+    <rect width="314" height="282" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">01 / 同一背景中的时间证据</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">其他处理已经留下多时点响应</text>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">
+      <text x="24" y="108" fill="#8faeb9">处理</text>
+      <text x="104" y="108" fill="#8faeb9">Day 1</text>
+      <text x="166" y="108" fill="#8faeb9">Day 2</text>
+      <text x="228" y="108" fill="#8faeb9">Day 5</text>
+      <g fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".2">
+        <rect x="20" y="122" width="274" height="36" rx="11"/><rect x="20" y="166" width="274" height="36" rx="11"/><rect x="20" y="210" width="274" height="36" rx="11"/>
+      </g>
+      <text x="34" y="145" fill="#d8f4fb">处理 A</text><text x="118" y="145" fill="#6ddbf5">●</text><text x="180" y="145" fill="#6ddbf5">●</text><text x="242" y="145" fill="#6ddbf5">●</text>
+      <text x="34" y="189" fill="#d8f4fb">处理 B</text><text x="118" y="189" fill="#6ddbf5">●</text><text x="180" y="189" fill="#6ddbf5">●</text><text x="242" y="189" fill="#6ddbf5">●</text>
+      <text x="34" y="233" fill="#d8f4fb">处理 C</text><text x="118" y="233" fill="#6ddbf5">●</text><text x="180" y="233" fill="#6ddbf5">●</text><text x="242" y="233" fill="#6ddbf5">●</text>
+    </g>
+    <circle cx="114" cy="264" r="5" fill="#6ddbf5"/><text x="128" y="269" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">其他处理的已测时间响应</text>
+  </g>
+
+  <line x1="364" y1="290" x2="402" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(412 150)">
+    <circle cx="184" cy="142" r="136" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".34"/>
+    <text x="184" y="34" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">02 / 指定目标处理与目标时点</text>
+    <rect x="46" y="60" width="276" height="58" rx="17" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".42"/>
+    <text x="184" y="86" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">目标处理 · 尚未测到的时点</text>
+    <text x="184" y="105" text-anchor="middle" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">例如候选药物在 Day 2 或 Day 5 的响应</text>
+    <rect x="82" y="136" width="204" height="72" rx="20" fill="#0d2028" stroke="#c7f36b" stroke-opacity=".45"/>
+    <text x="184" y="168" text-anchor="middle" fill="#dff5ae" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">生成目标时点</text>
+    <text x="184" y="191" text-anchor="middle" fill="#9fc4cf" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">一群保留细胞间差异的响应状态</text>
+    <text x="184" y="252" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">从处理比较，推进到处理 × 时间的比较</text>
+  </g>
+
+  <line x1="788" y1="290" x2="826" y2="290" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(836 150)">
+    <rect width="322" height="282" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".3"/>
+    <text x="22" y="34" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="1.2">03 / 可直接分析的基因状态</text>
+    <text x="22" y="68" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">2,000 个基因 × 每个虚拟细胞</text>
+    <g transform="translate(24 92)" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".22">
+      <rect width="32" height="24" rx="7"/><rect x="38" width="32" height="24" rx="7"/><rect x="76" width="32" height="24" rx="7"/><rect x="114" width="32" height="24" rx="7"/><rect x="152" width="32" height="24" rx="7"/><rect x="190" width="32" height="24" rx="7"/><rect x="228" width="32" height="24" rx="7"/>
+      <rect y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="38" y="30" width="32" height="24" rx="7"/><rect x="76" y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="114" y="30" width="32" height="24" rx="7"/><rect x="152" y="30" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="190" y="30" width="32" height="24" rx="7"/><rect x="228" y="30" width="32" height="24" rx="7"/>
+      <rect y="60" width="32" height="24" rx="7"/><rect x="38" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="76" y="60" width="32" height="24" rx="7"/><rect x="114" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/><rect x="152" y="60" width="32" height="24" rx="7"/><rect x="190" y="60" width="32" height="24" rx="7"/><rect x="228" y="60" width="32" height="24" rx="7" fill="#14332a" stroke="#c7f36b" stroke-opacity=".45"/>
+    </g>
+    <text x="162" y="198" text-anchor="middle" fill="#8faeb9" font-family="JetBrains Mono,Consolas,monospace" font-size="12">CELLS × 2,000 GENES</text>
+    <text x="26" y="232" fill="#c7f36b" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">62,937</text>
+    <text x="26" y="252" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">个虚拟细胞</text>
+    <text x="156" y="232" fill="#6ddbf5" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">42</text>
+    <text x="156" y="252" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">任务</text>
+    <text x="298" y="232" text-anchor="end" fill="#dff5ae" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="20" font-weight="700">0.620×</text>
+    <text x="298" y="252" text-anchor="end" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">误差 / 对照</text>
+  </g>
+
+  <g transform="translate(42 450)">
+    <rect width="1116" height="46" rx="15" fill="#07141d" stroke="#d8efea" stroke-opacity=".12"/>
+    <text x="558" y="29" text-anchor="middle" fill="#dce9e7" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14">21 种处理 · Day 2 与 Day 5 · 生成误差比同时点对照低 38.0% · 20 / 21 种处理整体不劣于对照</text>
+  </g>
+</svg>

@@ -168,10 +168,11 @@
                   也可沿多条真实时间观测生成目标时间的动态基因关联，在保留单基因分布与总 UMI 的同时改善基因协同关系。
                   若项目已有同背景其他靶点的 RNA 与表面蛋白配对样本，还可为下一个新靶点生成三标志物表面蛋白响应与优先复核方向。
                   在批量生成前，还可根据候选的早期响应，直接判断哪些后续预测值得优先采用、哪些需要重点复核。
-                   也能把已有实验中的药物—剂量响应规律带到独立新实验，为目标任务生成虚拟细胞，并按任务返回采用建议与实验优先级。
+                  也能把已有实验中的药物—剂量响应规律带到独立新实验，为目标任务生成虚拟细胞，并按任务返回采用建议与实验优先级。
+                  也可为尚未测到的处理—时间点生成 2,000 个基因的完整单细胞响应，把筛选推进到处理 × 时间的比较。
                 </p>
                 <div class="text-links">
-                  <a href="#workbench">十七项能力 →</a>
+                  <a href="#workbench">十八项能力 →</a>
                   <a href="virtual-cell.html#capabilities">能力总览 →</a>
                   <a href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 →</a>
                   <a href="virtual-cell-raw-count-dose.html">真实计数剂量响应 →</a>
@@ -181,6 +182,7 @@
                   <a href="virtual-cell-context-adaptation.html">同背景新靶点适配 →</a>
                   <a href="virtual-cell-applicability-gate.html">响应预测适用域判断 →</a>
                   <a href="virtual-cell-cross-experiment-transfer.html">跨实验响应迁移 →</a>
+                  <a href="virtual-cell-time-gene-response.html">目标时点基因响应补全 →</a>
                 </div>
               </article>
               <article>
@@ -2182,7 +2184,7 @@
           <div class="label">Virtual Cell Workbench</div>
           <h2>虚拟细胞现在能做什么</h2>
           <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
-          <div class="tiles seventeen">
+          <div class="tiles eighteen">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -2317,6 +2319,14 @@
                 <small>17</small>
                 <h3>跨实验响应迁移</h3>
                 <p>把已有扰动响应带到独立新实验，生成虚拟细胞并标出值得优先采用的任务</p>
+              </div>
+            </a>
+            <a href="virtual-cell-time-gene-response.html">
+              <img src="assets/cases/time-gene-response-zh.svg" alt="" />
+              <div>
+                <small>18</small>
+                <h3>目标时点基因响应补全</h3>
+                <p>为尚未测到的处理—时间点生成 2,000 个基因的完整单细胞响应</p>
               </div>
             </a>
           </div>

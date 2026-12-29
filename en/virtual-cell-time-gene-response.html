@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Target-time gene response completion | Generate a 2,000-gene virtual cell population | AIScience</title>
+    <meta
+      name="description"
+      content="Generate a 2,000-gene single-cell response population for a target treatment and target time, compare treatment changes over time before measurement, prioritize follow-up experiments and provide analysis-ready expression states."
+    />
+    <meta
+      name="keywords"
+      content="virtual cells, target-time response, 2,000 genes, single-cell expression, treatment time response, drug time course, AIScience"
+    />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-time-gene-response.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-time-gene-response.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-time-gene-response.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-time-gene-response.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-time-gene-response.html" />
+    <meta property="og:title" content="Target-time gene response completion" />
+    <meta
+      property="og:description"
+      content="Generate a 2,000-gene single-cell response for an unmeasured treatment-time pair and move screening from treatment comparison to treatment × time."
+    />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/time-gene-response-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Target-time gene response completion" />
+    <meta
+      name="twitter:description"
+      content="Generate 62,937 virtual cells with 2,000 genes each across 42 treatment-time tasks."
+    />
+    <meta name="twitter:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/time-gene-response-en.svg" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Pharma capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-time-gene-response.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Treatment × time response</div>
+          <h1>Generate a 2,000-gene single-cell response for an unmeasured treatment-time pair</h1>
+          <p>
+            Specify a target treatment and target time to obtain a diverse population of virtual cells, each with a
+            2,000-gene expression state. Compare how treatments change over time before measurement and move screening
+            from “which treatment responds” to “which treatment and time should advance next.”
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">Capability <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">Results <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Uses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#project">Project inputs <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / What it does</div>
+            <h2>Generate an analysis-ready 2,000-gene virtual population for one treatment and one time</h2>
+            <p>
+              When a project already has time-resolved responses for other treatments in the same cell background plus
+              control cells at the target time, this capability generates a single-cell response population for the
+              specified treatment at that time. The output supports both population-level comparison and per-cell
+              analysis across 2,000 genes.
+            </p>
+            <div class="facts">
+              <div><b>2,000 genes</b><span>Readable in every virtual cell</span></div>
+              <div><b>62,937 cells</b><span>Virtual cells across 42 treatment-time tasks</span></div>
+              <div><b>0.620×</b><span>Pooled error vs time-matched controls</span></div>
+            </div>
+            <a class="more" href="#evidence">See results across 42 tasks <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/time-gene-response-en.svg" target="_blank" rel="noopener">
+              <img
+                alt="Time-resolved responses from other treatments combine with a target treatment and time to generate diverse virtual cells, each containing a 2,000-gene expression state"
+                src="../assets/cases/time-gene-response-en.svg"
+              />
+              <span>Open figure ↗</span>
+            </a>
+            <figcaption>Capability · Multi-time evidence → target treatment and time → 2,000-gene virtual population</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="evidence">
+          <div class="label">02 / Results</div>
+          <h2>Across 21 treatments and two target times, pooled error falls by 38.0%</h2>
+          <p>
+            On the GSE305979 single-cell time course, the capability covers 21 treatments at Day 2 and Day 5, giving 42
+            treatment-time tasks. Each evaluation completely held out the current treatment's target-time response
+            before generating its 2,000-gene virtual cells. Pooled error is 0.620× the time-matched control cells; at
+            Day 5, error falls further to 0.956× an existing complete-gene temporal output.
+          </p>
+          <div class="facts">
+            <div><b>0.620×</b><span>Pooled error / time-matched controls</span></div>
+            <div><b>38.0%</b><span>Lower pooled error than controls</span></div>
+            <div><b>0.956×</b><span>Day 5 error / existing complete-gene temporal output</span></div>
+            <div><b>20 / 21</b><span>Treatments no worse than controls across both target days</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="Four validation findings for target-time gene response completion">
+            <table>
+              <thead>
+                <tr><th scope="col">Dimension</th><th scope="col">Project result</th><th scope="col">What it enables</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-heading="Dimension"><strong>Pooled response error</strong></td><td data-heading="Project result"><strong>0.620× controls</strong></td><td data-heading="What it enables">Generated populations move closer to the true target-time state</td></tr>
+                <tr><td data-heading="Dimension"><strong>Day 5 discrimination</strong></td><td data-heading="Project result"><strong>0.956×</strong></td><td data-heading="What it enables">Lower later-time error improves separation between treatments</td></tr>
+                <tr><td data-heading="Dimension"><strong>Task-level gains</strong></td><td data-heading="Project result"><strong>16 / 21</strong></td><td data-heading="What it enables">Sixteen Day 5 treatment-time tasks beat an existing complete-gene temporal output</td></tr>
+                <tr><td data-heading="Dimension"><strong>Treatment consistency</strong></td><td data-heading="Project result"><strong>20 / 21</strong></td><td data-heading="What it enables">Almost every treatment is no worse than time-matched controls across both target days</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Lower error means closer to measurement. Population-level and task-level results are retained together so teams can decide which candidates advance.</p>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">03 / Uses</div>
+          <h2>Where this fits into research workflows</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <div class="card-topline"><span>01 / Follow-up prioritization</span><span>Candidate priority</span></div>
+              <h3>Compare first, then decide which treatment-time pair to measure</h3>
+              <p>Generate 2,000-gene Day 2 and Day 5 responses for target treatments and direct follow-up capacity to the conditions most likely to change a decision.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>02 / Temporal comparison</span><span>Dynamic differences</span></div>
+              <h3>Compare how one treatment changes between two key times</h3>
+              <p>Connect discrete observations into comparable states and identify genes and cells that separate earlier and later responses.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>03 / Candidate tiers</span><span>Research and review</span></div>
+              <h3>Separate early-responding from late-responding treatments</h3>
+              <p>Use target-time responses to tier candidates for advancement, continued observation or focused review.</p>
+            </article>
+            <article class="capability-card">
+              <div class="card-topline"><span>04 / Downstream analysis</span><span>Expression matrix</span></div>
+              <h3>Move directly into clustering, scoring and marker analysis</h3>
+              <p>Every virtual cell carries a complete 2,000-gene state for population comparison, gene ranking and temporal-change analysis.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="study" id="project">
+          <div class="label">04 / Project inputs</div>
+          <h2>For projects with multi-time responses in one cell background</h2>
+          <p>
+            A project provides time-resolved responses for other treatments in the same cell background, time-matched
+            control cells, and the target treatment and time to generate. The deliverable includes a 2,000-gene
+            single-cell state for the target time, population and gene-level comparisons, and priorities for the next
+            experiment.
+          </p>
+          <p>
+            Typical settings include drug time-course screening, early-versus-late comparison of candidates for the
+            same target, prioritization before follow-up measurement, temporal marker discovery and completion of
+            missing time states for downstream clustering and scoring.
+          </p>
+          <p>
+            Current evidence covers 21 treatments at Day 2 and Day 5 in GSE305979 and generates 62,937 virtual cells.
+            The next step is to extend the capability to more cell backgrounds and prospectively collected time courses.
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-response-axes.html">Perturbation · time · dose <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-cross-experiment-transfer.html">Cross-experiment response transfer <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>Discuss a research project</h2><p>Share the research goal, available data and the result you need.</p></div>
+          <address><strong>Mr. Liu</strong><small>Co-founder / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>Mr. Huang</strong><small>Co-founder</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">Back to top ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
