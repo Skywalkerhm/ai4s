@@ -171,9 +171,10 @@
                   也能把已有实验中的药物—剂量响应规律带到独立新实验，为目标任务生成虚拟细胞，并按任务返回采用建议与实验优先级。
                   也可为尚未测到的处理—时间点生成 2,000 个基因的完整单细胞响应，把筛选推进到处理 × 时间的比较。
                   还能在已覆盖的人类 T 细胞时间窗内，为目标时点生成完整虚拟细胞群体，读取单细胞差异、激活标志物和真实计数结构。
+                  当同一集合目标时点已有约 400 个真实原始计数细胞时，还可生成更多非负整数 UMI 虚拟细胞，保留完整基因空间的文库、零值和标志物结构。
                 </p>
                 <div class="text-links">
-                  <a href="#workbench">十九项能力 →</a>
+                  <a href="#workbench">二十项能力 →</a>
                   <a href="virtual-cell.html#capabilities">能力总览 →</a>
                   <a href="virtual-cell-response-axes.html">扰动 · 时间 · 剂量 →</a>
                   <a href="virtual-cell-raw-count-dose.html">真实计数剂量响应 →</a>
@@ -185,6 +186,7 @@
                   <a href="virtual-cell-cross-experiment-transfer.html">跨实验响应迁移 →</a>
                   <a href="virtual-cell-time-gene-response.html">目标时点基因响应补全 →</a>
                   <a href="virtual-cell-tcell-time-window.html">T 细胞时间窗虚拟群体 →</a>
+                  <a href="virtual-cell-anchor-integer-generator.html">稀疏锚点整数虚拟细胞 →</a>
                 </div>
               </article>
               <article>
@@ -2186,7 +2188,7 @@
           <div class="label">Virtual Cell Workbench</div>
           <h2>虚拟细胞现在能做什么</h2>
           <p>从单项响应到完整细胞群体，选择一项任务，直接进入对应能力和示例。</p>
-          <div class="tiles nineteen">
+          <div class="tiles twenty">
             <a href="virtual-cell.html#generator">
               <img src="assets/cases/response-zh.svg" alt="" />
               <div>
@@ -2337,6 +2339,14 @@
                 <small>19</small>
                 <h3>T 细胞时间窗虚拟群体</h3>
                 <p>在已测时间窗内为未观测的目标时点生成完整人类 T 细胞群体，读取单细胞差异与激活标志物</p>
+              </div>
+            </a>
+            <a href="virtual-cell-anchor-integer-generator.html">
+              <img src="assets/cases/anchor-integer-generator-zh.svg" alt="" />
+              <div>
+                <small>20</small>
+                <h3>稀疏锚点整数虚拟细胞</h3>
+                <p>从目标时点少量真实计数细胞生成更多完整基因空间整数 UMI 虚拟细胞</p>
               </div>
             </a>
           </div>
