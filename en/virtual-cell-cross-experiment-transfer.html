@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cross-experiment response transfer | Carry observed perturbation patterns into a new experiment | AIScience</title>
+    <meta name="description" content="Carry observed drug-dose response patterns into an independent experiment, generate virtual single-cell populations for matching tasks, and return task-level transfer results, adoption guidance and next-experiment priorities." />
+    <meta name="keywords" content="virtual cells, cross-experiment transfer, single-cell response generation, drug-dose response, external validation, AIScience" />
+    <meta name="theme-color" content="#071218" />
+    <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-experiment-transfer.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-experiment-transfer.html" />
+    <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-experiment-transfer.html" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-cross-experiment-transfer.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AIScience" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://skywalkerhm.github.io/ai4s/en/virtual-cell-cross-experiment-transfer.html" />
+    <meta property="og:title" content="Cross-experiment response transfer" />
+    <meta property="og:description" content="Carry observed response patterns into an independent experiment, generate virtual cells and identify tasks ready to adopt." />
+    <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/cross-experiment-transfer-en.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../site.css" />
+    <script defer src="../site.js"></script>
+    <link rel="sitemap" type="application/xml" href="https://skywalkerhm.github.io/ai4s/sitemap.xml" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a>
+        <nav id="menu" aria-label="Research modules">
+          <a data-step="capabilities" href="index.html#capabilities">Pharma capabilities</a>
+          <a data-step="deliverables" href="index.html#deliverables">Deliverables</a>
+          <a data-step="targets" href="index.html#targets">Cases</a>
+          <a data-step="demo" href="index.html#demo">Replay</a>
+          <a data-step="virtual-cell" href="index.html#virtual-cell">Virtual cells</a>
+        </nav>
+        <a class="lang" href="../virtual-cell-cross-experiment-transfer.html" lang="zh-CN">中文</a>
+        <a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button id="toggle" aria-label="Navigation" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro">
+        <div class="wrap">
+          <div class="crumb"><a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a></div>
+          <div class="label">Virtual cells / Cross-experiment transfer</div>
+          <h1>Carry observed response patterns into an independent experiment, then generate virtual cells</h1>
+          <p>
+            When independent experiments share matching drug-dose conditions, this capability generates diverse virtual-cell populations for target tasks and returns task-level results with adoption guidance. Teams can see which tasks are ready for ranking and the next experiment, and which need follow-up or focused review.
+          </p>
+        </div>
+      </section>
+      <section class="wrap list">
+        <div class="quick">
+          <a class="more" href="#capability">Capability <span aria-hidden="true">→</span></a>
+          <a class="more" href="#evidence">External results <span aria-hidden="true">→</span></a>
+          <a class="more" href="#uses">Uses <span aria-hidden="true">→</span></a>
+          <a class="more" href="#project">Project inputs <span aria-hidden="true">→</span></a>
+        </div>
+
+        <article class="story restored" id="capability">
+          <div class="narrative">
+            <div class="label">01 / What it does</div>
+            <h2>Generate a response population for a new experiment and return an adoption list by task</h2>
+            <p>
+              Provide matching perturbation conditions and target tasks from an independent experiment. The system generates a single-cell response population for each target and compares it with zero response, a similar-size Gaussian population and a simple midpoint baseline, so teams can adopt, follow up or review each task.
+            </p>
+            <div class="facts">
+              <div><b>4 external tasks</b><span>2 cell lines · 2 drugs</span></div>
+              <div><b>2,107 virtual cells</b><span>A multi-cell response population per task</span></div>
+              <div><b>3 / 4</b><span>Tasks beat both the Gaussian population and simple midpoint</span></div>
+            </div>
+            <a class="more" href="#evidence">See external results <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="result-image">
+            <a href="../assets/cases/cross-experiment-transfer-en.svg" target="_blank" rel="noopener">
+              <img alt="Observed evidence enters an independent experiment to generate 2,107 virtual cells for four tasks and return adoption guidance" src="../assets/cases/cross-experiment-transfer-en.svg" />
+              <span>Open figure ↗</span>
+            </a>
+            <figcaption>Capability · Observed evidence → virtual cells in an independent experiment → task comparison and adoption guidance</figcaption>
+          </figure>
+        </article>
+
+        <section class="study" id="evidence">
+          <div class="label">02 / Independent experiment</div>
+          <h2>Four external tasks evaluated; pooled error is lower than zero response and Gaussian populations</h2>
+          <p>
+            The independent data cover A549 and MCF7 cell lines across four target tasks for Abexinostat and Pracinostat at 0.1 μM. Pooled error is 60.7% of zero response, 84.8% of a similar-size Gaussian population and 96.4% of a simple midpoint baseline; three tasks beat both the Gaussian population and the simple midpoint.
+          </p>
+          <div class="facts">
+            <div><b>0.607×</b><span>Pooled error vs zero response</span></div>
+            <div><b>0.848×</b><span>Vs similar-size Gaussian population</span></div>
+            <div><b>0.964×</b><span>Vs simple midpoint baseline</span></div>
+            <div><b>3 / 4</b><span>Tasks beat the simple midpoint</span></div>
+          </div>
+          <div class="study-table cases-table" tabindex="0" aria-label="Response error across four independent external tasks">
+            <table>
+              <thead>
+                <tr><th scope="col">Task</th><th scope="col">Generated population</th><th scope="col">Simple midpoint</th><th scope="col">Gaussian population</th><th scope="col">Recommended next step</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-heading="Task"><strong>A549 · Abexinostat</strong></td><td data-heading="Generated"><strong>0.501</strong></td><td data-heading="Midpoint">0.526</td><td data-heading="Gaussian">0.578</td><td data-heading="Next step">Adopt first</td></tr>
+                <tr><td data-heading="Task"><strong>A549 · Pracinostat</strong></td><td data-heading="Generated"><strong>0.331</strong></td><td data-heading="Midpoint">0.468</td><td data-heading="Gaussian">0.516</td><td data-heading="Next step">Adopt first</td></tr>
+                <tr><td data-heading="Task"><strong>MCF7 · Pracinostat</strong></td><td data-heading="Generated"><strong>0.234</strong></td><td data-heading="Midpoint">0.257</td><td data-heading="Gaussian">0.328</td><td data-heading="Next step">Adopt first</td></tr>
+                <tr><td data-heading="Task"><strong>MCF7 · Abexinostat</strong></td><td data-heading="Generated">0.556</td><td data-heading="Midpoint"><strong>0.432</strong></td><td data-heading="Gaussian"><strong>0.489</strong></td><td data-heading="Next step">Focused review</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Lower error means closer to the measurement. The result retains both the pooled comparison and the task-level differences needed for adoption decisions.</p>
+        </section>
+
+        <section class="collection" id="uses">
+          <div class="label">03 / Uses</div>
+          <h2>Where this fits into research workflows</h2>
+          <div class="capability-grid">
+            <article class="capability-card"><div class="card-topline"><span>01 / Warm start</span><span>Virtual populations</span></div><h3>Generate comparable populations before a complete experiment is available</h3><p>Carry existing evidence into a new batch, cell background or assay and return comparable, rankable virtual cells for target tasks.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>02 / Task selection</span><span>Adoption list</span></div><h3>See which tasks already merit adoption</h3><p>Compare every task with standard baselines and move tasks with clear gains into downstream analysis.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>03 / Review</span><span>Quality control</span></div><h3>Focus review on tasks that trail the baseline</h3><p>Flag tasks that do not beat the simple midpoint and concentrate expert attention where it can change a decision.</p></article>
+            <article class="capability-card"><div class="card-topline"><span>04 / Prioritization</span><span>Next validation</span></div><h3>Turn virtual-cell results into the next experiment order</h3><p>Combine task-level guidance, response differences and review needs to choose cell backgrounds and drug-dose conditions for follow-up.</p></article>
+          </div>
+        </section>
+
+        <section class="study" id="project">
+          <div class="label">04 / Project inputs</div>
+          <h2>For projects with response evidence preparing to enter an independent experiment</h2>
+          <p>
+            A project provides comparable response evidence from prior experiments and matching perturbation conditions plus target tasks from the independent experiment. The deliverable includes target-task virtual-cell populations, task-level comparisons and adoption guidance.
+          </p>
+          <p>
+            Typical settings include batch replication, response generation for a new cell background, external-data review, cross-experiment candidate ranking and task prioritization before wet-lab work.
+          </p>
+          <p>
+            The current external evidence covers four drug-dose tasks and supports adoption by task; broader unconditional cross-experiment transfer remains to be extended through new blinded tests.
+          </p>
+        </section>
+
+        <div class="next">
+          <a class="more" href="virtual-cell.html">Virtual cell research <span aria-hidden="true">←</span></a>
+          <a class="more" href="virtual-cell-applicability-gate.html">Response applicability <span aria-hidden="true">→</span></a>
+          <a class="more" href="virtual-cell-response-axes.html">Perturbation · time · dose <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contacts">
+          <div><div class="label">Contact</div><h2>Discuss a research project</h2><p>Share the research goal, available data and the result you need.</p></div>
+          <address><strong>Mr. Liu</strong><small>Co-founder / CTO</small><a href="mailto:msfocus@gmail.com">msfocus@gmail.com</a><a href="tel:+8618666662263">+86 186 6666 2263</a></address>
+          <address><strong>Mr. Huang</strong><small>Co-founder</small><a href="mailto:huangminl4@hotmail.com">huangminl4@hotmail.com</a><a href="tel:+8613530865932">+86 135 3086 5932</a></address>
+        </div>
+        <div class="base"><a class="brand" href="index.html#top"><img src="../assets/favicon.svg" width="40" height="40" alt="" />AIScience</a><small>© 2026 AIScience</small><a href="#top">Back to top ↑</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">跨实验响应迁移</title>
+  <desc id="desc">把已有实验中的药物剂量响应带到独立新实验，为四个目标任务生成2107个虚拟细胞，并比较其与零响应、相近规模高斯群体和简单中点基线的误差。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1822"/><stop offset="1" stop-color="#092b34"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c7f36b" stop-opacity=".18"/><stop offset="1" stop-color="#c7f36b" stop-opacity=".01"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d8efea" stroke-opacity=".04"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ddbf5"/></marker>
+  </defs>
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#grid)"/>
+  <text x="42" y="45" fill="#8fa1a9" font-family="JetBrains Mono,Consolas,monospace" font-size="14" letter-spacing="2">CROSS-EXPERIMENT TRANSFER · FROM EVIDENCE TO A NEW EXPERIMENT</text>
+  <text x="42" y="83" fill="#eef3ed" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">把已有响应规律，变成独立新实验中的虚拟细胞</text>
+  <text x="42" y="110" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="15">输入匹配的扰动条件与目标任务，直接得到响应群体、任务比较与下一步采用建议。</text>
+  <line x1="42" y1="130" x2="1158" y2="130" stroke="#cfe7e4" stroke-opacity=".12"/>
+
+  <g transform="translate(42 158)">
+    <rect width="292" height="322" rx="22" fill="#091720" stroke="#6ddbf5" stroke-opacity=".32"/>
+    <text x="22" y="35" fill="#6ddbf5" font-family="JetBrains Mono,Consolas,monospace" font-size="13">01 / 已有实验证据</text>
+    <text x="22" y="70" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="21" font-weight="700">已观察的扰动响应</text>
+    <g transform="translate(22 96)" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+      <rect width="248" height="58" rx="14" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/>
+      <circle cx="27" cy="29" r="13" fill="#173845"/><circle cx="48" cy="22" r="13" fill="#214a58"/><circle cx="45" cy="39" r="11" fill="#1a3c49"/>
+      <text x="76" y="26" fill="#d8f4fb" font-size="15" font-weight="700">药物 A · 剂量梯度</text><text x="76" y="45" fill="#8faeb9" font-size="12">细胞背景 × 响应分布</text>
+      <rect y="70" width="248" height="58" rx="14" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/>
+      <circle cx="27" cy="99" r="13" fill="#173845"/><circle cx="48" cy="92" r="13" fill="#214a58"/><circle cx="45" cy="109" r="11" fill="#1a3c49"/>
+      <text x="76" y="96" fill="#d8f4fb" font-size="15" font-weight="700">药物 B · 剂量梯度</text><text x="76" y="115" fill="#8faeb9" font-size="12">可比较的任务记录</text>
+      <rect y="140" width="248" height="58" rx="14" fill="#0d2029" stroke="#6ddbf5" stroke-opacity=".25"/>
+      <circle cx="27" cy="169" r="13" fill="#173845"/><circle cx="48" cy="162" r="13" fill="#214a58"/><circle cx="45" cy="179" r="11" fill="#1a3c49"/>
+      <text x="76" y="166" fill="#d8f4fb" font-size="15" font-weight="700">新的细胞背景</text><text x="76" y="185" fill="#8faeb9" font-size="12">保留任务级可比性</text>
+    </g>
+    <text x="22" y="296" fill="#91a5ad" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">给系统一份可比较的历史证据</text>
+  </g>
+
+  <line x1="342" y1="319" x2="386" y2="319" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(398 158)">
+    <circle cx="196" cy="161" r="144" fill="url(#glow)" stroke="#c7f36b" stroke-opacity=".34"/>
+    <text x="196" y="38" text-anchor="middle" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13">TRANSFER &amp; GENERATE</text>
+    <text x="196" y="77" text-anchor="middle" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="25" font-weight="700">独立新实验</text>
+    <rect x="54" y="100" width="284" height="64" rx="18" fill="#0d2028" stroke="#6ddbf5" stroke-opacity=".4"/>
+    <text x="196" y="129" text-anchor="middle" fill="#d8f4fb" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">生成目标任务响应群体</text>
+    <text x="196" y="150" text-anchor="middle" fill="#9fc4cf" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">让每个细胞都有可比较的多维响应状态</text>
+    <rect x="54" y="178" width="284" height="64" rx="18" fill="#0d2028" stroke="#c7f36b" stroke-opacity=".42"/>
+    <text x="196" y="207" text-anchor="middle" fill="#dff5ae" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">返回任务级采用判断</text>
+    <text x="196" y="228" text-anchor="middle" fill="#9fc4cf" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">优先采用 · 补测 · 重点复核</text>
+    <text x="196" y="294" text-anchor="middle" fill="#b9d7e4" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="13">2 种细胞系 · 2 个药物 · 4 个外部任务</text>
+  </g>
+
+  <line x1="800" y1="319" x2="844" y2="319" stroke="#6ddbf5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(856 158)">
+    <rect width="302" height="322" rx="22" fill="#091720" stroke="#c7f36b" stroke-opacity=".32"/>
+    <text x="22" y="35" fill="#c7f36b" font-family="JetBrains Mono,Consolas,monospace" font-size="13">02 / 外部任务结果</text>
+    <text x="22" y="70" fill="#eef5ef" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="21" font-weight="700">2,107 个虚拟细胞</text>
+    <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+      <text x="24" y="108" fill="#9fb5be" font-size="13">相对零响应的误差</text>
+      <text x="278" y="108" text-anchor="end" fill="#dff5ae" font-size="17" font-weight="700">0.607×</text>
+      <rect x="24" y="118" width="254" height="8" rx="4" fill="#17313b"/><rect x="24" y="118" width="154" height="8" rx="4" fill="#c7f36b"/>
+      <text x="24" y="166" fill="#9fb5be" font-size="13">相对相近规模高斯群体</text>
+      <text x="278" y="166" text-anchor="end" fill="#9edce9" font-size="17" font-weight="700">0.848×</text>
+      <rect x="24" y="176" width="254" height="8" rx="4" fill="#17313b"/><rect x="24" y="176" width="215" height="8" rx="4" fill="#6ddbf5"/>
+      <text x="24" y="224" fill="#9fb5be" font-size="13">相对简单中点基线</text>
+      <text x="278" y="224" text-anchor="end" fill="#ffd09d" font-size="17" font-weight="700">0.964×</text>
+      <rect x="24" y="234" width="254" height="8" rx="4" fill="#17313b"/><rect x="24" y="234" width="245" height="8" rx="4" fill="#f0a55a"/>
+    </g>
+    <line x1="22" y1="267" x2="280" y2="267" stroke="#cfe7e4" stroke-opacity=".12"/>
+    <text x="24" y="294" fill="#dff5ae" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">4 项中的 3 项优于简单中点</text>
+    <text x="24" y="316" fill="#8faeb9" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="12">按任务选择采用、补测或复核</text>
+  </g>
+</svg>
