@@ -37,6 +37,7 @@
   - 当实验重复足以支持基因均值时，还可解码回2,000基因虚拟细胞面板。在Sci-Plex4 HDAC营养救援的24个留出任务中，基因均值方向中位数为0.962，均值误差降至零响应的0.075倍，24/24个任务的方向和幅度均通过；前100高变基因的边际分布误差中位数为0.341。进一步只重排细胞内基因配对、不改变任何基因的值集合，即可将基因相关误差从0.276降至0.071，24/24个任务改善并在91.7%任务上优于独立负对照。
   - 同一十六程序状态还能解码到完整58,347基因空间，交付完整转录组条件均值：24个留出任务的全基因方向中位数为0.953，均值误差为零响应的0.093倍，24/24个任务通过；训练高响应5,000基因子集方向为0.957、误差为0.085倍。该结果属于连续全转录组均值虚拟细胞，不是整数单细胞计数矩阵。
   - 将可靠核心面板与完整均值结合后，还可生成24×1,000×58,347个非负连续完整转录组单细胞虚拟细胞：全基因均值方向0.917、误差0.185倍，83.3%任务误差不超过0.50；前100高变基因边际误差0.317、相关误差0.071，四项门槛全部通过。
+  - 进一步校准为完整转录组非负整数 UMI 虚拟细胞：24,000个细胞全部唯一，文库总量与非负整数结构精确保持；全基因方向中位数0.866、均值误差0.285倍，87.5%任务误差不超过0.50，零值比例误差0.0052，前100高变基因边际误差0.0968、相关误差0.0647。方向、幅度、计数与单细胞结构四项均通过。
 
 ## English
 
@@ -75,5 +76,6 @@ Virtual-cell extensions:
   - When experimental repeats support gene means, the virtual state can be decoded into a 2,000-gene virtual-cell panel. Across 24 held nutrient-rescue tasks in Sci-Plex4 HDAC data, median gene-mean direction is 0.962 and mean error is 0.075× zero response; all 24 tasks pass direction and amplitude gates. Median marginal error across the 100 most variable genes is 0.341. Reordering only cell-to-cell gene pairing while leaving every gene's value multiset unchanged reduces gene-correlation error from 0.276 to 0.071, improves all 24 tasks and beats the independence negative control in 91.7% of tasks.
   - The same sixteen-program states decode into all 58,347 genes for full-transcriptome condition means: across 24 held tasks, median full-gene direction is 0.953 and mean error is 0.093× zero response, with all 24 tasks passing. The 5,000-gene high-response subset reaches direction 0.957 and error 0.085×. This is a continuous full-transcriptome mean virtual cell, not an integer single-cell count matrix.
   - Combining the reliable core panel with full-gene means produces 24 × 1,000 × 58,347 nonnegative continuous full-transcriptome single-cell virtual cells: median full-gene mean direction is 0.917 and mean error is 0.185×, with 83.3% of tasks at or below 0.50. Top-100-gene marginal error is 0.317 and correlation error is 0.071; all four gates pass.
+  - Calibrating further produces full-transcriptome nonnegative integer UMI virtual cells: all 24,000 cells are unique with exact library totals and integer counts. Median full-gene direction is 0.866 and mean error is 0.285×, with 87.5% of tasks at or below 0.50; zero-fraction error is 0.0052, top-100-gene marginal error is 0.0968 and correlation error is 0.0647. Direction, amplitude, count structure and single-cell structure gates all pass.
 
 Contact the team before commercial reuse of branding, case material or figures.
