@@ -38,6 +38,7 @@
   - 同一十六程序状态还能解码到完整58,347基因空间，交付完整转录组条件均值：24个留出任务的全基因方向中位数为0.953，均值误差为零响应的0.093倍，24/24个任务通过；训练高响应5,000基因子集方向为0.957、误差为0.085倍。该结果属于连续全转录组均值虚拟细胞，不是整数单细胞计数矩阵。
   - 将可靠核心面板与完整均值结合后，还可生成24×1,000×58,347个非负连续完整转录组单细胞虚拟细胞：全基因均值方向0.917、误差0.185倍，83.3%任务误差不超过0.50；前100高变基因边际误差0.317、相关误差0.071，四项门槛全部通过。
   - 进一步校准为完整转录组非负整数 UMI 虚拟细胞：24,000个细胞全部唯一，文库总量与非负整数结构精确保持；全基因方向中位数0.866、均值误差0.285倍，87.5%任务误差不超过0.50，零值比例误差0.0052，前100高变基因边际误差0.0968、相关误差0.0647。方向、幅度、计数与单细胞结构四项均通过。
+  - 程序状态产物还在独立Sci-Plex2中完成药物类别留出外验：程序基只由BMS、Dex、Nutlin训练，完全不包含SAHA，仍能生成SAHA的五个正锚点内部剂量分布。模型Wasserstein中位数0.102，低于六孔重复误差0.153；5/5任务处于重复误差1.25倍内，90%与50%覆盖为89.8%与48.6%，相关误差0.075，联合结构在5/5任务上优于独立对照。
 
 ## English
 
@@ -77,5 +78,6 @@ Virtual-cell extensions:
   - The same sixteen-program states decode into all 58,347 genes for full-transcriptome condition means: across 24 held tasks, median full-gene direction is 0.953 and mean error is 0.093× zero response, with all 24 tasks passing. The 5,000-gene high-response subset reaches direction 0.957 and error 0.085×. This is a continuous full-transcriptome mean virtual cell, not an integer single-cell count matrix.
   - Combining the reliable core panel with full-gene means produces 24 × 1,000 × 58,347 nonnegative continuous full-transcriptome single-cell virtual cells: median full-gene mean direction is 0.917 and mean error is 0.185×, with 83.3% of tasks at or below 0.50. Top-100-gene marginal error is 0.317 and correlation error is 0.071; all four gates pass.
   - Calibrating further produces full-transcriptome nonnegative integer UMI virtual cells: all 24,000 cells are unique with exact library totals and integer counts. Median full-gene direction is 0.866 and mean error is 0.285×, with 87.5% of tasks at or below 0.50; zero-fraction error is 0.0052, top-100-gene marginal error is 0.0968 and correlation error is 0.0647. Direction, amplitude, count structure and single-cell structure gates all pass.
+  - The program-state product is also externally validated in independent Sci-Plex2 with SAHA completely absent from basis training. Using a basis learned only from BMS, Dex and Nutlin, five positive-anchor SAHA internal doses reach median model Wasserstein 0.102 versus 0.153 six-well replicate error; all five tasks lie within 1.25× repeat error, 90% and 50% coverage is 89.8% and 48.6%, correlation error is 0.075 and joint structure beats the independence control in 5/5 tasks.
 
 Contact the team before commercial reuse of branding, case material or figures.
