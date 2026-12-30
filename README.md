@@ -57,6 +57,7 @@
   - Sci-Plex3细胞系适用域：MCF7方向0.965、MSE 0.072，明确支持；A549方向0.672、MSE 0.607，中等支持；K562方向0.214、MSE 1.319，是主要瓶颈。三株细胞方向跨度0.751、MSE跨度1.247，不能将总体结果解释为所有细胞体系同样有效。
   - 锚点对比度不能作为适用域门控：最高四分位方向0.729、MSE 0.520，反而差于最低四分位方向0.965、MSE 0.073；三项假设全部失败，高锚点差异可能对应饱和或强非线性。
   - Sci-Plex3留出目标重复可靠性：剂量1000的重复响应余弦中位数A549 0.408、MCF7 0.226、K562 0.067，目标本身高度不可重复，K562最严重；M2520绝对方向门槛失败不能全部归因于模型。
+  - 可靠目标门控独立外验：重复可靠性最高四分位118任务，方向0.812、MSE 0.370，最近锚点0.616，89.8%任务优于最近锚点；A549/K562/MCF7方向0.781/0.785/0.961，四项门槛全部通过。固定插值MSE 0.350仍略强。
   - 3,650个单UMI修补完整性审计：每个修补严格改变一个供体-1和一个受体+1，其余4,350个细胞完全不变，所有修补前后行和均与真实文库一致，8/8任务修补后均为1,000个唯一细胞。
   - 完整整数虚拟细胞强真实细胞基线审计：相对最近锚点，均值方向7/8、均值MSE 8/8、零值8/8、边际8/8、相关8/8占优；均值MSE中位数0.139对0.296。固定真实细胞混合的MSE中位数0.115，且五个指标中位数全部更强，因此状态为部分支持。
   - 该类别留出外验继续推进到2,000基因面板：不含SAHA的解码器得到均值方向0.791、均值误差0.400倍、单基因边际误差0.404；只重排细胞内基因配对后，相关误差从0.306降至0.067，5/5个任务均改善并优于独立负对照。SAHA在基、标准化、面板与解码器中均完全留出。
@@ -124,6 +125,7 @@ Virtual-cell extensions:
   - Sci-Plex3 cell-line applicability domain: MCF7 reaches direction 0.965 and MSE 0.072 with clear support; A549 reaches 0.672 and 0.607 with moderate support; K562 reaches only 0.214 and 1.319 and is the main bottleneck. Direction spans 0.751 and MSE spans 1.247, so overall evidence is not equally effective across cell systems.
   - Anchor contrast is not a valid applicability gate: top-quartile direction is 0.729 and MSE 0.520, worse than bottom-quartile direction 0.965 and MSE 0.073. All three hypotheses fail; large anchor differences may indicate saturation or strong nonlinearity.
   - Sci-Plex3 held-target reliability: median replicate response cosine at dose 1000 is only 0.408 in A549, 0.226 in MCF7 and 0.067 in K562. Targets are highly non-repeatable, especially K562, so M2520 absolute direction failures cannot be attributed to the model alone.
+  - Reliability-gated independent validation: among 118 top-reliability-quartile tasks, direction is 0.812 and MSE 0.370 versus 0.616 for nearest anchors, with 89.8% beating nearest anchors. Direction medians are A549/K562/MCF7 0.781/0.785/0.961, passing all four gates. Fixed interpolation remains slightly stronger on MSE at 0.350.
   - The class-held validation extends to the 2,000-gene panel: a decoder trained without SAHA reaches mean direction 0.791, mean error 0.400× and gene marginal error 0.404. Reordering cell-to-cell gene pairing alone reduces correlation error from 0.306 to 0.067, improving all 5/5 tasks and beating the independence control in every task. SAHA is completely absent from the basis, standardization, panel and decoder.
   - The same class-held setting extends to full 58,347-gene means: median full-gene direction is 0.790 and mean error is 0.469×, with all five tasks passing the primary direction and amplitude gates. The stricter high-response-subset gates are not yet met.
   - The held-SAHA setting constructed 5 × 1,000 × 58,347 nonnegative continuous full-transcriptome states: median full-gene direction is 0.837, mean error is 0.334×, top-100-gene marginal error is 0.400 and correlation error is 0.113. This demonstrates a runnable cell-by-cell construction and validation chain, not evidence by itself that prediction beats simple real anchors.
