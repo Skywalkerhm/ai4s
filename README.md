@@ -35,6 +35,7 @@
   - E2F、G2/M和MYC类强程序还可在外部HDAC营养救援体系中排序条件：9个显著强程序排序的Spearman中位数为0.713，前五名高响应条件召回中位数为3/5；A549的G2/M程序达到0.937并完整找回5/5，MCF7的MYC程序达到0.923并找回4/5。MTORC1程序排序不稳定，不纳入通用优先级承诺。
   - 在更大的独立Sci-Plex3 HDAC数据中，23个化合物、三株细胞、每株46个内部剂量条件上的7个显著强程序排序取得Spearman中位数0.792、前五名召回中位数4/5，全部7个排序均至少0.60。A549与K562前五召回分别为4/5与3/5；MCF7整体排序0.745，但首位候选检索较弱。
   - 当实验重复足以支持基因均值时，还可解码回2,000基因虚拟细胞面板。在Sci-Plex4 HDAC营养救援的24个留出任务中，基因均值方向中位数为0.962，均值误差降至零响应的0.075倍，24/24个任务的方向和幅度均通过；前100高变基因的边际分布误差中位数为0.341。进一步只重排细胞内基因配对、不改变任何基因的值集合，即可将基因相关误差从0.276降至0.071，24/24个任务改善并在91.7%任务上优于独立负对照。
+  - 同一十六程序状态还能解码到完整58,347基因空间，交付完整转录组条件均值：24个留出任务的全基因方向中位数为0.953，均值误差为零响应的0.093倍，24/24个任务通过；训练高响应5,000基因子集方向为0.957、误差为0.085倍。该结果属于连续全转录组均值虚拟细胞，不是整数单细胞计数矩阵。
 
 ## English
 
@@ -71,5 +72,6 @@ Virtual-cell extensions:
   - Strong E2F, G2/M and MYC programs can also prioritize conditions in the external HDAC nutrient-rescue system: across nine significant strong-program rankings, median Spearman is 0.713 and median top-five recall is 3/5. A549 G2/M reaches 0.937 with 5/5 top-five retrieval, and MCF7 MYC reaches 0.923 with 4/5. MTORC1 ranking is not stable and is not included as a general prioritization claim.
   - In the larger independent Sci-Plex3 HDAC dataset, seven significant strong-program rankings across 23 compounds, three lines and 46 held conditions per line achieve median Spearman 0.792 and median top-five recall 4/5, with all seven rankings at least 0.60. A549 and K562 top-five recall is 4/5 and 3/5; MCF7 overall ranking is 0.745 but top-candidate retrieval is weaker.
   - When experimental repeats support gene means, the virtual state can be decoded into a 2,000-gene virtual-cell panel. Across 24 held nutrient-rescue tasks in Sci-Plex4 HDAC data, median gene-mean direction is 0.962 and mean error is 0.075× zero response; all 24 tasks pass direction and amplitude gates. Median marginal error across the 100 most variable genes is 0.341. Reordering only cell-to-cell gene pairing while leaving every gene's value multiset unchanged reduces gene-correlation error from 0.276 to 0.071, improves all 24 tasks and beats the independence negative control in 91.7% of tasks.
+  - The same sixteen-program states decode into all 58,347 genes for full-transcriptome condition means: across 24 held tasks, median full-gene direction is 0.953 and mean error is 0.093× zero response, with all 24 tasks passing. The 5,000-gene high-response subset reaches direction 0.957 and error 0.085×. This is a continuous full-transcriptome mean virtual cell, not an integer single-cell count matrix.
 
 Contact the team before commercial reuse of branding, case material or figures.
