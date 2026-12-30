@@ -8,13 +8,13 @@
   <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
   <circle cx="1100" cy="80" r="170" fill="#2d6df2" opacity=".13"/>
   <circle cx="70" cy="690" r="190" fill="#21d4c2" opacity=".09"/>
-  <text x="54" y="62" fill="#75e4db" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" font-weight="700" letter-spacing="3">虚拟细胞 · MCF7 单细胞分布</text>
+  <text x="54" y="62" fill="#75e4db" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" font-weight="700" letter-spacing="3">虚拟细胞 · MCF7 / A549 单细胞分布</text>
   <text x="54" y="112" fill="#fff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">生成有群体差异和基因协同结构的 2,000 个虚拟细胞</text>
 
   <g transform="translate(50 158)">
     <rect width="246" height="332" rx="22" fill="#0d2632" stroke="#2d5364"/>
     <text x="22" y="42" fill="#8bdcd6" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">输入</text>
-    <text x="22" y="88" fill="#fff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">MCF7 · 药物任务</text>
+    <text x="22" y="88" fill="#fff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">MCF7 / A549 · 药物任务</text>
     <circle cx="74" cy="164" r="24" fill="#1d5965" stroke="#75e4db"/>
     <circle cx="124" cy="145" r="29" fill="#23516f" stroke="#77a8ff"/>
     <circle cx="165" cy="184" r="21" fill="#4b3c76" stroke="#c48bff"/>
@@ -66,10 +66,10 @@
     <text x="26" y="42" fill="#8bdcd6" font-size="18" font-weight="700">能力证据</text>
     <g text-anchor="middle">
       <text x="105" y="92" fill="#fff" font-size="30" font-weight="700">34 / 34</text><text x="105" y="122" fill="#a9c4cf" font-size="16">三项核心指标均胜出</text>
-      <text x="345" y="92" fill="#fff" font-size="30" font-weight="700">10 / 10</text><text x="345" y="122" fill="#a9c4cf" font-size="16">外部 Sci-Plex4 任务均胜出</text>
+      <text x="345" y="92" fill="#fff" font-size="30" font-weight="700">20 / 20</text><text x="345" y="122" fill="#a9c4cf" font-size="16">MCF7 / A549 外部任务均胜出</text>
       <text x="590" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="590" y="122" fill="#a9c4cf" font-size="16">每任务唯一虚拟细胞</text>
       <text x="835" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="835" y="122" fill="#a9c4cf" font-size="16">每个细胞覆盖的基因</text>
-      <text x="1022" y="92" fill="#8bdcd6" font-size="30" font-weight="700">MCF7</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">乳腺癌响应场景</text>
+      <text x="1022" y="92" fill="#8bdcd6" font-size="26" font-weight="700">MCF7 / A549</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">乳腺与肺癌响应场景</text>
     </g>
   </g>
 </svg>

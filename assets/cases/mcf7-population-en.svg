@@ -7,13 +7,13 @@
   </defs>
   <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
   <circle cx="1100" cy="80" r="170" fill="#2d6df2" opacity=".13"/><circle cx="70" cy="690" r="190" fill="#21d4c2" opacity=".09"/>
-  <text x="54" y="62" fill="#75e4db" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">VIRTUAL CELLS · MCF7 SINGLE-CELL POPULATION</text>
+  <text x="54" y="62" fill="#75e4db" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">VIRTUAL CELLS · MCF7 / A549 SINGLE-CELL POPULATION</text>
   <text x="54" y="112" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">Generate 2,000 virtual cells with population variation and gene coordination</text>
 
   <g transform="translate(50 158)">
     <rect width="246" height="332" rx="22" fill="#0d2632" stroke="#2d5364"/>
     <text x="22" y="42" fill="#8bdcd6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">INPUT</text>
-    <text x="22" y="88" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">MCF7 · drug task</text>
+    <text x="22" y="88" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">MCF7 / A549 · drug task</text>
     <circle cx="74" cy="164" r="24" fill="#1d5965" stroke="#75e4db"/><circle cx="124" cy="145" r="29" fill="#23516f" stroke="#77a8ff"/><circle cx="165" cy="184" r="21" fill="#4b3c76" stroke="#c48bff"/><circle cx="78" cy="225" r="28" fill="#23516f" stroke="#77a8ff"/><circle cx="137" cy="224" r="22" fill="#1d5965" stroke="#75e4db"/>
     <path d="M22 278H222" stroke="#214553"/><text x="22" y="307" fill="#c7dce4" font-family="Segoe UI,Arial,sans-serif" font-size="17">One breast-cancer response task</text>
   </g>
@@ -39,6 +39,6 @@
 
   <g transform="translate(50 532)" font-family="Segoe UI,Arial,sans-serif">
     <rect width="1100" height="166" rx="22" fill="#0c2230" stroke="#294b5d"/><text x="26" y="42" fill="#8bdcd6" font-size="18" font-weight="700">CAPABILITY EVIDENCE</text>
-    <g text-anchor="middle"><text x="105" y="92" fill="#fff" font-size="30" font-weight="700">34 / 34</text><text x="105" y="122" fill="#a9c4cf" font-size="16">wins on all core metrics</text><text x="345" y="92" fill="#fff" font-size="30" font-weight="700">10 / 10</text><text x="345" y="122" fill="#a9c4cf" font-size="16">external Sci-Plex4 task wins</text><text x="590" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="590" y="122" fill="#a9c4cf" font-size="16">unique cells per task</text><text x="835" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="835" y="122" fill="#a9c4cf" font-size="16">response genes per cell</text><text x="1022" y="92" fill="#8bdcd6" font-size="30" font-weight="700">MCF7</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">breast-cancer setting</text></g>
+    <g text-anchor="middle"><text x="105" y="92" fill="#fff" font-size="30" font-weight="700">34 / 34</text><text x="105" y="122" fill="#a9c4cf" font-size="16">wins on all core metrics</text><text x="345" y="92" fill="#fff" font-size="30" font-weight="700">20 / 20</text><text x="345" y="122" fill="#a9c4cf" font-size="16">MCF7 / A549 external task wins</text><text x="590" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="590" y="122" fill="#a9c4cf" font-size="16">unique cells per task</text><text x="835" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="835" y="122" fill="#a9c4cf" font-size="16">response genes per cell</text><text x="1022" y="92" fill="#8bdcd6" font-size="26" font-weight="700">MCF7 / A549</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">breast and lung settings</text></g>
   </g>
 </svg>
