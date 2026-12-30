@@ -43,6 +43,7 @@
   - 同一类别留出还可扩展到完整58,347基因均值：全基因方向中位数0.790、均值误差0.469倍，5/5个任务通过主要方向和幅度门槛；更严格的高响应子集门槛尚未达到。
   - 类别留出外验现已生成完整转录组连续单细胞：在目标剂量具有可测锚点的SAHA场景中，交付5×1,000×58,347个非负连续虚拟细胞；全基因均值方向中位数0.837、均值误差0.334倍，5/5个任务通过，前100高变基因边际误差0.400、相关误差0.113，四项门槛全部通过。
   - 同一类别留出外验进一步交付完整转录组整数UMI虚拟细胞：5×1,000×58,347个非负整数细胞全部唯一，文库总量与真实源锚点精确一致；全基因方向中位数0.913、均值误差0.168倍，5/5个任务误差不超过0.50，全转录组零值误差0.0092，前100高变基因边际误差0.262、相关误差0.071，五项门槛全部通过。
+  - 第二个药物类别BMS完成独立留出外验：BMS完全排除在训练、面板和标准化之外后，五个正剂量任务的模型分布误差中位数为0.225，90%与50%覆盖为0.869与0.456，程序相关误差0.124，5/5个任务优于独立打乱；生成误差与六孔重复误差的比例随剂量任务变化。
 
 ## English
 
@@ -87,5 +88,6 @@ Virtual-cell extensions:
   - The same class-held setting extends to full 58,347-gene means: median full-gene direction is 0.790 and mean error is 0.469×, with all five tasks passing the primary direction and amplitude gates. The stricter high-response-subset gates are not yet met.
   - The class-held setting now generates continuous full-transcriptome single cells. When target doses have measurable anchors, the held-SAHA case delivers 5 × 1,000 × 58,347 nonnegative continuous virtual cells; median full-gene mean direction is 0.837, mean error is 0.334×, all five tasks pass, top-100-gene marginal error is 0.400 and correlation error is 0.113, with all four gates passing.
   - The same class-held validation now delivers full-transcriptome integer-UMI virtual cells: all 5 × 1,000 × 58,347 entries form nonnegative integer cells, all 24,000 cells are unique and every library total exactly matches its real source anchor. Median full-gene direction is 0.913, mean error is 0.168×, all five tasks are at or below 0.50, whole-transcriptome zero-fraction error is 0.0092, top-100-gene marginal error is 0.262 and correlation error is 0.071, with all five gates passing.
+  - A second drug class, BMS, completes independent holdout validation. With BMS excluded from model fitting, panel selection and standardization, five positive-dose tasks reach median model distribution error 0.225, 90% and 50% coverage 0.869 and 0.456, correlation error 0.124 and better-than-shuffle joint structure on 5/5 tasks. The ratio of generation error to six-well repeat error varies across dose tasks.
 
 Contact the team before commercial reuse of branding, case material or figures.
