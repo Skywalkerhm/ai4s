@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071923"/><stop offset="1" stop-color="#102936"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38d6c8"/><stop offset=".55" stop-color="#77a8ff"/><stop offset="1" stop-color="#c48bff"/></linearGradient>
+    <linearGradient id="gene" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35d4c6"/><stop offset="1" stop-color="#5779ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+  <circle cx="1100" cy="80" r="170" fill="#2d6df2" opacity=".13"/><circle cx="70" cy="690" r="190" fill="#21d4c2" opacity=".09"/>
+  <text x="54" y="62" fill="#75e4db" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">VIRTUAL CELLS · MCF7 SINGLE-CELL POPULATION</text>
+  <text x="54" y="112" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700">Generate 2,000 virtual cells with population variation and gene coordination</text>
+
+  <g transform="translate(50 158)">
+    <rect width="246" height="332" rx="22" fill="#0d2632" stroke="#2d5364"/>
+    <text x="22" y="42" fill="#8bdcd6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">INPUT</text>
+    <text x="22" y="88" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">MCF7 · drug task</text>
+    <circle cx="74" cy="164" r="24" fill="#1d5965" stroke="#75e4db"/><circle cx="124" cy="145" r="29" fill="#23516f" stroke="#77a8ff"/><circle cx="165" cy="184" r="21" fill="#4b3c76" stroke="#c48bff"/><circle cx="78" cy="225" r="28" fill="#23516f" stroke="#77a8ff"/><circle cx="137" cy="224" r="22" fill="#1d5965" stroke="#75e4db"/>
+    <path d="M22 278H222" stroke="#214553"/><text x="22" y="307" fill="#c7dce4" font-family="Segoe UI,Arial,sans-serif" font-size="17">One breast-cancer response task</text>
+  </g>
+  <path d="M312 326H370" stroke="url(#flow)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/><path d="M358 313L373 326L358 339" fill="none" stroke="#77a8ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(390 158)">
+    <rect width="388" height="332" rx="22" fill="#0d2834" stroke="#356379"/>
+    <text x="24" y="42" fill="#8bdcd6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">OUTPUT · VIRTUAL POPULATION</text>
+    <text x="24" y="90" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700">2,000 cells × 2,000 genes</text>
+    <g opacity=".96"><circle cx="60" cy="145" r="8" fill="#38d6c8"/><circle cx="92" cy="131" r="6" fill="#77a8ff"/><circle cx="121" cy="158" r="7" fill="#c48bff"/><circle cx="77" cy="185" r="6" fill="#c48bff"/><circle cx="151" cy="132" r="5" fill="#38d6c8"/><circle cx="176" cy="166" r="8" fill="#77a8ff"/><circle cx="208" cy="143" r="6" fill="#38d6c8"/><circle cx="238" cy="175" r="7" fill="#c48bff"/><circle cx="58" cy="229" r="7" fill="#77a8ff"/><circle cx="99" cy="218" r="6" fill="#38d6c8"/><circle cx="136" cy="239" r="8" fill="#77a8ff"/><circle cx="178" cy="214" r="6" fill="#c48bff"/><circle cx="220" cy="238" r="7" fill="#38d6c8"/><circle cx="269" cy="213" r="5" fill="#77a8ff"/></g>
+    <g opacity=".8" stroke="#77a8ff" fill="none"><ellipse cx="162" cy="188" rx="122" ry="66"/><ellipse cx="162" cy="188" rx="86" ry="46" stroke="#c48bff"/></g>
+    <g transform="translate(292 116)"><rect width="76" height="134" rx="12" fill="#122f3c" stroke="#31576b"/><g fill="url(#gene)"><rect x="12" y="14" width="12" height="12" rx="2"/><rect x="28" y="14" width="12" height="12" rx="2" opacity=".9"/><rect x="44" y="14" width="12" height="12" rx="2" opacity=".7"/><rect x="60" y="14" width="5" height="12" rx="2" opacity=".5"/><rect x="12" y="34" width="12" height="12" rx="2" opacity=".85"/><rect x="28" y="34" width="12" height="12" rx="2"/><rect x="44" y="34" width="12" height="12" rx="2" opacity=".8"/><rect x="60" y="34" width="5" height="12" rx="2" opacity=".55"/><rect x="12" y="54" width="12" height="12" rx="2" opacity=".65"/><rect x="28" y="54" width="12" height="12" rx="2" opacity=".9"/><rect x="44" y="54" width="12" height="12" rx="2"/><rect x="60" y="54" width="5" height="12" rx="2" opacity=".7"/><rect x="12" y="74" width="12" height="12" rx="2" opacity=".5"/><rect x="28" y="74" width="12" height="12" rx="2" opacity=".75"/><rect x="44" y="74" width="12" height="12" rx="2" opacity=".9"/><rect x="60" y="74" width="5" height="12" rx="2"/><rect x="12" y="94" width="12" height="12" rx="2" opacity=".75"/><rect x="28" y="94" width="12" height="12" rx="2" opacity=".55"/><rect x="44" y="94" width="12" height="12" rx="2" opacity=".8"/><rect x="60" y="94" width="5" height="12" rx="2" opacity=".85"/></g><text x="38" y="126" text-anchor="middle" fill="#a8cbd6" font-family="Segoe UI,Arial,sans-serif" font-size="11">gene panel</text></g>
+    <text x="24" y="303" fill="#c7dce4" font-family="Segoe UI,Arial,sans-serif" font-size="17">Every virtual cell is a distinct response state</text>
+  </g>
+  <path d="M794 326H852" stroke="url(#flow)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/><path d="M840 313L855 326L840 339" fill="none" stroke="#c48bff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(872 158)">
+    <rect width="278" height="332" rx="22" fill="#141f3a" stroke="#485786"/>
+    <text x="22" y="42" fill="#b7c8ff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">EVIDENCE · 34 HELD TASKS</text>
+    <g font-family="Segoe UI,Arial,sans-serif"><rect x="20" y="68" width="238" height="68" rx="14" fill="#1a3150"/><text x="36" y="94" fill="#8bdcd6" font-size="16">Population covariance</text><text x="240" y="116" text-anchor="end" fill="#fff" font-size="27" font-weight="700">↓ 5.35%</text><rect x="20" y="148" width="238" height="68" rx="14" fill="#173846"/><text x="36" y="174" fill="#8bdcd6" font-size="16">Gene variance</text><text x="240" y="196" text-anchor="end" fill="#fff" font-size="27" font-weight="700">↓ 88.69%</text><rect x="20" y="228" width="238" height="68" rx="14" fill="#25264d"/><text x="36" y="254" fill="#c6b7ff" font-size="16">Single-gene W1</text><text x="240" y="276" text-anchor="end" fill="#fff" font-size="27" font-weight="700">↓ 65.10%</text></g>
+    <rect x="20" y="306" width="238" height="7" rx="3.5" fill="url(#flow)"/>
+  </g>
+
+  <g transform="translate(50 532)" font-family="Segoe UI,Arial,sans-serif">
+    <rect width="1100" height="166" rx="22" fill="#0c2230" stroke="#294b5d"/><text x="26" y="42" fill="#8bdcd6" font-size="18" font-weight="700">CAPABILITY EVIDENCE</text>
+    <g text-anchor="middle"><text x="105" y="92" fill="#fff" font-size="30" font-weight="700">34 / 34</text><text x="105" y="122" fill="#a9c4cf" font-size="16">wins on all core metrics</text><text x="345" y="92" fill="#fff" font-size="30" font-weight="700">5 runs</text><text x="345" y="122" fill="#a9c4cf" font-size="16">all pass the frozen gates</text><text x="590" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="590" y="122" fill="#a9c4cf" font-size="16">unique cells per task</text><text x="835" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="835" y="122" fill="#a9c4cf" font-size="16">response genes per cell</text><text x="1022" y="92" fill="#8bdcd6" font-size="30" font-weight="700">MCF7</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">breast-cancer setting</text></g>
+  </g>
+</svg>
