@@ -88,6 +88,7 @@
   - 正交实现种子稳健性：224任务×5种子=1,120次实现，均值/协方差最大漂移2.3×10^-14/2.8×10^-14，全部1,000唯一状态；W1中位0.155，任务内5种子极差中位0.0038、最大0.0086。
   - Top-16解码后的基因边际：224任务解码到2000基因Top-16响应子空间，任务中位基因W1 0.191、平均90%区间覆盖88.9%、宽度比1.001；A549/K562/MCF7覆盖89.2%/89.8%/87.8%，全部门槛通过，不含正交基因残差。
   - 任务内基因响应签名恢复：224任务基因排序Spearman中位0.928、Top-100召回/精确率76%、方向余弦0.938、Top-100符号一致率100%；A549/MCF7强，K562仅0.720/49%/0.735。支持任务内签名，不等同于跨任务强度排序。
+  - 程序非线性依赖：224任务16程序秩相关矩阵MAE中位0.079，最高四分位共现概率误差中位0（A549 8.3×10^-6）；A549/K562/MCF7秩矩阵误差0.083/0.081/0.073。保留秩相关和高响应共现，不认证完整转录组。
   - 3,650个单UMI修补完整性审计：每个修补严格改变一个供体-1和一个受体+1，其余4,350个细胞完全不变，所有修补前后行和均与真实文库一致，8/8任务修补后均为1,000个唯一细胞。
   - 完整整数虚拟细胞强真实细胞基线审计：相对最近锚点，均值方向7/8、均值MSE 8/8、零值8/8、边际8/8、相关8/8占优；均值MSE中位数0.139对0.296。固定真实细胞混合的MSE中位数0.115，且五个指标中位数全部更强，因此状态为部分支持。
   - 该类别留出外验继续推进到2,000基因面板：不含SAHA的解码器得到均值方向0.791、均值误差0.400倍、单基因边际误差0.404；只重排细胞内基因配对后，相关误差从0.306降至0.067，5/5个任务均改善并优于独立负对照。SAHA在基、标准化、面板与解码器中均完全留出。
@@ -186,6 +187,7 @@ Virtual-cell extensions:
   - Orthogonal-realization seed robustness: 224 tasks × 5 seeds yield 1,120 realizations with maximum mean/covariance drift 2.3×10^-14/2.8×10^-14 and 1,000 unique states each. Median W1 is 0.155; within-task five-seed range has median 0.0038 and maximum 0.0086.
   - Decoded gene marginals: across 224 tasks in the 2000-gene top-16 response subspace, median gene W1 is 0.191, mean 90% interval coverage 88.9% and width ratio 1.001; A549/K562/MCF7 coverage is 89.2%/89.8%/87.8%, all gates pass, and orthogonal gene residuals are excluded.
   - Within-task gene-signature recovery: median gene-ranking Spearman 0.928, top-100 recall/precision 76%, direction cosine 0.938 and top-100 sign agreement 100%. A549 and MCF7 are strong; K562 reaches only 0.720/49%/0.735. This supports within-task signatures, not cross-task strength ranking.
+  - Nonlinear program dependence: median rank-correlation matrix MAE is 0.079 over 224 tasks, and top-quartile co-occurrence probability MAE is 0 median (8.3×10^-6 in A549). Rank-matrix MAE is 0.083/0.081/0.073 in A549/K562/MCF7. Rank dependence and high-response co-occurrence are retained; full transcriptomes are not certified.
   - The class-held validation extends to the 2,000-gene panel: a decoder trained without SAHA reaches mean direction 0.791, mean error 0.400× and gene marginal error 0.404. Reordering cell-to-cell gene pairing alone reduces correlation error from 0.306 to 0.067, improving all 5/5 tasks and beating the independence control in every task. SAHA is completely absent from the basis, standardization, panel and decoder.
   - The same class-held setting extends to full 58,347-gene means: median full-gene direction is 0.790 and mean error is 0.469×, with all five tasks passing the primary direction and amplitude gates. The stricter high-response-subset gates are not yet met.
   - The held-SAHA setting constructed 5 × 1,000 × 58,347 nonnegative continuous full-transcriptome states: median full-gene direction is 0.837, mean error is 0.334×, top-100-gene marginal error is 0.400 and correlation error is 0.113. This demonstrates a runnable cell-by-cell construction and validation chain, not evidence by itself that prediction beats simple real anchors.
