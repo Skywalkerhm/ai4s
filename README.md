@@ -41,6 +41,7 @@
   - 程序状态产物还在独立Sci-Plex2中完成药物类别留出外验：程序基只由BMS、Dex、Nutlin训练，完全不包含SAHA，仍能生成SAHA的五个正锚点内部剂量分布。模型Wasserstein中位数0.102，低于六孔重复误差0.153；5/5任务处于重复误差1.25倍内，90%与50%覆盖为89.8%与48.6%，相关误差0.075，联合结构在5/5任务上优于独立对照。
   - 该类别留出外验继续推进到2,000基因面板：不含SAHA的解码器得到均值方向0.791、均值误差0.400倍、单基因边际误差0.404；只重排细胞内基因配对后，相关误差从0.306降至0.067，5/5个任务均改善并优于独立负对照。SAHA在基、标准化、面板与解码器中均完全留出。
   - 同一类别留出还可扩展到完整58,347基因均值：全基因方向中位数0.790、均值误差0.469倍，5/5个任务通过主要方向和幅度门槛；更严格的高响应子集门槛尚未达到。
+  - 类别留出外验现已生成完整转录组连续单细胞：在目标剂量具有可测锚点的SAHA场景中，交付5×1,000×58,347个非负连续虚拟细胞；全基因均值方向中位数0.837、均值误差0.334倍，5/5个任务通过，前100高变基因边际误差0.400、相关误差0.113，四项门槛全部通过。
 
 ## English
 
@@ -83,5 +84,6 @@ Virtual-cell extensions:
   - The program-state product is also externally validated in independent Sci-Plex2 with SAHA completely absent from basis training. Using a basis learned only from BMS, Dex and Nutlin, five positive-anchor SAHA internal doses reach median model Wasserstein 0.102 versus 0.153 six-well replicate error; all five tasks lie within 1.25× repeat error, 90% and 50% coverage is 89.8% and 48.6%, correlation error is 0.075 and joint structure beats the independence control in 5/5 tasks.
   - The class-held validation extends to the 2,000-gene panel: a decoder trained without SAHA reaches mean direction 0.791, mean error 0.400× and gene marginal error 0.404. Reordering cell-to-cell gene pairing alone reduces correlation error from 0.306 to 0.067, improving all 5/5 tasks and beating the independence control in every task. SAHA is completely absent from the basis, standardization, panel and decoder.
   - The same class-held setting extends to full 58,347-gene means: median full-gene direction is 0.790 and mean error is 0.469×, with all five tasks passing the primary direction and amplitude gates. The stricter high-response-subset gates are not yet met.
+  - The class-held setting now generates continuous full-transcriptome single cells. When target doses have measurable anchors, the held-SAHA case delivers 5 × 1,000 × 58,347 nonnegative continuous virtual cells; median full-gene mean direction is 0.837, mean error is 0.334×, all five tasks pass, top-100-gene marginal error is 0.400 and correlation error is 0.113, with all four gates passing.
 
 Contact the team before commercial reuse of branding, case material or figures.
