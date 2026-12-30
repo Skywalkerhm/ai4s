@@ -34,7 +34,7 @@
   - 独立HDAC营养救援体系的程序语义部分复现：32条轴中19条显著标注；两株细胞的共享程序均包含E2F，并共同出现MYC靶基因，残差程序覆盖脂肪酸代谢、缺氧、PI3K/AKT/MTOR、雌激素响应、EMT、TNFα/NF-κB、干扰素和氧化磷酸化，同时保留细胞系特异机制。
   - E2F、G2/M和MYC类强程序还可在外部HDAC营养救援体系中排序条件：9个显著强程序排序的Spearman中位数为0.713，前五名高响应条件召回中位数为3/5；A549的G2/M程序达到0.937并完整找回5/5，MCF7的MYC程序达到0.923并找回4/5。MTORC1程序排序不稳定，不纳入通用优先级承诺。
   - 在更大的独立Sci-Plex3 HDAC数据中，23个化合物、三株细胞、每株46个内部剂量条件上的7个显著强程序排序取得Spearman中位数0.792、前五名召回中位数4/5，全部7个排序均至少0.60。A549与K562前五召回分别为4/5与3/5；MCF7整体排序0.745，但首位候选检索较弱。
-  - 当实验重复足以支持基因均值时，还可解码回2,000基因虚拟细胞面板。在Sci-Plex4 HDAC营养救援的24个留出任务中，基因均值方向中位数为0.962，均值误差降至零响应的0.075倍，24/24个任务的方向和幅度均通过；前100高变基因的边际分布误差中位数为0.341，单细胞基因相关结构仍是下一层优化目标。
+  - 当实验重复足以支持基因均值时，还可解码回2,000基因虚拟细胞面板。在Sci-Plex4 HDAC营养救援的24个留出任务中，基因均值方向中位数为0.962，均值误差降至零响应的0.075倍，24/24个任务的方向和幅度均通过；前100高变基因的边际分布误差中位数为0.341。进一步只重排细胞内基因配对、不改变任何基因的值集合，即可将基因相关误差从0.276降至0.071，24/24个任务改善并在91.7%任务上优于独立负对照。
 
 ## English
 
@@ -70,6 +70,6 @@ Virtual-cell extensions:
   - Program semantics partially replicate in the independent HDAC nutrient-rescue system: 19 of 32 axes receive significant annotations; the shared program contains E2F in both lines and MYC targets are common, while residual programs cover fatty-acid metabolism, hypoxia, PI3K/AKT/MTOR, estrogen response, EMT, TNFα/NF-κB, interferon and oxidative phosphorylation alongside line-specific mechanisms.
   - Strong E2F, G2/M and MYC programs can also prioritize conditions in the external HDAC nutrient-rescue system: across nine significant strong-program rankings, median Spearman is 0.713 and median top-five recall is 3/5. A549 G2/M reaches 0.937 with 5/5 top-five retrieval, and MCF7 MYC reaches 0.923 with 4/5. MTORC1 ranking is not stable and is not included as a general prioritization claim.
   - In the larger independent Sci-Plex3 HDAC dataset, seven significant strong-program rankings across 23 compounds, three lines and 46 held conditions per line achieve median Spearman 0.792 and median top-five recall 4/5, with all seven rankings at least 0.60. A549 and K562 top-five recall is 4/5 and 3/5; MCF7 overall ranking is 0.745 but top-candidate retrieval is weaker.
-  - When experimental repeats support gene means, the virtual state can be decoded into a 2,000-gene virtual-cell panel. Across 24 held nutrient-rescue tasks in Sci-Plex4 HDAC data, median gene-mean direction is 0.962 and mean error is 0.075× zero response; all 24 tasks pass direction and amplitude gates. Median marginal error across the 100 most variable genes is 0.341, while single-cell gene correlation remains the next optimization layer.
+  - When experimental repeats support gene means, the virtual state can be decoded into a 2,000-gene virtual-cell panel. Across 24 held nutrient-rescue tasks in Sci-Plex4 HDAC data, median gene-mean direction is 0.962 and mean error is 0.075× zero response; all 24 tasks pass direction and amplitude gates. Median marginal error across the 100 most variable genes is 0.341. Reordering only cell-to-cell gene pairing while leaving every gene's value multiset unchanged reduces gene-correlation error from 0.276 to 0.071, improves all 24 tasks and beats the independence negative control in 91.7% of tasks.
 
 Contact the team before commercial reuse of branding, case material or figures.
