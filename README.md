@@ -42,6 +42,7 @@
   - 该类别留出外验继续推进到2,000基因面板：不含SAHA的解码器得到均值方向0.791、均值误差0.400倍、单基因边际误差0.404；只重排细胞内基因配对后，相关误差从0.306降至0.067，5/5个任务均改善并优于独立负对照。SAHA在基、标准化、面板与解码器中均完全留出。
   - 同一类别留出还可扩展到完整58,347基因均值：全基因方向中位数0.790、均值误差0.469倍，5/5个任务通过主要方向和幅度门槛；更严格的高响应子集门槛尚未达到。
   - 类别留出外验现已生成完整转录组连续单细胞：在目标剂量具有可测锚点的SAHA场景中，交付5×1,000×58,347个非负连续虚拟细胞；全基因均值方向中位数0.837、均值误差0.334倍，5/5个任务通过，前100高变基因边际误差0.400、相关误差0.113，四项门槛全部通过。
+  - 同一类别留出外验进一步交付完整转录组整数UMI虚拟细胞：5×1,000×58,347个非负整数细胞全部唯一，文库总量与真实源锚点精确一致；全基因方向中位数0.913、均值误差0.168倍，5/5个任务误差不超过0.50，全转录组零值误差0.0092，前100高变基因边际误差0.262、相关误差0.071，五项门槛全部通过。
 
 ## English
 
@@ -85,5 +86,6 @@ Virtual-cell extensions:
   - The class-held validation extends to the 2,000-gene panel: a decoder trained without SAHA reaches mean direction 0.791, mean error 0.400× and gene marginal error 0.404. Reordering cell-to-cell gene pairing alone reduces correlation error from 0.306 to 0.067, improving all 5/5 tasks and beating the independence control in every task. SAHA is completely absent from the basis, standardization, panel and decoder.
   - The same class-held setting extends to full 58,347-gene means: median full-gene direction is 0.790 and mean error is 0.469×, with all five tasks passing the primary direction and amplitude gates. The stricter high-response-subset gates are not yet met.
   - The class-held setting now generates continuous full-transcriptome single cells. When target doses have measurable anchors, the held-SAHA case delivers 5 × 1,000 × 58,347 nonnegative continuous virtual cells; median full-gene mean direction is 0.837, mean error is 0.334×, all five tasks pass, top-100-gene marginal error is 0.400 and correlation error is 0.113, with all four gates passing.
+  - The same class-held validation now delivers full-transcriptome integer-UMI virtual cells: all 5 × 1,000 × 58,347 entries form nonnegative integer cells, all 24,000 cells are unique and every library total exactly matches its real source anchor. Median full-gene direction is 0.913, mean error is 0.168×, all five tasks are at or below 0.50, whole-transcriptome zero-fraction error is 0.0092, top-100-gene marginal error is 0.262 and correlation error is 0.071, with all five gates passing.
 
 Contact the team before commercial reuse of branding, case material or figures.
