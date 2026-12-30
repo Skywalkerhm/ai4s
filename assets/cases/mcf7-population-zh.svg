@@ -66,7 +66,7 @@
     <text x="26" y="42" fill="#8bdcd6" font-size="18" font-weight="700">能力证据</text>
     <g text-anchor="middle">
       <text x="105" y="92" fill="#fff" font-size="30" font-weight="700">34 / 34</text><text x="105" y="122" fill="#a9c4cf" font-size="16">三项核心指标均胜出</text>
-      <text x="345" y="92" fill="#fff" font-size="30" font-weight="700">32 / 32</text><text x="345" y="122" fill="#a9c4cf" font-size="16">MCF7 / A549 外部任务均胜出</text>
+      <text x="345" y="92" fill="#fff" font-size="30" font-weight="700">55 / 55</text><text x="345" y="122" fill="#a9c4cf" font-size="16">MCF7 / A549 外部任务均胜出</text>
       <text x="590" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="590" y="122" fill="#a9c4cf" font-size="16">每任务唯一虚拟细胞</text>
       <text x="835" y="92" fill="#fff" font-size="30" font-weight="700">2,000</text><text x="835" y="122" fill="#a9c4cf" font-size="16">每个细胞覆盖的基因</text>
       <text x="1022" y="92" fill="#8bdcd6" font-size="26" font-weight="700">MCF7 / A549</text><text x="1022" y="122" fill="#a9c4cf" font-size="16">乳腺与肺癌响应场景</text>
