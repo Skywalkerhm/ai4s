@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>稀疏真实参照全特征整数虚拟细胞扩展｜AIScience</title>
+  <meta name="description" content="在真实急性多剂量数据中，把相邻剂量合计100个真实单细胞参照扩展为1,000个不同的31,053特征非负整数UMI虚拟细胞；目标状态覆盖中位改善5.87%。" />
+  <meta name="theme-color" content="#071218" />
+  <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-sparse-full-feature-integer.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-sparse-full-feature-integer.html" />
+  <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-sparse-full-feature-integer.html" />
+  <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-sparse-full-feature-integer.html" />
+  <meta property="og:type" content="website" /><meta property="og:title" content="稀疏真实参照全特征整数虚拟细胞扩展" />
+  <meta property="og:description" content="100个真实参照扩展到1,000个不同的31,053特征整数UMI虚拟细胞，目标覆盖中位改善5.87%。" />
+  <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/sparse-full-feature-integer-zh.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="site.css" />
+</head>
+<body id="top"><main id="main">
+  <section class="intro"><div class="wrap">
+    <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+    <div class="label">Virtual cell · Sparse-reference full-feature integer expansion</div>
+    <h1>用少量真实参照，<br />扩展出完整的整数虚拟细胞群体</h1>
+    <p>相邻剂量合计只有100个真实单细胞时，可扩展为1,000个各不相同的非负整数 UMI 虚拟细胞。每个细胞覆盖31,053个 RAW Gene Expression 特征，直接进入聚类、差异分析、标志物评分和计数建模。</p>
+  </div></section>
+  <section class="wrap list">
+    <article class="story restored" id="capability"><div class="narrative">
+      <div class="label">01 / 能做成什么</div><h2>从100个真实参照，到1,000个可分析的不同细胞</h2>
+      <p>给定相邻两个剂量的各50个真实细胞，这项能力交付目标剂量下的完整虚拟细胞群。它扩大可用细胞数量、避免重复复制同一批参照，并让更多留出的真实目标状态找到更接近的虚拟细胞。</p>
+      <div class="facts"><div><b>100 → 1,000</b><span>每任务从100个真实参照扩展为1,000个虚拟细胞</span></div><div><b>31,053</b><span>每个细胞覆盖的 RAW Gene Expression 特征数</span></div><div><b>100%</b><span>六任务虚拟细胞均为唯一非负整数 UMI</span></div></div>
+    </div><figure class="result-image"><a href="assets/cases/sparse-full-feature-integer-zh.svg" target="_blank" rel="noopener"><img alt="相邻剂量合计100个真实细胞参照，扩展为1,000个不同的31,053特征整数UMI虚拟细胞，目标覆盖中位改善5.87%" src="assets/cases/sparse-full-feature-integer-zh.svg" /><span>查看原图 ↗</span></a><figcaption>能力示意 · 100个稀疏真实参照 → 1,000个全特征整数虚拟细胞 → 目标覆盖增强</figcaption></figure></article>
+    <section class="study" id="evidence"><div class="label">02 / 已验证结果</div><h2>不只是生成更多细胞，也覆盖了更多真实目标状态</h2>
+    <p>案例来自 GSE184506 的真实急性 TCDD 小鼠肝脏中央肝细胞。六个留出剂量任务各只使用相邻剂量合计100个真实参照。生成群体与“直接重复抽样同一批100个真实参照”在与目标无关的统一状态空间中进行比较，检查每个留出目标真实细胞到最近可用细胞的距离。</p>
+    <div class="facts"><div><b>5.87%</b><span>六任务目标覆盖改善中位数</span></div><div><b>70.8%</b><span>六任务目标状态改善比例中位数</span></div><div><b>6,000 个</b><span>六个任务合计唯一整数虚拟细胞</span></div><div><b>100% 整数</b><span>所有值均为非负 UMI</span></div></div>
+    <div class="study-table cases-table" tabindex="0" aria-label="稀疏真实参照全特征整数虚拟细胞的公开验证结果"><table><thead><tr><th scope="col">检查内容</th><th scope="col">公开结果</th><th scope="col">读者可以怎样理解</th></tr></thead><tbody>
+      <tr><td data-heading="检查内容"><strong>稀疏参照扩展</strong></td><td data-heading="公开结果"><strong>100 → 1,000 个不同细胞</strong></td><td data-heading="读者可以怎样理解">不需要复制成大量重复细胞，也能得到可分析的唯一整数状态</td></tr>
+      <tr><td data-heading="检查内容"><strong>目标状态覆盖</strong></td><td data-heading="公开结果"><strong>距离中位改善 5.87%</strong></td><td data-heading="读者可以怎样理解">相比直接重复抽样真实参照，更多留出目标细胞能找到更接近的虚拟细胞</td></tr>
+      <tr><td data-heading="检查内容"><strong>目标改善广度</strong></td><td data-heading="公开结果"><strong>中位 70.8% 目标状态改善</strong></td><td data-heading="读者可以怎样理解">改善并非只由少数极端目标细胞拉动，多数目标得到改善</td></tr>
+      <tr><td data-heading="检查内容"><strong>零值结构</strong></td><td data-heading="公开结果"><strong>六任务中位偏差 1.26 个百分点</strong></td><td data-heading="读者可以怎样理解">每个 RAW 特征无计数的细胞比例与真实目标状态接近</td></tr>
+      <tr><td data-heading="检查内容"><strong>群体平均响应</strong></td><td data-heading="公开结果"><strong>六任务中位相对误差 2.19%</strong></td><td data-heading="读者可以怎样理解">31,053个特征的整体平均表达谱接近目标剂量，0最理想</td></tr>
+      <tr><td data-heading="检查内容"><strong>工程可重复性</strong></td><td data-heading="公开结果"><strong>六组矩阵与完整重放逐数组、逐字节一致</strong></td><td data-heading="读者可以怎样理解">相同输入可稳定得到完全相同的整数虚拟细胞群</td></tr>
+    </tbody></table></div>
+    <p><strong>正式复核已完成。</strong>六组1,000×31,053的 int32 矩阵均为非负整数；每任务分布门槛、唯一性门槛和目标覆盖门槛全部通过。独立重放得到完全相同的矩阵与指标。</p></section>
+    <section class="collection" id="uses"><div class="label">03 / 研究用途</div><h2>拿到之后，可以做什么？</h2><div class="capability-grid">
+      <article class="capability-card"><div class="card-topline"><span>01 / 扩增分析细胞</span><span>稀疏参照</span></div><h3>把有限真实细胞变成足够规模的分析群体</h3><p>为聚类、差异分析、标志物评分和亚群比较提供更多彼此不同的整数虚拟细胞。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>02 / 覆盖状态空隙</span><span>虚拟对照</span></div><h3>补足真实参照之间尚未充分采样的目标状态</h3><p>让更多留出真实目标细胞找到更接近的虚拟状态，辅助判断哪些条件需要继续补测。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>03 / 计数流程</span><span>直接输入</span></div><h3>进入标准单细胞计数分析</h3><p>输出保持非负整数 UMI 形态，可直接用于计数模型、压力测试和流程比较。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>04 / 稳定基准</span><span>确定性重放</span></div><h3>建立跨团队可重复的全特征测试群体</h3><p>相同输入稳定还原完全相同的矩阵，便于方法复现、版本比较和流程验收。</p></article>
+    </div></section>
+    <section class="study" id="scope"><div class="label">04 / 已确认范围</div><h2>本次能确认到什么程度？</h2><p>正式结论覆盖 GSE184506 急性 TCDD 小鼠肝脏中央肝细胞、RAW 31,053个 Gene Expression特征、六个留出剂量，以及为每个相邻剂量提供50个真实参照的稀疏场景。交付包括六组整数 UMI 矩阵、特征目录、任务指标、独立复核与完整确定性复现包。</p></section>
+    <div class="next"><a class="more" href="virtual-cell-acute-integer-umi.html">相邻版本：急性多剂量整数 UMI 虚拟细胞群 <span aria-hidden="true">→</span></a><a class="more" href="virtual-cell.html">查看全部虚拟细胞能力 <span aria-hidden="true">←</span></a></div>
+  </section>
+</main></body></html>
