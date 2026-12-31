@@ -40,13 +40,14 @@
       <tr><td data-heading="检查内容"><strong>工程可重复性</strong></td><td data-heading="公开结果"><strong>六组矩阵与完整重放逐数组、逐字节一致</strong></td><td data-heading="读者可以怎样理解">相同输入可稳定得到完全相同的整数虚拟细胞群</td></tr>
     </tbody></table></div>
     <p><strong>正式复核已完成。</strong>六组1,000×31,053的 int32 矩阵均为非负整数；每任务分布门槛、唯一性门槛和目标覆盖门槛全部通过。独立重放得到完全相同的矩阵与指标。</p></section>
+    <section class="study" id="external"><div class="label">02B / 独立外部复验</div><h2>在独立的 A549 肺癌细胞与四种药物中再次通过</h2><p>复验使用来自另一项研究的 GSE139944 / sci-Plex2 A549 原始数据。四种药物各有两个留出剂量任务，每个任务只提供相邻剂量各50个真实癌细胞，输出1,000个58,347特征的整数虚拟细胞。</p><div class="facts"><div><b>8 / 8</b><span>四种药物 × 两个留出剂量的外部任务全部通过</span></div><div><b>4.39%</b><span>外部八任务目标覆盖改善中位数</span></div><div><b>67.3%</b><span>外部八任务目标状态改善比例中位数</span></div><div><b>97.0%–97.4%</b><span>每任务虚拟细胞唯一比例</span></div></div><p>外部八任务的零值结构偏差中位数为0.84个百分点，群体均值相对误差中位数为2.56%。八组矩阵与第二次独立重放逐数组、逐字节一致。</p></section>
     <section class="collection" id="uses"><div class="label">03 / 研究用途</div><h2>拿到之后，可以做什么？</h2><div class="capability-grid">
       <article class="capability-card"><div class="card-topline"><span>01 / 扩增分析细胞</span><span>稀疏参照</span></div><h3>把有限真实细胞变成足够规模的分析群体</h3><p>为聚类、差异分析、标志物评分和亚群比较提供更多彼此不同的整数虚拟细胞。</p></article>
       <article class="capability-card"><div class="card-topline"><span>02 / 覆盖状态空隙</span><span>虚拟对照</span></div><h3>补足真实参照之间尚未充分采样的目标状态</h3><p>让更多留出真实目标细胞找到更接近的虚拟状态，辅助判断哪些条件需要继续补测。</p></article>
       <article class="capability-card"><div class="card-topline"><span>03 / 计数流程</span><span>直接输入</span></div><h3>进入标准单细胞计数分析</h3><p>输出保持非负整数 UMI 形态，可直接用于计数模型、压力测试和流程比较。</p></article>
       <article class="capability-card"><div class="card-topline"><span>04 / 稳定基准</span><span>确定性重放</span></div><h3>建立跨团队可重复的全特征测试群体</h3><p>相同输入稳定还原完全相同的矩阵，便于方法复现、版本比较和流程验收。</p></article>
     </div></section>
-    <section class="study" id="scope"><div class="label">04 / 已确认范围</div><h2>本次能确认到什么程度？</h2><p>正式结论覆盖 GSE184506 急性 TCDD 小鼠肝脏中央肝细胞、RAW 31,053个 Gene Expression特征、六个留出剂量，以及为每个相邻剂量提供50个真实参照的稀疏场景。交付包括六组整数 UMI 矩阵、特征目录、任务指标、独立复核与完整确定性复现包。</p></section>
+    <section class="study" id="scope"><div class="label">04 / 已确认范围</div><h2>本次能确认到什么程度？</h2><p>正式结论覆盖 GSE184506 急性 TCDD 小鼠肝脏中央肝细胞、RAW 31,053个 Gene Expression特征、六个留出剂量，以及独立 GSE139944 sci-Plex2 A549 四种药物、八个留出任务、58,347个基因的外部复验。两个队列都为每个相邻剂量提供50个真实参照。交付包括完整整数 UMI 矩阵、特征目录、任务指标、独立复核与确定性复现包。</p></section>
     <div class="next"><a class="more" href="virtual-cell-acute-integer-umi.html">相邻版本：急性多剂量整数 UMI 虚拟细胞群 <span aria-hidden="true">→</span></a><a class="more" href="virtual-cell.html">查看全部虚拟细胞能力 <span aria-hidden="true">←</span></a></div>
   </section>
 </main></body></html>
