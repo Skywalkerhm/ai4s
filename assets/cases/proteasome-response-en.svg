@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Proteasome-inhibition perturbation response capability</title>
+  <desc id="desc">Real L1000 data support cross-dataset transfer, dose dependence, bidirectional checks, empirical specificity among 90 compounds and calibrated uncertainty.</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0b7285"/><stop offset="1" stop-color="#38d9a9"/></linearGradient></defs>
+  <rect width="720" height="420" rx="28" fill="#071d24"/>
+  <text x="36" y="48" fill="#b8fff0" font-size="20" font-weight="700" font-family="Arial,sans-serif">Proteasome-inhibition response · real L1000 capability</text>
+  <g transform="translate(36 86)">
+    <rect width="205" height="238" rx="18" fill="#0e343d" stroke="#27636b"/>
+    <text x="18" y="31" fill="#a8d8d2" font-size="13" font-family="Arial,sans-serif">Phase II real perturbations</text>
+    <g transform="translate(18 58)">
+      <rect width="169" height="92" rx="12" fill="#0a2931" stroke="#24535b"/>
+      <path d="M14 73 34 61 54 57 74 40 94 47 114 35 134 22 155 14" fill="none" stroke="#4fd8c4" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="34" cy="61" r="4" fill="#ffe08a"/><circle cx="74" cy="40" r="4" fill="#ffe08a"/><circle cx="114" cy="35" r="4" fill="#ffe08a"/><circle cx="155" cy="14" r="4" fill="#ffe08a"/>
+      <text x="84" y="82" text-anchor="middle" fill="#a8d8d2" font-size="10" font-family="Arial,sans-serif">978 landmarks · DMSO controls</text>
+    </g>
+    <text x="102" y="187" text-anchor="middle" fill="#ffe08a" font-size="18" font-weight="700" font-family="Arial,sans-serif">Learn a stable direction</text>
+    <text x="102" y="215" text-anchor="middle" fill="#a8d8d2" font-size="11" font-family="Arial,sans-serif">Bortezomib · Ixazomib · MG-132</text>
+  </g>
+  <path d="M252 205h56m-13-11 13 11-13 11" fill="none" stroke="#4fd8c4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(320 86)">
+    <rect width="174" height="238" rx="18" fill="#0a2a31" stroke="#2b6d72"/>
+    <text x="87" y="31" text-anchor="middle" fill="#a8d8d2" font-size="12" font-family="Arial,sans-serif">Independent Phase I check</text>
+    <text x="87" y="96" text-anchor="middle" fill="#ffe08a" font-size="42" font-weight="700" font-family="Arial,sans-serif">36/36</text>
+    <text x="87" y="124" text-anchor="middle" fill="#b8fff0" font-size="13" font-family="Arial,sans-serif">contexts concordant</text>
+    <rect x="30" y="151" width="114" height="3" rx="1.5" fill="url(#g)"/>
+    <text x="87" y="184" text-anchor="middle" fill="#a8d8d2" font-size="13" font-family="Arial,sans-serif">median r about 0.39</text>
+    <text x="87" y="212" text-anchor="middle" fill="#a8d8d2" font-size="11" font-family="Arial,sans-serif">unseen compound · 6 h / 10 uM</text>
+  </g>
+  <path d="M504 205h25m-8-8 8 8-8 8" fill="none" stroke="#4fd8c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(538 86)" font-family="Arial,sans-serif">
+    <rect width="146" height="238" rx="18" fill="#0e343d" stroke="#27636b"/>
+    <text x="16" y="29" fill="#a8d8d2" font-size="12">Validated results</text>
+    <g font-size="11" fill="#b8fff0">
+      <text x="12" y="62">Dose</text><text x="134" y="62" text-anchor="end" fill="#ffe08a" font-weight="700">rho 0.94–0.96</text>
+      <text x="12" y="96">Reverse transfer</text><text x="134" y="96" text-anchor="end" fill="#ffe08a" font-weight="700">7/7</text>
+      <text x="12" y="130">Specificity</text><text x="134" y="130" text-anchor="end" fill="#ffe08a" font-weight="700">1/90</text>
+      <text x="12" y="164">Coverage</text><text x="134" y="164" text-anchor="end" fill="#ffe08a" font-weight="700">about 91.7%</text>
+      <text x="12" y="198">Joint region</text><text x="134" y="198" text-anchor="end" fill="#ffe08a" font-weight="700">34/36</text>
+    </g>
+  </g>
+  <text x="36" y="371" fill="#7fa9ad" font-size="14" font-family="Arial,sans-serif">Real public L1000 · cross-dataset transfer · dose · specificity · uncertainty</text>
+</svg>

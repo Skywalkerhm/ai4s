@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>蛋白酶体抑制扰动响应能力｜AIScience</title>
+  <meta name="description" content="基于真实公开 LINCS L1000 数据，识别可跨数据集迁移的蛋白酶体抑制响应方向，比较剂量与化合物，并给出经验特异性排序和校准不确定范围。" />
+  <meta name="theme-color" content="#071218" />
+  <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html" />
+  <meta property="og:type" content="website" /><meta property="og:title" content="蛋白酶体抑制扰动响应能力" />
+  <meta property="og:description" content="真实 L1000 数据支持跨数据集迁移、剂量依赖、双向复核、90化合物经验特异性与可校准不确定范围。" />
+  <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/proteasome-response-zh.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="site.css" />
+  <style>
+    @media (max-width:720px){
+      html,body{max-width:100%;overflow-x:clip}
+      .wrap{width:calc(100% - 32px);max-width:100%}
+      .intro{padding:54px 0 42px}.intro h1{font-size:clamp(30px,8.8vw,40px);line-height:1.28;max-width:100%;overflow-wrap:anywhere}
+      .story.restored{display:block;padding:40px 0}.story.restored .narrative,.story.restored .result-image{width:100%;max-width:100%;min-width:0}.story.restored .result-image{margin-top:24px}
+      .facts,.restored .facts{grid-template-columns:1fr}.facts div{width:100%}
+      .study,.collection{padding:36px 0}.study-table{width:100%;max-width:100%;overflow-x:auto}.study-table table{min-width:640px}
+      .capability-grid{grid-template-columns:1fr}.result-image img{max-width:100%}.next{flex-direction:column;align-items:flex-start}
+      .study h2,.collection h2{font-size:clamp(26px,7.6vw,34px);overflow-wrap:anywhere}.narrative p,.study p{overflow-wrap:anywhere}
+    }
+  </style>
+</head>
+<body id="top"><main id="main">
+  <section class="intro"><div class="wrap">
+    <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+    <div class="label">Virtual cell · Proteasome-inhibition perturbation response</div>
+    <h1>识别蛋白酶体抑制的响应方向，<br />比较药物、剂量与新化合物相似性</h1>
+    <p>在真实 LINCS L1000 扰动数据中识别稳定的蛋白酶体抑制响应方向，在独立数据集和未见化合物上复核，并为化合物机制排序与实验优先级判断提供可校准的不确定范围。</p>
+  </div></section>
+  <section class="wrap list">
+    <article class="story restored" id="capability"><div class="narrative">
+      <div class="label">01 / 能做成什么</div><h2>从真实扰动数据中识别可迁移的机制方向</h2>
+      <p>给定真实化合物处理与 DMSO 对照的 landmark 转录组，这项能力可以识别蛋白酶体抑制响应方向，比较新化合物与该方向的相近程度，并评估不同剂量是否推动响应进入预期类别方向。</p>
+      <div class="facts"><div><b>36 / 36</b><span>独立 Phase I 细胞背景保持同向响应</span></div><div><b>1 / 90</b><span>Ixazomib 在完整覆盖化合物中的经验特异性排名</span></div><div><b>≈91.7%</b><span>未见细胞背景外推的平均逐基因边际覆盖</span></div></div>
+    </div><figure class="result-image"><a href="assets/cases/proteasome-response-zh.svg" target="_blank" rel="noopener"><img alt="真实 L1000 蛋白酶体抑制响应方向在36个背景同向，支持剂量依赖、反向迁移、90化合物特异性和不确定范围" src="assets/cases/proteasome-response-zh.svg" /><span>查看原图 ↗</span></a><figcaption>能力示意 · 真实扰动 → 独立复核 → 剂量、迁移、特异性与不确定范围</figcaption></figure></article>
+    <section class="study" id="evidence"><div class="label">02 / 已验证结果</div><h2>方向不仅在原数据中成立，也能跨数据集和反向迁移</h2>
+      <div class="study-table cases-table"><table><thead><tr><th>能力</th><th>真实数据结果</th><th>可以怎样使用</th></tr></thead><tbody>
+        <tr><td>独立数据集迁移</td><td><strong>36/36 背景同向，中位 r≈0.39</strong></td><td>新批次或新平台的一致性核对与阳性对照确认</td></tr>
+        <tr><td>剂量依赖</td><td><strong>三药剂量–响应 Spearman rho≈0.94–0.96</strong></td><td>判断剂量升高是否推动响应进入预期类别方向</td></tr>
+        <tr><td>反向迁移</td><td><strong>Phase I → Phase II 两药均 7/7 同向，中位 r≈0.56</strong></td><td>双向检查跨数据集稳定性</td></tr>
+        <tr><td>经验特异性</td><td><strong>Ixazomib 排名 1/90；中位 r≈0.04，95分位≈0.40</strong></td><td>筛选机制相近化合物和发现蛋白稳态活性线索</td></tr>
+        <tr><td>不确定范围</td><td><strong>边际平均覆盖≈91.7%；联合区域覆盖 34/36</strong></td><td>实验优先级、风险分层与需要不确定范围的下游判断</td></tr>
+      </tbody></table></div>
+    </section>
+    <section class="collection" id="uses"><div class="label">03 / 研究用途</div><h2>拿到之后，可以做什么？</h2><div class="capability-grid">
+      <article class="capability-card"><div class="card-topline"><span>01 / 机制核对</span><span>方向</span></div><h3>验证新扰动是否进入蛋白酶体抑制响应方向</h3><p>用于跨批次、跨平台阳性对照和类别响应一致性检查。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>02 / 化合物排序</span><span>特异性</span></div><h3>在完整覆盖化合物中筛选机制相近候选</h3><p>用经验排名发现可能共享蛋白稳态作用的化合物。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>03 / 剂量判断</span><span>梯度</span></div><h3>评估更高剂量是否强化目标响应方向</h3><p>辅助选择后续验证剂量和阳性对照组合。</p></article>
+      <article class="capability-card"><div class="card-topline"><span>04 / 不确定范围</span><span>可信度</span></div><h3>为未见细胞背景提供边际与联合范围</h3><p>支持实验优先级、风险分层和下游决策。</p></article>
+    </div></section>
+    <section class="study" id="scope"><div class="label">04 / 已验证范围</div><h2>真实公开数据基础</h2><p>LINCS L1000 Phase I（699,276 个扰动观测、70 个细胞背景）与 Phase II（333,680 个扰动观测、30 个细胞背景），978 个 landmark 基因，真实化合物处理与 DMSO 对照。覆盖 Bortezomib、Ixazomib、MG-132、Carfilzomib，以及90个完整覆盖化合物集合。该能力展示蛋白酶体抑制类别响应、剂量依赖、双向迁移、经验特异性与不确定范围，不针对任何临床候选分子。</p></section>
+    <div class="next"><a class="more" href="virtual-cell-sparse-full-feature-integer.html">相邻版本：稀疏真实参照全特征整数扩展 <span aria-hidden="true">←</span></a><a class="more" href="virtual-cell.html">查看全部虚拟细胞能力 <span aria-hidden="true">→</span></a></div>
+  </section>
+</main></body></html>

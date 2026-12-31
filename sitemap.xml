@@ -666,4 +666,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-sparse-full-feature-integer.html"/>
     <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/sparse-full-feature-integer-en.svg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html</loc>
+    <lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.96</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/proteasome-response-zh.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html</loc>
+    <lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.94</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html"/>
+    <image:image><image:loc>https://skywalkerhm.github.io/ai4s/assets/cases/proteasome-response-en.svg</image:loc></image:image>
+  </url>
 </urlset>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proteasome-Inhibition Perturbation Response Capability | AIScience</title>
+  <meta name="description" content="Identify a transferable proteasome-inhibition response direction in real public LINCS L1000 data, compare compounds and doses, and deliver empirical specificity and calibrated uncertainty." />
+  <meta name="theme-color" content="#071218" />
+  <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-proteasome-response.html" />
+  <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-proteasome-response.html" />
+  <meta property="og:type" content="website" /><meta property="og:title" content="Proteasome-Inhibition Perturbation Response Capability" />
+  <meta property="og:description" content="Real L1000 data support cross-dataset transfer, dose dependence, bidirectional checks, empirical specificity among 90 compounds and calibrated uncertainty." />
+  <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/proteasome-response-en.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" /><link rel="stylesheet" href="../site.css" />
+  <style>
+    @media (max-width:720px){
+      html,body{max-width:100%;overflow-x:clip}
+      .wrap{width:calc(100% - 32px);max-width:100%}
+      .intro{padding:54px 0 42px}.intro h1{font-size:clamp(29px,8.4vw,40px);line-height:1.25;max-width:100%;overflow-wrap:anywhere;letter-spacing:-.035em}
+      .story.restored{display:block;padding:40px 0}.story.restored .narrative,.story.restored .result-image{width:100%;max-width:100%;min-width:0}.story.restored .result-image{margin-top:24px}
+      .facts,.restored .facts{grid-template-columns:1fr}.facts div{width:100%}
+      .study,.collection{padding:36px 0}.study-table{width:100%;max-width:100%;overflow-x:auto}.study-table table{min-width:640px}
+      .capability-grid{grid-template-columns:1fr}.result-image img{max-width:100%}.next{flex-direction:column;align-items:flex-start}
+      .study h2,.collection h2{font-size:clamp(25px,7.2vw,34px);overflow-wrap:anywhere}.narrative p,.study p{overflow-wrap:anywhere}
+    }
+  </style>
+</head>
+<body id="top"><main id="main">
+  <section class="intro"><div class="wrap">
+    <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual-cell capabilities <span aria-hidden="true">←</span></a></div>
+    <div class="label">Virtual cell · Proteasome-inhibition perturbation response</div>
+    <h1>Identify a proteasome-inhibition response direction,<br />compare compounds, doses and mechanistic similarity</h1>
+    <p>Use real LINCS L1000 perturbation data to identify a stable proteasome-inhibition response direction, validate it in an independent dataset and unseen compound, and support compound prioritization and uncertainty-aware decisions.</p>
+  </div></section>
+  <section class="wrap list">
+    <article class="story restored" id="capability"><div class="narrative">
+      <div class="label">01 / What it can do</div><h2>Identify a transferable mechanistic direction in real perturbation data</h2>
+      <p>Given real compound-treated and DMSO-control landmark transcriptomes, the capability identifies a proteasome-inhibition response direction, compares new compounds with that direction and evaluates whether increasing doses move responses into the expected class direction.</p>
+      <div class="facts"><div><b>36 / 36</b><span>Independent Phase I cellular contexts remain concordant</span></div><div><b>1 / 90</b><span>Empirical specificity rank of ixazomib among fully covered compounds</span></div><div><b>about 91.7%</b><span>Mean per-gene marginal coverage in unseen contexts</span></div></div>
+    </div><figure class="result-image"><a href="../assets/cases/proteasome-response-en.svg" target="_blank" rel="noopener"><img alt="A transferable proteasome-inhibition response direction across datasets, doses, reverse transfer, compound specificity and calibrated uncertainty" src="../assets/cases/proteasome-response-en.svg" /><span>Open figure ↗</span></a><figcaption>Capability · real perturbations → independent validation → dose, transfer, specificity and uncertainty</figcaption></figure></article>
+    <section class="study" id="evidence"><div class="label">02 / Validated results</div><h2>The direction transfers across datasets in both directions</h2>
+      <div class="study-table cases-table"><table><thead><tr><th>Capability</th><th>Real-data result</th><th>How to use it</th></tr></thead><tbody>
+        <tr><td>Independent-dataset transfer</td><td><strong>36/36 contexts concordant; median r about 0.39</strong></td><td>Cross-batch/platform consistency checks and positive-control validation</td></tr>
+        <tr><td>Dose dependence</td><td><strong>Spearman rho about 0.94–0.96 across three compounds</strong></td><td>Check whether higher doses move responses into the expected class direction</td></tr>
+        <tr><td>Reverse transfer</td><td><strong>Phase I → Phase II: 7/7 for both compounds; median r about 0.56</strong></td><td>Bidirectional cross-dataset stability checks</td></tr>
+        <tr><td>Empirical specificity</td><td><strong>Ixazomib ranks 1/90; median r about 0.04, 95th percentile about 0.40</strong></td><td>Prioritize mechanism-adjacent compounds and proteostasis activity leads</td></tr>
+        <tr><td>Uncertainty</td><td><strong>Marginal mean coverage about 91.7%; simultaneous region covers 34/36</strong></td><td>Experiment prioritization, risk stratification and uncertainty-aware decisions</td></tr>
+      </tbody></table></div>
+    </section>
+    <section class="collection" id="uses"><div class="label">03 / Research uses</div><h2>What can you do with it?</h2><div class="capability-grid">
+      <article class="capability-card"><div class="card-topline"><span>01 / Mechanism check</span><span>Direction</span></div><h3>Test whether a new perturbation enters the proteasome-inhibition direction</h3><p>Use it for cross-batch, cross-platform positive controls and class-response consistency.</p></article>
+      <article class="capability-card"><div class="card-topline"><span>02 / Compound ranking</span><span>Specificity</span></div><h3>Prioritize mechanism-adjacent compounds in fully covered sets</h3><p>Use empirical ranking to find compounds that may share proteostasis activity.</p></article>
+      <article class="capability-card"><div class="card-topline"><span>03 / Dose assessment</span><span>Gradient</span></div><h3>Evaluate whether higher doses strengthen the target direction</h3><p>Support validation-dose selection and positive-control design.</p></article>
+      <article class="capability-card"><div class="card-topline"><span>04 / Uncertainty</span><span>Coverage</span></div><h3>Deliver marginal and simultaneous ranges for unseen contexts</h3><p>Support experiment prioritization, risk stratification and downstream decisions.</p></article>
+    </div></section>
+    <section class="study" id="scope"><div class="label">04 / Validated scope</div><h2>Real public-data basis</h2><p>LINCS L1000 Phase I (699,276 perturbation observations across 70 cellular contexts) and Phase II (333,680 observations across 30 contexts), 978 landmark genes, real compound treatments and DMSO controls. Coverage includes bortezomib, ixazomib, MG-132, carfilzomib and a 90-compound fully covered comparison set. The capability describes class-level proteasome-inhibition response direction, dose dependence, bidirectional transfer, empirical specificity and uncertainty; it does not target a clinical candidate.</p></section>
+    <div class="next"><a class="more" href="virtual-cell-sparse-full-feature-integer.html">Previous: sparse-reference full-feature integer expansion <span aria-hidden="true">←</span></a><a class="more" href="virtual-cell.html">See all virtual-cell capabilities <span aria-hidden="true">→</span></a></div>
+  </section>
+</main></body></html>
