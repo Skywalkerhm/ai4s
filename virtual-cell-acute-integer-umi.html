@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>急性多剂量整数 UMI 虚拟细胞群｜AIScience</title>
+  <meta name="description" content="在真实急性多剂量单细胞数据中，为六个留出剂量分别生成 1,000 个非负整数 UMI 虚拟细胞；每个细胞覆盖 2,000 个基因，可直接进入计数分析。" />
+  <meta name="theme-color" content="#071218" />
+  <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-acute-integer-umi.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="急性多剂量整数 UMI 虚拟细胞群" />
+  <meta property="og:description" content="六个留出剂量，每个剂量 1,000 个可直接分析的非负整数 UMI 虚拟细胞。" />
+  <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/integer-umi-multidose-zh.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body id="top">
+<main id="main">
+  <section class="intro">
+    <div class="wrap">
+      <div class="crumb"><a class="more" href="virtual-cell.html">返回虚拟细胞研究 <span aria-hidden="true">←</span></a></div>
+      <div class="label">Virtual cell · Acute multidose integer UMI</div>
+      <h1>把急性多剂量响应，<br />生成可直接分析的整数 UMI 细胞群</h1>
+      <p>在真实急性 TCDD 多剂量单细胞数据中，为六个留出剂量分别生成 1,000 个虚拟细胞。每个细胞在 2,000 个基因上都是非负整数 UMI，可直接进入聚类、差异分析、标志物评分和计数建模。</p>
+    </div>
+  </section>
+  <section class="wrap list">
+    <article class="story restored" id="capability">
+      <div class="narrative">
+        <div class="label">01 / 能做成什么</div>
+        <h2>从一个剂量，到一整群可直接计算的细胞</h2>
+        <p>给定真实急性多剂量单细胞数据中的留出剂量，这项能力交付该剂量下的一整群整数 UMI 虚拟细胞。每个细胞既有自己的计数差异，也保留目标剂量的零值结构、文库大小和基因表达分布，可以直接进入常用的单细胞计数分析流程。</p>
+        <div class="facts">
+          <div><b>6,000 个</b><span>六个剂量任务合计生成的整数虚拟细胞</span></div>
+          <div><b>2,000 个</b><span>每个细胞覆盖的基因数</span></div>
+          <div><b>100%</b><span>输出值均为非负整数 UMI</span></div>
+        </div>
+      </div>
+      <figure class="result-image">
+        <a href="assets/cases/integer-umi-multidose-zh.svg" target="_blank" rel="noopener">
+          <img alt="六个留出剂量分别生成 1,000 个非负整数 UMI 虚拟细胞，覆盖 2,000 个基因并用于聚类、差异分析和标志物评分" src="assets/cases/integer-umi-multidose-zh.svg" />
+          <span>查看原图 ↗</span>
+        </a>
+        <figcaption>能力示意 · 六个留出剂量 → 非负整数 UMI 虚拟细胞群 → 下游计数分析</figcaption>
+      </figure>
+    </article>
+    <section class="study" id="evidence">
+      <div class="label">02 / 已验证结果</div>
+      <h2>整数形态、细胞群体和剂量分布同时成立</h2>
+      <p>案例来自 GSE184506 的真实急性 TCDD 小鼠肝脏中央肝细胞数据。六个任务覆盖 0.03、0.1、0.3、1、3、10 μg/kg 的留出剂量；每个任务交付 1,000 个虚拟细胞，每个细胞覆盖同一套 2,000 基因面板。</p>
+      <div class="study-table cases-table" tabindex="0" aria-label="急性多剂量整数 UMI 虚拟细胞的公开验证结果">
+        <table>
+          <thead><tr><th scope="col">检查内容</th><th scope="col">公开结果</th><th scope="col">读者可以怎样理解</th></tr></thead>
+          <tbody>
+            <tr><td data-heading="检查内容"><strong>真实计数形态</strong></td><td data-heading="公开结果"><strong>100% 非负整数 UMI</strong></td><td data-heading="读者可以怎样理解">输出不是连续近似值，而是可以直接做计数统计的整数矩阵</td></tr>
+            <tr><td data-heading="检查内容"><strong>零值结构</strong></td><td data-heading="公开结果"><strong>六任务中位 4.37 个百分点</strong></td><td data-heading="读者可以怎样理解">群体中“某基因没有计数”的比例与真实目标状态接近</td></tr>
+            <tr><td data-heading="检查内容"><strong>逐基因分布</strong></td><td data-heading="公开结果"><strong>六任务中位 0.176</strong></td><td data-heading="读者可以怎样理解">生成细胞在单基因计数分布上接近真实目标细胞，0 最理想</td></tr>
+            <tr><td data-heading="检查内容"><strong>群体平均响应</strong></td><td data-heading="公开结果"><strong>六任务中位误差 2.05%</strong></td><td data-heading="读者可以怎样理解">整群细胞的平均表达谱接近真实目标剂量，0 最理想</td></tr>
+            <tr><td data-heading="检查内容"><strong>面板文库结构</strong></td><td data-heading="公开结果"><strong>六任务中位 0.152</strong></td><td data-heading="读者可以怎样理解">每个细胞的 2,000 基因计数总量与真实目标群体接近，0 最理想</td></tr>
+            <tr><td data-heading="检查内容"><strong>工程可重复性</strong></td><td data-heading="公开结果"><strong>六组整数矩阵逐元素一致</strong></td><td data-heading="读者可以怎样理解">相同输入重新运行，可得到完全相同的整数虚拟细胞群</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>独立复核已完成。</strong>六组矩阵的尺寸、整数性、基因索引、计数总量和全部分布指标均被独立重算；确定性重放与保存的六组矩阵逐元素一致，复现包带完整 SHA-256 清单。</p>
+    </section>
+    <section class="collection" id="uses">
+      <div class="label">03 / 研究用途</div>
+      <h2>拿到之后，可以直接开展哪些分析？</h2>
+      <div class="capability-grid">
+        <article class="capability-card"><div class="card-topline"><span>01 / 剂量响应</span><span>数量计算</span></div><h3>比较不同剂量下的完整细胞群体</h3><p>直接计算细胞群大小、基因检出率、零值比例、文库深度和表达分布随剂量的变化。</p></article>
+        <article class="capability-card"><div class="card-topline"><span>02 / 下游分析</span><span>整数输入</span></div><h3>进入标准单细胞计数流程</h3><p>把虚拟群体用于聚类、降维、差异分析、标志物评分和计数模型压力测试。</p></article>
+        <article class="capability-card"><div class="card-topline"><span>03 / 虚拟对照</span><span>同基因空间</span></div><h3>为留出剂量建立可比较的参照群体</h3><p>在同一套 2,000 个基因上比较真实实验与不同剂量任务，辅助判断后续验证的优先级。</p></article>
+        <article class="capability-card"><div class="card-topline"><span>04 / 基准测试</span><span>稳定重放</span></div><h3>为单细胞方法提供可重复的整数测试集</h3><p>相同输入可稳定还原相同矩阵，适合方法比较、流程验收和跨团队复现。</p></article>
+      </div>
+    </section>
+    <section class="study" id="deliverables">
+      <div class="label">04 / 项目交付</div>
+      <h2>从留出剂量，到六组可直接使用的整数虚拟细胞群</h2>
+      <p>交付包括六个剂量任务的整数 UMI 矩阵、对应基因索引、任务指标表、独立复核结果和确定性复现包。当前验收范围明确覆盖 GSE184506 急性 TCDD 中央肝细胞与这 2,000 个基因；同一能力可围绕新的数据体系继续验证和扩展。</p>
+    </section>
+    <div class="next">
+      <a class="more" href="virtual-cell-acute-multidose.html">连续版本：急性多剂量连续虚拟细胞群 <span aria-hidden="true">→</span></a>
+      <a class="more" href="virtual-cell.html">查看全部虚拟细胞能力 <span aria-hidden="true">←</span></a>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acute Multidose Integer UMI Virtual Cell Populations | AIScience</title>
+  <meta name="description" content="Generate 1,000 nonnegative integer UMI virtual cells for each of six held-out doses in real acute multidose single-cell data; every cell covers 2,000 genes and is ready for count analysis." />
+  <meta name="theme-color" content="#071218" />
+  <link rel="canonical" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://skywalkerhm.github.io/ai4s/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="en" href="https://skywalkerhm.github.io/ai4s/en/virtual-cell-acute-integer-umi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://skywalkerhm.github.io/ai4s/virtual-cell-acute-integer-umi.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Acute Multidose Integer UMI Virtual Cell Populations" />
+  <meta property="og:description" content="Six held-out doses, each with 1,000 nonnegative integer UMI virtual cells ready for downstream analysis." />
+  <meta property="og:image" content="https://skywalkerhm.github.io/ai4s/assets/cases/integer-umi-multidose-en.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../site.css" />
+</head>
+<body id="top">
+<main id="main">
+  <section class="intro">
+    <div class="wrap">
+      <div class="crumb"><a class="more" href="virtual-cell.html">Back to virtual cells <span aria-hidden="true">←</span></a></div>
+      <div class="label">Virtual cell · Acute multidose integer UMI</div>
+      <h1>Turn acute multidose responses into integer UMI cell populations ready for analysis</h1>
+      <p>For real acute TCDD multidose single-cell data, generate 1,000 virtual cells for each of six held-out doses. Every cell contains nonnegative integer UMI counts across 2,000 genes and can enter clustering, differential analysis, marker scoring and count modelling directly.</p>
+    </div>
+  </section>
+  <section class="wrap list">
+    <article class="story restored" id="capability">
+      <div class="narrative">
+        <div class="label">01 / What we can deliver</div>
+        <h2>From one dose to a complete population of computable cells</h2>
+        <p>Given a held-out dose in real acute multidose single-cell data, this capability returns a complete population of integer UMI virtual cells. Each cell carries its own count variation while the population retains the target dose's zero structure, library size and gene-expression distributions.</p>
+        <div class="facts">
+          <div><b>6,000 cells</b><span>integer virtual cells across six dose tasks</span></div>
+          <div><b>2,000 genes</b><span>measured panel represented in every cell</span></div>
+          <div><b>100%</b><span>outputs are nonnegative integer UMI counts</span></div>
+        </div>
+      </div>
+      <figure class="result-image">
+        <a href="../assets/cases/integer-umi-multidose-en.svg" target="_blank" rel="noopener">
+          <img alt="Six held-out doses each yield 1,000 nonnegative integer UMI virtual cells across 2,000 genes for clustering, differential analysis and marker scoring" src="../assets/cases/integer-umi-multidose-en.svg" />
+          <span>View full image ↗</span>
+        </a>
+        <figcaption>Capability illustration · six held-out doses → nonnegative integer UMI populations → downstream count analysis</figcaption>
+      </figure>
+    </article>
+    <section class="study" id="evidence">
+      <div class="label">02 / Verified results</div>
+      <h2>Integer form, cell populations and dose distributions hold together</h2>
+      <p>The case uses real acute TCDD mouse liver central hepatocytes from GSE184506. Six tasks cover held-out doses of 0.03, 0.1, 0.3, 1, 3 and 10 μg/kg. Each task delivers 1,000 virtual cells, with every cell covering the same 2,000-gene panel.</p>
+      <div class="study-table cases-table" tabindex="0" aria-label="Public verification results for acute multidose integer UMI virtual cells">
+        <table>
+          <thead><tr><th scope="col">Check</th><th scope="col">Public result</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><td data-heading="Check"><strong>Real count form</strong></td><td data-heading="Public result"><strong>100% nonnegative integer UMI</strong></td><td data-heading="What it means">The output is an integer matrix ready for counting statistics, not a continuous approximation</td></tr>
+            <tr><td data-heading="Check"><strong>Zero structure</strong></td><td data-heading="Public result"><strong>Six-task median 4.37 percentage points</strong></td><td data-heading="What it means">The share of cells without a count for each gene stays close to the real target state</td></tr>
+            <tr><td data-heading="Check"><strong>Per-gene distributions</strong></td><td data-heading="Public result"><strong>Six-task median 0.176</strong></td><td data-heading="What it means">Single-gene count distributions remain close to real target cells; 0 is ideal</td></tr>
+            <tr><td data-heading="Check"><strong>Population mean response</strong></td><td data-heading="Public result"><strong>Six-task median error 2.05%</strong></td><td data-heading="What it means">The mean expression profile of the virtual population stays close to the real target dose; 0 is ideal</td></tr>
+            <tr><td data-heading="Check"><strong>Panel library structure</strong></td><td data-heading="Public result"><strong>Six-task median 0.152</strong></td><td data-heading="What it means">Per-cell total UMI across the 2,000-gene panel stays close to the real target population; 0 is ideal</td></tr>
+            <tr><td data-heading="Check"><strong>Engineering reproducibility</strong></td><td data-heading="Public result"><strong>All six integer matrices reproduce element for element</strong></td><td data-heading="What it means">The same input returns the exact same integer virtual population</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Independent review completed.</strong> Matrix dimensions, integer form, gene indices, count totals and every distribution metric were independently recalculated. Deterministic replay matched all six saved matrices element for element, and the reproduction package includes a complete SHA-256 manifest.</p>
+    </section>
+    <section class="collection" id="uses">
+      <div class="label">03 / Research uses</div>
+      <h2>What can be analysed immediately after delivery?</h2>
+      <div class="capability-grid">
+        <article class="capability-card"><div class="card-topline"><span>01 / Dose response</span><span>Count analysis</span></div><h3>Compare complete cell populations across doses</h3><p>Analyse cell abundance, gene detection, zero fractions, library depth and expression distributions as dose changes.</p></article>
+        <article class="capability-card"><div class="card-topline"><span>02 / Downstream analysis</span><span>Integer input</span></div><h3>Enter standard single-cell count workflows</h3><p>Use virtual populations for clustering, dimensionality reduction, differential analysis, marker scoring and count-model stress tests.</p></article>
+        <article class="capability-card"><div class="card-topline"><span>03 / Virtual controls</span><span>Shared gene space</span></div><h3>Build comparable references for held-out doses</h3><p>Compare tasks across the same 2,000 genes to help prioritise the next experiments.</p></article>
+        <article class="capability-card"><div class="card-topline"><span>04 / Benchmarking</span><span>Stable replay</span></div><h3>Provide reproducible integer test populations</h3><p>Stable replay supports method comparison, pipeline qualification and cross-team reproduction.</p></article>
+      </div>
+    </section>
+    <section class="study" id="deliverables">
+      <div class="label">04 / Project deliverables</div>
+      <h2>From a held-out dose to six ready-to-use integer virtual populations</h2>
+      <p>Deliverables include integer UMI matrices for six dose tasks, matching gene indices, task metrics, independent review results and a deterministic reproduction package. The accepted scope covers GSE184506 acute TCDD mouse liver central hepatocytes and this 2,000-gene panel; the same capability can be validated and extended around new data systems.</p>
+    </section>
+    <div class="next">
+      <a class="more" href="virtual-cell-acute-multidose.html">Continuous counterpart: acute multidose continuous virtual cells <span aria-hidden="true">→</span></a>
+      <a class="more" href="virtual-cell.html">Explore all virtual-cell capabilities <span aria-hidden="true">←</span></a>
+    </div>
+  </section>
+</main>
+</body>
+</html>

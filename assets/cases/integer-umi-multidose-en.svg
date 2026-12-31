@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Acute multidose integer UMI virtual cell populations</title>
+  <desc id="desc">Six held-out dose tasks each yield a population of nonnegative integer UMI virtual cells across 2,000 genes for downstream count analysis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071d24"/><stop offset="1" stop-color="#0c3037"/></linearGradient>
+    <linearGradient id="cell" x1="0" x2="1"><stop stop-color="#0b7285"/><stop offset="1" stop-color="#38d9a9"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="720" height="420" rx="28" fill="url(#bg)"/>
+  <text x="42" y="52" fill="#b8fff0" font-size="20" font-weight="700" font-family="Arial,sans-serif">Acute multidose · integer UMI virtual cells</text>
+  <g transform="translate(42 92)">
+    <rect width="182" height="222" rx="18" fill="#0e343d" stroke="#27636b"/>
+    <text x="18" y="34" fill="#a8d8d2" font-size="13" font-family="Arial,sans-serif">6 held-out doses · μg/kg</text>
+    <g fill="#143f47" stroke="#3a7880">
+      <rect x="18" y="52" width="68" height="30" rx="15"/><rect x="96" y="52" width="68" height="30" rx="15"/>
+      <rect x="18" y="92" width="68" height="30" rx="15"/><rect x="96" y="92" width="68" height="30" rx="15"/>
+      <rect x="18" y="132" width="68" height="30" rx="15"/><rect x="96" y="132" width="68" height="30" rx="15"/>
+    </g>
+    <g fill="#d9fff6" font-size="13" text-anchor="middle" font-family="Arial,sans-serif">
+      <text x="52" y="72">0.03</text><text x="130" y="72">0.1</text><text x="52" y="112">0.3</text>
+      <text x="130" y="112">1</text><text x="52" y="152">3</text><text x="130" y="152">10</text>
+    </g>
+    <text x="18" y="197" fill="#ffe08a" font-size="16" font-weight="700" font-family="Arial,sans-serif">1,000 per dose</text>
+    <text x="18" y="217" fill="#789fa3" font-size="11" font-family="Arial,sans-serif">a complete virtual population</text>
+  </g>
+  <path d="M242 203h52m-13-12 13 12-13 12" fill="none" stroke="#4fd8c4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(316 92)">
+    <rect width="222" height="222" rx="18" fill="#0a2a31" stroke="#2b6d72"/>
+    <text x="18" y="31" fill="#a8d8d2" font-size="12" font-family="Arial,sans-serif">2,000 genes · nonnegative integer UMI</text>
+    <g font-family="Consolas,monospace" font-size="15" text-anchor="middle">
+      <g fill="#0f3e47" stroke="#4da7a0">
+        <rect x="18" y="50" width="35" height="31" rx="7"/><rect x="61" y="50" width="35" height="31" rx="7"/><rect x="104" y="50" width="35" height="31" rx="7"/><rect x="147" y="50" width="35" height="31" rx="7"/><rect x="190" y="50" width="16" height="31" rx="7"/>
+        <rect x="18" y="89" width="35" height="31" rx="7"/><rect x="61" y="89" width="35" height="31" rx="7"/><rect x="104" y="89" width="35" height="31" rx="7"/><rect x="147" y="89" width="35" height="31" rx="7"/><rect x="190" y="89" width="16" height="31" rx="7"/>
+        <rect x="18" y="128" width="35" height="31" rx="7"/><rect x="61" y="128" width="35" height="31" rx="7"/><rect x="104" y="128" width="35" height="31" rx="7"/><rect x="147" y="128" width="35" height="31" rx="7"/><rect x="190" y="128" width="16" height="31" rx="7"/>
+        <rect x="18" y="167" width="35" height="31" rx="7"/><rect x="61" y="167" width="35" height="31" rx="7"/><rect x="104" y="167" width="35" height="31" rx="7"/><rect x="147" y="167" width="35" height="31" rx="7"/><rect x="190" y="167" width="16" height="31" rx="7"/>
+      </g>
+      <g fill="#b8fff0">
+        <text x="35.5" y="71">0</text><text x="78.5" y="71">1</text><text x="121.5" y="71">0</text><text x="164.5" y="71">3</text>
+        <text x="35.5" y="110">2</text><text x="78.5" y="110">0</text><text x="121.5" y="110">1</text><text x="164.5" y="110">0</text>
+        <text x="35.5" y="149">0</text><text x="78.5" y="149">4</text><text x="121.5" y="149">0</text><text x="164.5" y="149">1</text>
+        <text x="35.5" y="188">1</text><text x="78.5" y="188">0</text><text x="121.5" y="188">2</text><text x="164.5" y="188">0</text>
+      </g>
+    </g>
+    <rect x="74" y="207" width="74" height="3" rx="1.5" fill="url(#cell)" filter="url(#glow)"/>
+  </g>
+  <path d="M552 203h42m-11-11 11 11-11 11" fill="none" stroke="#4fd8c4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(608 122)" fill="#d9fff6" font-size="12" font-family="Arial,sans-serif">
+    <rect x="-4" y="-15" width="86" height="34" rx="17" fill="#123d45" stroke="#34747a"/><text x="39" y="7" text-anchor="middle">Clustering</text>
+    <rect x="-4" y="30" width="86" height="34" rx="17" fill="#123d45" stroke="#34747a"/><text x="39" y="52" text-anchor="middle">DE analysis</text>
+    <rect x="-4" y="75" width="86" height="34" rx="17" fill="#123d45" stroke="#34747a"/><text x="39" y="97" text-anchor="middle">Marker scoring</text>
+  </g>
+  <text x="42" y="372" fill="#7fa9ad" font-size="14" font-family="Arial,sans-serif">6 dose tasks · 6,000 virtual cells · 2,000 genes · 100% nonnegative integer UMI</text>
+</svg>
